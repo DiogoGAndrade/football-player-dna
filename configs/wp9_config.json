@@ -1,0 +1,86 @@
+{
+  "note": "Transcription of docs/wp9_exploratory_protocol_draft.md (v0.2, APPROVED: W9.1-W9.7 on 2026-11-20, usability floor X = 20% on 2026-11-22; W9.8a implementation authorised 2026-11-22; W9.8b real run NOT authorised). EXPLORATORY: nothing here can change or rescue the frozen WP8 verdict. The run script refuses to start if the protocol blob or the scientific-configuration hash differs, and refuses --execute while execution_authorised is false. Only --check (metadata, no distances) and --dryrun (every feature replaced by noise) are available before W9.8b is authorised.",
+  "protocol_path": "docs/wp9_exploratory_protocol_draft.md",
+  "protocol_git_blob": "4eaacce1a686a2411a7b10dc9438ae8a9798d294",
+  "protocol_commit": "3ca0f11",
+  "execution_authorised": false,
+  "execution_authorisation": "W9.8b: ONE real exploratory WP9 execution authorised by Diogo Andrade in chat on 2026-11-22, after PR #19 (merge 207277f) with the approved protocol v0.2 (blob 4eaacce1a686a2411a7b10dc9438ae8a9798d294); exposure-curve population of 1,065 (20 of 1,085 excluded by the registered sampler) accepted before any result; no rerun without separate approval; execution branch not to be pushed and results not merged without separate authorisation",
+  "execution_history": [{"run": 1, "date": "2026-11-22", "status": "executed once, STAGE execute DONE, exit 0, 172 s, peak committed memory 1.43 GB; authorised commit cf43ff2, run on 25407ed (clean tree, execution branch execution/wp9-run1, not pushed); execution_authorised restored to false afterwards; any rerun needs separate approval", "results": "reports/wp9/wp9_results.json", "input_hashes": "reports/wp9/wp9_input_hashes.json", "report": "reports/wp9/wp9_exploratory.md"}],
+  "scientific_config_sha256": "c961ec4e101b8b5528373a3433120d7dfe71bfd8bd61571bf37e6b19a18463e3",
+  "scientific_config_sha256_covers": "every key except execution_authorised, execution_authorisation, execution_history, scientific_config_sha256 and note (canonical JSON, sorted keys)",
+  "frozen_inputs": {
+    "wp6_config": "configs/wp6_config.json",
+    "wp7_config": "configs/wp7_config.json",
+    "wp8_config": "configs/wp8_config.json",
+    "wp8_protocol": "docs/phase3_similarity_protocol.md",
+    "wp8_execution_authorised_must_be": false
+  },
+  "representation": {"configuration": "primary", "gallery": "G_rw", "k": 5, "note": "frozen WP8 primary representation (23 columns, block weights, role standardisation), G_rw pools (role x season width), WP8 tie rule, random-list benchmark"},
+  "population": {
+    "description": "H: single-team profiles with >= per_part_min_minutes_lo lower-bound regulation minutes in EVERY part of EVERY arm (E0, E1, E1*, E2, E3); one pool mask built once on H and used in every arm",
+    "per_part_min_minutes_lo": 300,
+    "candidate_set": "WP6 conservative outfield profiles (certainly eligible, >= 900 minutes), single-team",
+    "wp8_c1_population": 1375,
+    "wp8_gap_population": 1350
+  },
+  "arms": {
+    "E0": "odd/even by date, per player, all matches (wp6 odd_even)",
+    "E1": "wp7.matched_control_labels(gap): early+late-third rows alternated by date per player",
+    "E1star": "E2's labels permuted within each player (seeded)",
+    "E2": "early+late-third rows; each match assigned globally to one part (seeded random by match_id)",
+    "E3": "wp7.gap_labels: early third against late third (the WP8 gap design)"
+  },
+  "seeds": {"e2": 20262001, "e1star": 20262002, "curve_base": 20262100, "noise": 12345},
+  "bootstrap": {"n": 2000, "seed": 20261121, "cluster": "team", "paired": true, "note": "the WP6/WP7/WP8 count matrix; one resample is applied to every arm; pools and lists are not rebuilt"},
+  "contrasts": {
+    "delta_exp": ["E0", "E1"],
+    "delta_time": ["E1", "E3"],
+    "delta_match": ["E1star", "E2"],
+    "total": ["E0", "E3"],
+    "date_alternation_check": ["E1", "E1star"],
+    "curve": "S5(600) - S5(300)",
+    "note": "separate paired contrasts, not an additive decomposition; no p-values; 'associated with', never 'caused by'"
+  },
+  "exposure_curve": {
+    "targets_minutes_per_part": [300, 450, 600],
+    "repeats": 5,
+    "population": "H profiles with >= min_total_minutes_mid total mid-point regulation minutes AND a feasible pair of disjoint samples at every target and repeat; pools fixed on this sub-population",
+    "min_total_minutes_mid": 1200,
+    "sampler": "validation.disjoint_minute_samples (minutes_mid__regulation; each sample reaches at least the target)",
+    "seed_rule": "curve_base + target + repeat (repeat = 1..5)",
+    "never_pooled_as_independent": true
+  },
+  "k_values": [5, 10, 20],
+  "usability": {
+    "arm": "E3",
+    "k": 10,
+    "min_shared_neighbours": 3,
+    "floor_share": 0.20,
+    "roles_required": 2,
+    "status": "exploratory practical-usability convention set by Diogo on 2026-11-22; not a confirmatory threshold, not validation, not a condition of success"
+  },
+  "bands": {"stability_cuts_c10": [1.0, 3.0], "exposure": "tertiles of the smaller part's lower-bound minutes in E3 (implementation choice, flagged)"},
+  "diagnostics": {
+    "D1": {"arms": ["E1", "E3"], "columns": "the 23 primary columns", "roles": ["DF", "MD", "FW"]},
+    "D2": {"arms": ["E1", "E3"], "blocks": "each of the 4 blocks left out, weights renormalised"},
+    "D3": {"exposure_curve_by_role": true, "per_part_minutes_and_on_ball_actions_by_role": true, "on_ball_action_column": "act__regulation (implementation choice, flagged)"},
+    "D4": {"arms": ["E1", "E3"], "comparators": ["Z_loc", "Z_team"], "width_change_rate": true, "role_by_width_cells": "season width class (as WP8 G_rw)", "note": "arms E1 and E3 are an implementation choice (the protocol does not name arms for D4)"}
+  },
+  "stop_conditions": {
+    "noise_dryrun_abs_tolerance": 0.05,
+    "minimum_population": 1000,
+    "minimum_per_role": 100,
+    "minimum_pool": 20,
+    "e2_home_share_range": [0.4, 0.6],
+    "applies": "noise tolerance: overall arm S5, overall contrasts, overall curve S5 and curve contrast in --dryrun; every other condition in every mode"
+  },
+  "dryrun": {"note": "technical only: every half-level feature is replaced by noise; season-level role, team, league, minutes and width class are real metadata", "role_level_noise_note": "role-level values are checked against their own bootstrap interval, not against the +-0.05 bound (small strata have larger sampling noise)"},
+  "resources": {"max_commit_mb_env": "FPDNA_MAX_COMMIT_MB", "expected_peak_mb": 2000, "ceiling_mb": 4000},
+  "outputs": {
+    "interim_dir": "data/interim/wp9",
+    "aggregate_results": "reports/wp9/wp9_results.json",
+    "report_template": "reports/wp9/wp9_report_template.md",
+    "player_level": "data/interim/wp9 (ignored by Git; never committed)",
+    "identifier_rule": "aggregate outputs contain no player, profile, match or team identifiers (checked by the run script before writing)"
+  }
+}

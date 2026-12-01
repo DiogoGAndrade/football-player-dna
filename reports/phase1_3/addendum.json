@@ -1,0 +1,2252 @@
+{
+  "seed": 20261114,
+  "basis": "regulation",
+  "population": "conservative at 900 regulation minutes",
+  "n_conservative": 1492,
+  "n_single_team": 1436,
+  "status": "descriptive evidence for the Gate 1 review; nothing adopted",
+  "ad2_individual_signal": {
+    "population": "conservative single-team profiles",
+    "within_team": "role-centred value minus the leave-one-out mean of teammates' season values (other players only; all roles); teammates >= 5 always",
+    "team_share_of_reliable_signal_disjoint": "1 - within-team / raw disjoint reliability; a rough summary, not a variance component",
+    "features": {
+      "A1": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9392,
+          "disjoint_900_within_role": 0.8784
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9103,
+          "disjoint_900_within_role": 0.8203
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0661
+      },
+      "A2": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9533,
+          "disjoint_900_within_role": 0.9118
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9612,
+          "disjoint_900_within_role": 0.9291
+        },
+        "team_share_of_reliable_signal_disjoint": -0.019
+      },
+      "A3": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8724,
+          "disjoint_900_within_role": 0.7452
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8898,
+          "disjoint_900_within_role": 0.7887
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0584
+      },
+      "A5": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8992,
+          "disjoint_900_within_role": 0.8051
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8178,
+          "disjoint_900_within_role": 0.6795
+        },
+        "team_share_of_reliable_signal_disjoint": 0.156
+      },
+      "A6": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9223,
+          "disjoint_900_within_role": 0.8395
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9273,
+          "disjoint_900_within_role": 0.8645
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0298
+      },
+      "B1": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8808,
+          "disjoint_900_within_role": 0.7918
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8838,
+          "disjoint_900_within_role": 0.7949
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0039
+      },
+      "B2": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8788,
+          "disjoint_900_within_role": 0.7886
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8919,
+          "disjoint_900_within_role": 0.8079
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0245
+      },
+      "B3": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9004,
+          "disjoint_900_within_role": 0.8112
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9092,
+          "disjoint_900_within_role": 0.8097
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0018
+      },
+      "B4": {
+        "raw": {
+          "sb_odd_even_within_role": 0.934,
+          "disjoint_900_within_role": 0.8821
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9534,
+          "disjoint_900_within_role": 0.9239
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0474
+      },
+      "B6": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8399,
+          "disjoint_900_within_role": 0.7285
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.844,
+          "disjoint_900_within_role": 0.748
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0268
+      },
+      "B7": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8305,
+          "disjoint_900_within_role": 0.7016
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.827,
+          "disjoint_900_within_role": 0.6985
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0044
+      },
+      "B8": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8912,
+          "disjoint_900_within_role": 0.7952
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8207,
+          "disjoint_900_within_role": 0.7004
+        },
+        "team_share_of_reliable_signal_disjoint": 0.1192
+      },
+      "D1": {
+        "raw": {
+          "sb_odd_even_within_role": 0.924,
+          "disjoint_900_within_role": 0.8419
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.865,
+          "disjoint_900_within_role": 0.7588
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0987
+      },
+      "D2": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8736,
+          "disjoint_900_within_role": 0.7589
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8629,
+          "disjoint_900_within_role": 0.7462
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0167
+      },
+      "C3": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9304,
+          "disjoint_900_within_role": 0.8577
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9309,
+          "disjoint_900_within_role": 0.8598
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0024
+      },
+      "C4": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9643,
+          "disjoint_900_within_role": 0.9179
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9689,
+          "disjoint_900_within_role": 0.9309
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0142
+      },
+      "C5": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9653,
+          "disjoint_900_within_role": 0.929
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9698,
+          "disjoint_900_within_role": 0.9388
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0105
+      },
+      "C1f_0c": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9301,
+          "disjoint_900_within_role": 0.8714
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9466,
+          "disjoint_900_within_role": 0.9029
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0361
+      },
+      "C1f_0w": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8557,
+          "disjoint_900_within_role": 0.7485
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.829,
+          "disjoint_900_within_role": 0.7094
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0522
+      },
+      "C1f_1c": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9536,
+          "disjoint_900_within_role": 0.9079
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9618,
+          "disjoint_900_within_role": 0.9222
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0158
+      },
+      "C1f_1w": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8515,
+          "disjoint_900_within_role": 0.7672
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8548,
+          "disjoint_900_within_role": 0.7747
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0098
+      },
+      "C1f_2c": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8735,
+          "disjoint_900_within_role": 0.7532
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9118,
+          "disjoint_900_within_role": 0.8158
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0831
+      },
+      "C1f_2w": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9542,
+          "disjoint_900_within_role": 0.9172
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9624,
+          "disjoint_900_within_role": 0.9376
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0222
+      },
+      "A4": {
+        "raw": {
+          "sb_odd_even_within_role": 0.7765,
+          "disjoint_900_within_role": 0.5941
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8212,
+          "disjoint_900_within_role": 0.6619
+        },
+        "team_share_of_reliable_signal_disjoint": -0.1141
+      },
+      "B5": {
+        "raw": {
+          "sb_odd_even_within_role": 0.7717,
+          "disjoint_900_within_role": 0.6271
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.821,
+          "disjoint_900_within_role": 0.7084
+        },
+        "team_share_of_reliable_signal_disjoint": -0.1296
+      },
+      "C2": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8838,
+          "disjoint_900_within_role": 0.7689
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9083,
+          "disjoint_900_within_role": 0.8237
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0713
+      },
+      "D3": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9085,
+          "disjoint_900_within_role": 0.8236
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9208,
+          "disjoint_900_within_role": 0.8491
+        },
+        "team_share_of_reliable_signal_disjoint": -0.031
+      },
+      "D4": {
+        "raw": {
+          "sb_odd_even_within_role": 0.7574,
+          "disjoint_900_within_role": 0.5604
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.7928,
+          "disjoint_900_within_role": 0.618
+        },
+        "team_share_of_reliable_signal_disjoint": -0.1028
+      },
+      "D5": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9527,
+          "disjoint_900_within_role": 0.9056
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9604,
+          "disjoint_900_within_role": 0.9244
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0208
+      },
+      "D6": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9336,
+          "disjoint_900_within_role": 0.8805
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.952,
+          "disjoint_900_within_role": 0.9221
+        },
+        "team_share_of_reliable_signal_disjoint": -0.0472
+      },
+      "A5nd": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8675,
+          "disjoint_900_within_role": 0.7572
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.7835,
+          "disjoint_900_within_role": 0.648
+        },
+        "team_share_of_reliable_signal_disjoint": 0.1442
+      },
+      "D2nd": {
+        "raw": {
+          "sb_odd_even_within_role": 0.8363,
+          "disjoint_900_within_role": 0.6969
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.8329,
+          "disjoint_900_within_role": 0.6942
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0039
+      },
+      "D1s": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9127,
+          "disjoint_900_within_role": 0.8311
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9059,
+          "disjoint_900_within_role": 0.8259
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0063
+      }
+    }
+  },
+  "ad3_d1_scaling_and_movers": {
+    "within_team_reliability": {
+      "D1": {
+        "raw": {
+          "sb_odd_even_within_role": 0.924,
+          "disjoint_900_within_role": 0.8419
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.865,
+          "disjoint_900_within_role": 0.7588
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0987
+      },
+      "D1s": {
+        "raw": {
+          "sb_odd_even_within_role": 0.9127,
+          "disjoint_900_within_role": 0.8311
+        },
+        "within_team": {
+          "sb_odd_even_within_role": 0.9059,
+          "disjoint_900_within_role": 0.8259
+        },
+        "team_share_of_reliable_signal_disjoint": 0.0063
+      }
+    },
+    "within_team_disjoint_change_scaled_minus_raw": 0.0671,
+    "movers": {
+      "multi_team_conservative_profiles": 56,
+      "note": "exploratory; moves are not random and samples are small",
+      "min_300_minutes_at_each_team": {
+        "profiles": 30,
+        "A1": {
+          "raw": {
+            "icc_across_teams": 0.7787,
+            "spearman_first_vs_second_team": 0.7806,
+            "mean_abs_change_sd": 0.4996
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7136,
+            "spearman_first_vs_second_team": 0.6743,
+            "mean_abs_change_sd": 0.5054
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2261,
+            0.0825
+          ]
+        },
+        "A2": {
+          "raw": {
+            "icc_across_teams": 0.7176,
+            "spearman_first_vs_second_team": 0.8247,
+            "mean_abs_change_sd": 0.6183
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7092,
+            "spearman_first_vs_second_team": 0.8073,
+            "mean_abs_change_sd": 0.6539
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0832,
+            0.0429
+          ]
+        },
+        "A3": {
+          "raw": {
+            "icc_across_teams": 0.6199,
+            "spearman_first_vs_second_team": 0.6583,
+            "mean_abs_change_sd": 0.65
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6518,
+            "spearman_first_vs_second_team": 0.7103,
+            "mean_abs_change_sd": 0.6288
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0496,
+            0.1296
+          ]
+        },
+        "A5": {
+          "raw": {
+            "icc_across_teams": 0.4755,
+            "spearman_first_vs_second_team": 0.6009,
+            "mean_abs_change_sd": 0.7925
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5458,
+            "spearman_first_vs_second_team": 0.6365,
+            "mean_abs_change_sd": 0.5844
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2163,
+            0.2978
+          ]
+        },
+        "A6": {
+          "raw": {
+            "icc_across_teams": 0.7171,
+            "spearman_first_vs_second_team": 0.5911,
+            "mean_abs_change_sd": 0.6458
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7918,
+            "spearman_first_vs_second_team": 0.7232,
+            "mean_abs_change_sd": 0.5905
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            0.0106,
+            0.2286
+          ]
+        },
+        "B1": {
+          "raw": {
+            "icc_across_teams": 0.6354,
+            "spearman_first_vs_second_team": 0.6681,
+            "mean_abs_change_sd": 0.6221
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4779,
+            "spearman_first_vs_second_team": 0.4429,
+            "mean_abs_change_sd": 0.8643
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3447,
+            -0.0199
+          ]
+        },
+        "B2": {
+          "raw": {
+            "icc_across_teams": 0.7213,
+            "spearman_first_vs_second_team": 0.7664,
+            "mean_abs_change_sd": 0.5333
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7314,
+            "spearman_first_vs_second_team": 0.6716,
+            "mean_abs_change_sd": 0.5498
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1868,
+            0.1499
+          ]
+        },
+        "B3": {
+          "raw": {
+            "icc_across_teams": 0.7189,
+            "spearman_first_vs_second_team": 0.7388,
+            "mean_abs_change_sd": 0.5133
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7553,
+            "spearman_first_vs_second_team": 0.7557,
+            "mean_abs_change_sd": 0.5274
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1912,
+            0.1796
+          ]
+        },
+        "B4": {
+          "raw": {
+            "icc_across_teams": 0.7466,
+            "spearman_first_vs_second_team": 0.8355,
+            "mean_abs_change_sd": 0.3826
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7115,
+            "spearman_first_vs_second_team": 0.6409,
+            "mean_abs_change_sd": 0.5196
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1856,
+            0.032
+          ]
+        },
+        "B6": {
+          "raw": {
+            "icc_across_teams": 0.4781,
+            "spearman_first_vs_second_team": 0.3713,
+            "mean_abs_change_sd": 0.8795
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4484,
+            "spearman_first_vs_second_team": 0.4532,
+            "mean_abs_change_sd": 1.0027
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1676,
+            0.0853
+          ]
+        },
+        "B7": {
+          "raw": {
+            "icc_across_teams": 0.5711,
+            "spearman_first_vs_second_team": 0.4942,
+            "mean_abs_change_sd": 0.6744
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6167,
+            "spearman_first_vs_second_team": 0.5568,
+            "mean_abs_change_sd": 0.8086
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1167,
+            0.1786
+          ]
+        },
+        "B8": {
+          "raw": {
+            "icc_across_teams": 0.4796,
+            "spearman_first_vs_second_team": 0.5066,
+            "mean_abs_change_sd": 0.785
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5662,
+            "spearman_first_vs_second_team": 0.5146,
+            "mean_abs_change_sd": 0.8424
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1371,
+            0.3337
+          ]
+        },
+        "D1": {
+          "raw": {
+            "icc_across_teams": 0.6833,
+            "spearman_first_vs_second_team": 0.5043,
+            "mean_abs_change_sd": 0.5671
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5125,
+            "spearman_first_vs_second_team": 0.5181,
+            "mean_abs_change_sd": 0.6425
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.369,
+            0.0422
+          ]
+        },
+        "D2": {
+          "raw": {
+            "icc_across_teams": 0.2247,
+            "spearman_first_vs_second_team": 0.3273,
+            "mean_abs_change_sd": 0.9187
+          },
+          "team_centred": {
+            "icc_across_teams": 0.3486,
+            "spearman_first_vs_second_team": 0.4616,
+            "mean_abs_change_sd": 0.808
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0108,
+            0.2581
+          ]
+        },
+        "C3": {
+          "raw": {
+            "icc_across_teams": 0.5068,
+            "spearman_first_vs_second_team": 0.5344,
+            "mean_abs_change_sd": 0.6138
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4861,
+            "spearman_first_vs_second_team": 0.5083,
+            "mean_abs_change_sd": 0.6154
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1117,
+            0.0741
+          ]
+        },
+        "C4": {
+          "raw": {
+            "icc_across_teams": 0.507,
+            "spearman_first_vs_second_team": 0.6423,
+            "mean_abs_change_sd": 0.6929
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4905,
+            "spearman_first_vs_second_team": 0.5653,
+            "mean_abs_change_sd": 0.7219
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0603,
+            0.0268
+          ]
+        },
+        "C5": {
+          "raw": {
+            "icc_across_teams": 0.4056,
+            "spearman_first_vs_second_team": 0.2774,
+            "mean_abs_change_sd": 0.5973
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4373,
+            "spearman_first_vs_second_team": 0.3313,
+            "mean_abs_change_sd": 0.5627
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0378,
+            0.1013
+          ]
+        },
+        "C1f_0c": {
+          "raw": {
+            "icc_across_teams": 0.2549,
+            "spearman_first_vs_second_team": 0.4389,
+            "mean_abs_change_sd": 0.3828
+          },
+          "team_centred": {
+            "icc_across_teams": 0.3266,
+            "spearman_first_vs_second_team": 0.5079,
+            "mean_abs_change_sd": 0.4228
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1091,
+            0.2101
+          ]
+        },
+        "C1f_0w": {
+          "raw": {
+            "icc_across_teams": 0.274,
+            "spearman_first_vs_second_team": 0.2756,
+            "mean_abs_change_sd": 0.631
+          },
+          "team_centred": {
+            "icc_across_teams": 0.2955,
+            "spearman_first_vs_second_team": 0.3166,
+            "mean_abs_change_sd": 0.6856
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2574,
+            0.3367
+          ]
+        },
+        "C1f_1c": {
+          "raw": {
+            "icc_across_teams": 0.5382,
+            "spearman_first_vs_second_team": 0.4772,
+            "mean_abs_change_sd": 0.6452
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5011,
+            "spearman_first_vs_second_team": 0.4269,
+            "mean_abs_change_sd": 0.7024
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1446,
+            0.0417
+          ]
+        },
+        "C1f_1w": {
+          "raw": {
+            "icc_across_teams": 0.2249,
+            "spearman_first_vs_second_team": 0.2338,
+            "mean_abs_change_sd": 0.8048
+          },
+          "team_centred": {
+            "icc_across_teams": 0.1478,
+            "spearman_first_vs_second_team": 0.1938,
+            "mean_abs_change_sd": 0.8789
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2062,
+            0.0971
+          ]
+        },
+        "C1f_2c": {
+          "raw": {
+            "icc_across_teams": 0.8115,
+            "spearman_first_vs_second_team": 0.6921,
+            "mean_abs_change_sd": 0.6954
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7693,
+            "spearman_first_vs_second_team": 0.6378,
+            "mean_abs_change_sd": 0.7031
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1369,
+            0.0452
+          ]
+        },
+        "C1f_2w": {
+          "raw": {
+            "icc_across_teams": 0.8201,
+            "spearman_first_vs_second_team": 0.7793,
+            "mean_abs_change_sd": 0.4084
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7721,
+            "spearman_first_vs_second_team": 0.7446,
+            "mean_abs_change_sd": 0.4507
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.181,
+            0.0432
+          ]
+        },
+        "A4": {
+          "raw": {
+            "icc_across_teams": 0.5204,
+            "spearman_first_vs_second_team": 0.5892,
+            "mean_abs_change_sd": 1.0195
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4457,
+            "spearman_first_vs_second_team": 0.5048,
+            "mean_abs_change_sd": 1.09
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1848,
+            0.0039
+          ]
+        },
+        "B5": {
+          "raw": {
+            "icc_across_teams": 0.7104,
+            "spearman_first_vs_second_team": 0.66,
+            "mean_abs_change_sd": 0.8123
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6831,
+            "spearman_first_vs_second_team": 0.5996,
+            "mean_abs_change_sd": 0.8514
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1773,
+            0.0653
+          ]
+        },
+        "C2": {
+          "raw": {
+            "icc_across_teams": 0.6599,
+            "spearman_first_vs_second_team": 0.5315,
+            "mean_abs_change_sd": 0.8569
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5976,
+            "spearman_first_vs_second_team": 0.5484,
+            "mean_abs_change_sd": 0.7912
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.158,
+            0.0912
+          ]
+        },
+        "D3": {
+          "raw": {
+            "icc_across_teams": 0.7426,
+            "spearman_first_vs_second_team": 0.7241,
+            "mean_abs_change_sd": 0.5631
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7642,
+            "spearman_first_vs_second_team": 0.7304,
+            "mean_abs_change_sd": 0.584
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0324,
+            0.1147
+          ]
+        },
+        "D4": {
+          "raw": {
+            "icc_across_teams": 0.5005,
+            "spearman_first_vs_second_team": 0.5333,
+            "mean_abs_change_sd": 0.9668
+          },
+          "team_centred": {
+            "icc_across_teams": 0.3937,
+            "spearman_first_vs_second_team": 0.4318,
+            "mean_abs_change_sd": 1.0077
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2618,
+            0.0123
+          ]
+        },
+        "D5": {
+          "raw": {
+            "icc_across_teams": 0.7205,
+            "spearman_first_vs_second_team": 0.7557,
+            "mean_abs_change_sd": 0.6844
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7422,
+            "spearman_first_vs_second_team": 0.7157,
+            "mean_abs_change_sd": 0.6631
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0783,
+            0.0988
+          ]
+        },
+        "D6": {
+          "raw": {
+            "icc_across_teams": 0.652,
+            "spearman_first_vs_second_team": 0.781,
+            "mean_abs_change_sd": 0.3712
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6367,
+            "spearman_first_vs_second_team": 0.6516,
+            "mean_abs_change_sd": 0.4883
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1578,
+            0.0511
+          ]
+        },
+        "A5nd": {
+          "raw": {
+            "icc_across_teams": 0.081,
+            "spearman_first_vs_second_team": 0.1253,
+            "mean_abs_change_sd": 0.8691
+          },
+          "team_centred": {
+            "icc_across_teams": 0.1411,
+            "spearman_first_vs_second_team": 0.2289,
+            "mean_abs_change_sd": 0.7053
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.196,
+            0.3352
+          ]
+        },
+        "D2nd": {
+          "raw": {
+            "icc_across_teams": 0.1557,
+            "spearman_first_vs_second_team": 0.2383,
+            "mean_abs_change_sd": 0.8139
+          },
+          "team_centred": {
+            "icc_across_teams": 0.3227,
+            "spearman_first_vs_second_team": 0.4514,
+            "mean_abs_change_sd": 0.7395
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            0.0025,
+            0.3153
+          ]
+        },
+        "D1s": {
+          "raw": {
+            "icc_across_teams": 0.6365,
+            "spearman_first_vs_second_team": 0.5448,
+            "mean_abs_change_sd": 0.712
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5643,
+            "spearman_first_vs_second_team": 0.5782,
+            "mean_abs_change_sd": 0.8401
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1944,
+            0.0683
+          ]
+        },
+        "D1_scaled_minus_raw_icc_across_teams": -0.0468
+      },
+      "min_450_minutes_at_each_team": {
+        "profiles": 21,
+        "A1": {
+          "raw": {
+            "icc_across_teams": 0.82,
+            "spearman_first_vs_second_team": 0.8234,
+            "mean_abs_change_sd": 0.4722
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7847,
+            "spearman_first_vs_second_team": 0.6792,
+            "mean_abs_change_sd": 0.4698
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2112,
+            0.1362
+          ]
+        },
+        "A2": {
+          "raw": {
+            "icc_across_teams": 0.8124,
+            "spearman_first_vs_second_team": 0.8597,
+            "mean_abs_change_sd": 0.5159
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7875,
+            "spearman_first_vs_second_team": 0.8545,
+            "mean_abs_change_sd": 0.577
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1222,
+            0.0392
+          ]
+        },
+        "A3": {
+          "raw": {
+            "icc_across_teams": 0.6757,
+            "spearman_first_vs_second_team": 0.6701,
+            "mean_abs_change_sd": 0.6147
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6939,
+            "spearman_first_vs_second_team": 0.6883,
+            "mean_abs_change_sd": 0.6714
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0698,
+            0.1266
+          ]
+        },
+        "A5": {
+          "raw": {
+            "icc_across_teams": 0.5535,
+            "spearman_first_vs_second_team": 0.6883,
+            "mean_abs_change_sd": 0.8398
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6982,
+            "spearman_first_vs_second_team": 0.7805,
+            "mean_abs_change_sd": 0.4952
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0993,
+            0.4035
+          ]
+        },
+        "A6": {
+          "raw": {
+            "icc_across_teams": 0.747,
+            "spearman_first_vs_second_team": 0.6805,
+            "mean_abs_change_sd": 0.65
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8167,
+            "spearman_first_vs_second_team": 0.7779,
+            "mean_abs_change_sd": 0.5997
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0062,
+            0.2281
+          ]
+        },
+        "B1": {
+          "raw": {
+            "icc_across_teams": 0.6887,
+            "spearman_first_vs_second_team": 0.6299,
+            "mean_abs_change_sd": 0.6023
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5569,
+            "spearman_first_vs_second_team": 0.4701,
+            "mean_abs_change_sd": 0.8609
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3488,
+            0.0363
+          ]
+        },
+        "B2": {
+          "raw": {
+            "icc_across_teams": 0.7677,
+            "spearman_first_vs_second_team": 0.8117,
+            "mean_abs_change_sd": 0.4031
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7107,
+            "spearman_first_vs_second_team": 0.6208,
+            "mean_abs_change_sd": 0.5318
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3531,
+            0.0952
+          ]
+        },
+        "B3": {
+          "raw": {
+            "icc_across_teams": 0.8534,
+            "spearman_first_vs_second_team": 0.8597,
+            "mean_abs_change_sd": 0.3862
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7928,
+            "spearman_first_vs_second_team": 0.7909,
+            "mean_abs_change_sd": 0.4845
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3429,
+            0.0746
+          ]
+        },
+        "B4": {
+          "raw": {
+            "icc_across_teams": 0.7939,
+            "spearman_first_vs_second_team": 0.8117,
+            "mean_abs_change_sd": 0.3404
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7773,
+            "spearman_first_vs_second_team": 0.6948,
+            "mean_abs_change_sd": 0.4308
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.16,
+            0.0798
+          ]
+        },
+        "B6": {
+          "raw": {
+            "icc_across_teams": 0.5447,
+            "spearman_first_vs_second_team": 0.539,
+            "mean_abs_change_sd": 0.8886
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4981,
+            "spearman_first_vs_second_team": 0.6,
+            "mean_abs_change_sd": 1.0642
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2669,
+            0.0801
+          ]
+        },
+        "B7": {
+          "raw": {
+            "icc_across_teams": 0.6138,
+            "spearman_first_vs_second_team": 0.4727,
+            "mean_abs_change_sd": 0.6283
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6575,
+            "spearman_first_vs_second_team": 0.6039,
+            "mean_abs_change_sd": 0.7445
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1286,
+            0.2637
+          ]
+        },
+        "B8": {
+          "raw": {
+            "icc_across_teams": 0.5151,
+            "spearman_first_vs_second_team": 0.5377,
+            "mean_abs_change_sd": 0.7818
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6329,
+            "spearman_first_vs_second_team": 0.561,
+            "mean_abs_change_sd": 0.7992
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1287,
+            0.4311
+          ]
+        },
+        "D1": {
+          "raw": {
+            "icc_across_teams": 0.752,
+            "spearman_first_vs_second_team": 0.5247,
+            "mean_abs_change_sd": 0.5269
+          },
+          "team_centred": {
+            "icc_across_teams": 0.4751,
+            "spearman_first_vs_second_team": 0.4442,
+            "mean_abs_change_sd": 0.6787
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.569,
+            -0.0635
+          ]
+        },
+        "D2": {
+          "raw": {
+            "icc_across_teams": 0.4034,
+            "spearman_first_vs_second_team": 0.4,
+            "mean_abs_change_sd": 0.851
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5231,
+            "spearman_first_vs_second_team": 0.5247,
+            "mean_abs_change_sd": 0.6898
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0441,
+            0.3678
+          ]
+        },
+        "C3": {
+          "raw": {
+            "icc_across_teams": 0.5404,
+            "spearman_first_vs_second_team": 0.5541,
+            "mean_abs_change_sd": 0.6076
+          },
+          "team_centred": {
+            "icc_across_teams": 0.512,
+            "spearman_first_vs_second_team": 0.4442,
+            "mean_abs_change_sd": 0.6581
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1455,
+            0.0716
+          ]
+        },
+        "C4": {
+          "raw": {
+            "icc_across_teams": 0.5516,
+            "spearman_first_vs_second_team": 0.6597,
+            "mean_abs_change_sd": 0.6906
+          },
+          "team_centred": {
+            "icc_across_teams": 0.529,
+            "spearman_first_vs_second_team": 0.5649,
+            "mean_abs_change_sd": 0.729
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0736,
+            0.044
+          ]
+        },
+        "C5": {
+          "raw": {
+            "icc_across_teams": 0.5656,
+            "spearman_first_vs_second_team": 0.4286,
+            "mean_abs_change_sd": 0.5372
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5761,
+            "spearman_first_vs_second_team": 0.487,
+            "mean_abs_change_sd": 0.5
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.072,
+            0.0863
+          ]
+        },
+        "C1f_0c": {
+          "raw": {
+            "icc_across_teams": 0.1765,
+            "spearman_first_vs_second_team": 0.3623,
+            "mean_abs_change_sd": 0.4873
+          },
+          "team_centred": {
+            "icc_across_teams": 0.2097,
+            "spearman_first_vs_second_team": 0.3532,
+            "mean_abs_change_sd": 0.4851
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1544,
+            0.2262
+          ]
+        },
+        "C1f_0w": {
+          "raw": {
+            "icc_across_teams": 0.2523,
+            "spearman_first_vs_second_team": 0.2481,
+            "mean_abs_change_sd": 0.6469
+          },
+          "team_centred": {
+            "icc_across_teams": 0.1698,
+            "spearman_first_vs_second_team": 0.1429,
+            "mean_abs_change_sd": 0.6984
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.4293,
+            0.2178
+          ]
+        },
+        "C1f_1c": {
+          "raw": {
+            "icc_across_teams": 0.5233,
+            "spearman_first_vs_second_team": 0.5195,
+            "mean_abs_change_sd": 0.7069
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5009,
+            "spearman_first_vs_second_team": 0.4857,
+            "mean_abs_change_sd": 0.7617
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1538,
+            0.0725
+          ]
+        },
+        "C1f_1w": {
+          "raw": {
+            "icc_across_teams": -0.0903,
+            "spearman_first_vs_second_team": 0.0403,
+            "mean_abs_change_sd": 0.893
+          },
+          "team_centred": {
+            "icc_across_teams": -0.0634,
+            "spearman_first_vs_second_team": 0.0039,
+            "mean_abs_change_sd": 0.9029
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1399,
+            0.2076
+          ]
+        },
+        "C1f_2c": {
+          "raw": {
+            "icc_across_teams": 0.6423,
+            "spearman_first_vs_second_team": 0.6234,
+            "mean_abs_change_sd": 0.6208
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5489,
+            "spearman_first_vs_second_team": 0.4545,
+            "mean_abs_change_sd": 0.655
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3211,
+            0.0293
+          ]
+        },
+        "C1f_2w": {
+          "raw": {
+            "icc_across_teams": 0.7946,
+            "spearman_first_vs_second_team": 0.7364,
+            "mean_abs_change_sd": 0.4655
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7835,
+            "spearman_first_vs_second_team": 0.726,
+            "mean_abs_change_sd": 0.43
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1519,
+            0.0863
+          ]
+        },
+        "A4": {
+          "raw": {
+            "icc_across_teams": 0.424,
+            "spearman_first_vs_second_team": 0.5286,
+            "mean_abs_change_sd": 0.8797
+          },
+          "team_centred": {
+            "icc_across_teams": 0.43,
+            "spearman_first_vs_second_team": 0.5753,
+            "mean_abs_change_sd": 0.9025
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0798,
+            0.0905
+          ]
+        },
+        "B5": {
+          "raw": {
+            "icc_across_teams": 0.6916,
+            "spearman_first_vs_second_team": 0.6714,
+            "mean_abs_change_sd": 0.8523
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6687,
+            "spearman_first_vs_second_team": 0.5701,
+            "mean_abs_change_sd": 0.9067
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0846,
+            0.0397
+          ]
+        },
+        "C2": {
+          "raw": {
+            "icc_across_teams": 0.2598,
+            "spearman_first_vs_second_team": 0.3753,
+            "mean_abs_change_sd": 0.8568
+          },
+          "team_centred": {
+            "icc_across_teams": 0.2692,
+            "spearman_first_vs_second_team": 0.4286,
+            "mean_abs_change_sd": 0.777
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1315,
+            0.1876
+          ]
+        },
+        "D3": {
+          "raw": {
+            "icc_across_teams": 0.7567,
+            "spearman_first_vs_second_team": 0.739,
+            "mean_abs_change_sd": 0.5287
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7792,
+            "spearman_first_vs_second_team": 0.7273,
+            "mean_abs_change_sd": 0.5726
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0451,
+            0.1314
+          ]
+        },
+        "D4": {
+          "raw": {
+            "icc_across_teams": 0.3954,
+            "spearman_first_vs_second_team": 0.4195,
+            "mean_abs_change_sd": 0.9879
+          },
+          "team_centred": {
+            "icc_across_teams": 0.425,
+            "spearman_first_vs_second_team": 0.5234,
+            "mean_abs_change_sd": 0.9019
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.088,
+            0.1285
+          ]
+        },
+        "D5": {
+          "raw": {
+            "icc_across_teams": 0.8192,
+            "spearman_first_vs_second_team": 0.7883,
+            "mean_abs_change_sd": 0.5839
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8173,
+            "spearman_first_vs_second_team": 0.7299,
+            "mean_abs_change_sd": 0.5745
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0475,
+            0.0513
+          ]
+        },
+        "D6": {
+          "raw": {
+            "icc_across_teams": 0.7602,
+            "spearman_first_vs_second_team": 0.7416,
+            "mean_abs_change_sd": 0.3333
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7713,
+            "spearman_first_vs_second_team": 0.7494,
+            "mean_abs_change_sd": 0.3875
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0871,
+            0.0985
+          ]
+        },
+        "A5nd": {
+          "raw": {
+            "icc_across_teams": 0.0317,
+            "spearman_first_vs_second_team": 0.0779,
+            "mean_abs_change_sd": 0.9733
+          },
+          "team_centred": {
+            "icc_across_teams": 0.1562,
+            "spearman_first_vs_second_team": 0.1766,
+            "mean_abs_change_sd": 0.6177
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.276,
+            0.5611
+          ]
+        },
+        "D2nd": {
+          "raw": {
+            "icc_across_teams": 0.0625,
+            "spearman_first_vs_second_team": 0.0195,
+            "mean_abs_change_sd": 0.8576
+          },
+          "team_centred": {
+            "icc_across_teams": 0.3211,
+            "spearman_first_vs_second_team": 0.2714,
+            "mean_abs_change_sd": 0.6535
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            0.0671,
+            0.4495
+          ]
+        },
+        "D1s": {
+          "raw": {
+            "icc_across_teams": 0.7026,
+            "spearman_first_vs_second_team": 0.5273,
+            "mean_abs_change_sd": 0.671
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5411,
+            "spearman_first_vs_second_team": 0.5338,
+            "mean_abs_change_sd": 0.8241
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3264,
+            -0.0179
+          ]
+        },
+        "D1_scaled_minus_raw_icc_across_teams": -0.0494
+      },
+      "min_600_minutes_at_each_team": {
+        "profiles": 14,
+        "A1": {
+          "raw": {
+            "icc_across_teams": 0.7897,
+            "spearman_first_vs_second_team": 0.789,
+            "mean_abs_change_sd": 0.5073
+          },
+          "team_centred": {
+            "icc_across_teams": 0.808,
+            "spearman_first_vs_second_team": 0.6176,
+            "mean_abs_change_sd": 0.384
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1091,
+            0.235
+          ]
+        },
+        "A2": {
+          "raw": {
+            "icc_across_teams": 0.8685,
+            "spearman_first_vs_second_team": 0.8813,
+            "mean_abs_change_sd": 0.4364
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8831,
+            "spearman_first_vs_second_team": 0.9253,
+            "mean_abs_change_sd": 0.4746
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0283,
+            0.0838
+          ]
+        },
+        "A3": {
+          "raw": {
+            "icc_across_teams": 0.7633,
+            "spearman_first_vs_second_team": 0.8075,
+            "mean_abs_change_sd": 0.6038
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7302,
+            "spearman_first_vs_second_team": 0.8022,
+            "mean_abs_change_sd": 0.7165
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1315,
+            0.0579
+          ]
+        },
+        "A5": {
+          "raw": {
+            "icc_across_teams": 0.5771,
+            "spearman_first_vs_second_team": 0.6527,
+            "mean_abs_change_sd": 0.7935
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6444,
+            "spearman_first_vs_second_team": 0.7187,
+            "mean_abs_change_sd": 0.4482
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2292,
+            0.3255
+          ]
+        },
+        "A6": {
+          "raw": {
+            "icc_across_teams": 0.8854,
+            "spearman_first_vs_second_team": 0.8813,
+            "mean_abs_change_sd": 0.4866
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8952,
+            "spearman_first_vs_second_team": 0.9341,
+            "mean_abs_change_sd": 0.5129
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0219,
+            0.1117
+          ]
+        },
+        "B1": {
+          "raw": {
+            "icc_across_teams": 0.8088,
+            "spearman_first_vs_second_team": 0.7846,
+            "mean_abs_change_sd": 0.467
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8016,
+            "spearman_first_vs_second_team": 0.7758,
+            "mean_abs_change_sd": 0.6195
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1723,
+            0.1121
+          ]
+        },
+        "B2": {
+          "raw": {
+            "icc_across_teams": 0.7641,
+            "spearman_first_vs_second_team": 0.8066,
+            "mean_abs_change_sd": 0.4787
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8208,
+            "spearman_first_vs_second_team": 0.811,
+            "mean_abs_change_sd": 0.5298
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0391,
+            0.149
+          ]
+        },
+        "B3": {
+          "raw": {
+            "icc_across_teams": 0.8634,
+            "spearman_first_vs_second_team": 0.8681,
+            "mean_abs_change_sd": 0.4173
+          },
+          "team_centred": {
+            "icc_across_teams": 0.9188,
+            "spearman_first_vs_second_team": 0.9604,
+            "mean_abs_change_sd": 0.3559
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0482,
+            0.1225
+          ]
+        },
+        "B4": {
+          "raw": {
+            "icc_across_teams": 0.8806,
+            "spearman_first_vs_second_team": 0.9429,
+            "mean_abs_change_sd": 0.2899
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8586,
+            "spearman_first_vs_second_team": 0.8593,
+            "mean_abs_change_sd": 0.3779
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1523,
+            0.0373
+          ]
+        },
+        "B6": {
+          "raw": {
+            "icc_across_teams": 0.7489,
+            "spearman_first_vs_second_team": 0.789,
+            "mean_abs_change_sd": 0.7365
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7271,
+            "spearman_first_vs_second_team": 0.8198,
+            "mean_abs_change_sd": 0.8767
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2333,
+            0.0656
+          ]
+        },
+        "B7": {
+          "raw": {
+            "icc_across_teams": 0.7794,
+            "spearman_first_vs_second_team": 0.6484,
+            "mean_abs_change_sd": 0.5507
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8222,
+            "spearman_first_vs_second_team": 0.7802,
+            "mean_abs_change_sd": 0.6152
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.025,
+            0.2296
+          ]
+        },
+        "B8": {
+          "raw": {
+            "icc_across_teams": 0.7536,
+            "spearman_first_vs_second_team": 0.7231,
+            "mean_abs_change_sd": 0.7332
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7009,
+            "spearman_first_vs_second_team": 0.6264,
+            "mean_abs_change_sd": 0.8493
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2115,
+            0.0825
+          ]
+        },
+        "D1": {
+          "raw": {
+            "icc_across_teams": 0.8629,
+            "spearman_first_vs_second_team": 0.7275,
+            "mean_abs_change_sd": 0.4333
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6114,
+            "spearman_first_vs_second_team": 0.7187,
+            "mean_abs_change_sd": 0.5933
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.6433,
+            0.0147
+          ]
+        },
+        "D2": {
+          "raw": {
+            "icc_across_teams": 0.0489,
+            "spearman_first_vs_second_team": -0.1077,
+            "mean_abs_change_sd": 0.7981
+          },
+          "team_centred": {
+            "icc_across_teams": 0.3792,
+            "spearman_first_vs_second_team": 0.2176,
+            "mean_abs_change_sd": 0.6253
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            0.0106,
+            0.6763
+          ]
+        },
+        "C3": {
+          "raw": {
+            "icc_across_teams": 0.8198,
+            "spearman_first_vs_second_team": 0.8119,
+            "mean_abs_change_sd": 0.3859
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7371,
+            "spearman_first_vs_second_team": 0.7582,
+            "mean_abs_change_sd": 0.4749
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.2376,
+            -0.0
+          ]
+        },
+        "C4": {
+          "raw": {
+            "icc_across_teams": 0.6725,
+            "spearman_first_vs_second_team": 0.789,
+            "mean_abs_change_sd": 0.6371
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6491,
+            "spearman_first_vs_second_team": 0.6484,
+            "mean_abs_change_sd": 0.6635
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0811,
+            0.0714
+          ]
+        },
+        "C5": {
+          "raw": {
+            "icc_across_teams": 0.8335,
+            "spearman_first_vs_second_team": 0.7363,
+            "mean_abs_change_sd": 0.3626
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8447,
+            "spearman_first_vs_second_team": 0.7802,
+            "mean_abs_change_sd": 0.3254
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0663,
+            0.0618
+          ]
+        },
+        "C1f_0c": {
+          "raw": {
+            "icc_across_teams": 0.2032,
+            "spearman_first_vs_second_team": 0.4066,
+            "mean_abs_change_sd": 0.438
+          },
+          "team_centred": {
+            "icc_across_teams": 0.2635,
+            "spearman_first_vs_second_team": 0.433,
+            "mean_abs_change_sd": 0.449
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1685,
+            0.1515
+          ]
+        },
+        "C1f_0w": {
+          "raw": {
+            "icc_across_teams": 0.3686,
+            "spearman_first_vs_second_team": 0.4154,
+            "mean_abs_change_sd": 0.5669
+          },
+          "team_centred": {
+            "icc_across_teams": 0.2593,
+            "spearman_first_vs_second_team": 0.3099,
+            "mean_abs_change_sd": 0.5848
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.5927,
+            0.2967
+          ]
+        },
+        "C1f_1c": {
+          "raw": {
+            "icc_across_teams": 0.5932,
+            "spearman_first_vs_second_team": 0.5956,
+            "mean_abs_change_sd": 0.721
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6486,
+            "spearman_first_vs_second_team": 0.5648,
+            "mean_abs_change_sd": 0.6561
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0173,
+            0.1306
+          ]
+        },
+        "C1f_1w": {
+          "raw": {
+            "icc_across_teams": 0.0346,
+            "spearman_first_vs_second_team": 0.2088,
+            "mean_abs_change_sd": 0.8108
+          },
+          "team_centred": {
+            "icc_across_teams": -0.0396,
+            "spearman_first_vs_second_team": -0.0681,
+            "mean_abs_change_sd": 0.8707
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3218,
+            0.1644
+          ]
+        },
+        "C1f_2c": {
+          "raw": {
+            "icc_across_teams": 0.5674,
+            "spearman_first_vs_second_team": 0.7011,
+            "mean_abs_change_sd": 0.7168
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5172,
+            "spearman_first_vs_second_team": 0.5253,
+            "mean_abs_change_sd": 0.7258
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3303,
+            0.076
+          ]
+        },
+        "C1f_2w": {
+          "raw": {
+            "icc_across_teams": 0.8631,
+            "spearman_first_vs_second_team": 0.7802,
+            "mean_abs_change_sd": 0.4324
+          },
+          "team_centred": {
+            "icc_across_teams": 0.9019,
+            "spearman_first_vs_second_team": 0.8637,
+            "mean_abs_change_sd": 0.3506
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0018,
+            0.1063
+          ]
+        },
+        "A4": {
+          "raw": {
+            "icc_across_teams": 0.5865,
+            "spearman_first_vs_second_team": 0.5516,
+            "mean_abs_change_sd": 0.783
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6028,
+            "spearman_first_vs_second_team": 0.5165,
+            "mean_abs_change_sd": 0.7327
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1876,
+            0.1288
+          ]
+        },
+        "B5": {
+          "raw": {
+            "icc_across_teams": 0.7739,
+            "spearman_first_vs_second_team": 0.644,
+            "mean_abs_change_sd": 0.8168
+          },
+          "team_centred": {
+            "icc_across_teams": 0.7443,
+            "spearman_first_vs_second_team": 0.5473,
+            "mean_abs_change_sd": 0.8289
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1027,
+            0.0221
+          ]
+        },
+        "C2": {
+          "raw": {
+            "icc_across_teams": 0.1471,
+            "spearman_first_vs_second_team": 0.2264,
+            "mean_abs_change_sd": 0.9081
+          },
+          "team_centred": {
+            "icc_across_teams": 0.2895,
+            "spearman_first_vs_second_team": 0.4725,
+            "mean_abs_change_sd": 0.6947
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0166,
+            0.4124
+          ]
+        },
+        "D3": {
+          "raw": {
+            "icc_across_teams": 0.8574,
+            "spearman_first_vs_second_team": 0.8154,
+            "mean_abs_change_sd": 0.4041
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8366,
+            "spearman_first_vs_second_team": 0.7802,
+            "mean_abs_change_sd": 0.5384
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.0904,
+            0.0576
+          ]
+        },
+        "D4": {
+          "raw": {
+            "icc_across_teams": 0.5587,
+            "spearman_first_vs_second_team": 0.4769,
+            "mean_abs_change_sd": 0.9004
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5863,
+            "spearman_first_vs_second_team": 0.4813,
+            "mean_abs_change_sd": 0.7542
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.1538,
+            0.107
+          ]
+        },
+        "D5": {
+          "raw": {
+            "icc_across_teams": 0.8694,
+            "spearman_first_vs_second_team": 0.811,
+            "mean_abs_change_sd": 0.503
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8563,
+            "spearman_first_vs_second_team": 0.7538,
+            "mean_abs_change_sd": 0.5537
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.06,
+            0.0182
+          ]
+        },
+        "D6": {
+          "raw": {
+            "icc_across_teams": 0.847,
+            "spearman_first_vs_second_team": 0.8989,
+            "mean_abs_change_sd": 0.3096
+          },
+          "team_centred": {
+            "icc_across_teams": 0.8567,
+            "spearman_first_vs_second_team": 0.9385,
+            "mean_abs_change_sd": 0.3489
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.064,
+            0.0852
+          ]
+        },
+        "A5nd": {
+          "raw": {
+            "icc_across_teams": 0.1616,
+            "spearman_first_vs_second_team": 0.0945,
+            "mean_abs_change_sd": 0.8319
+          },
+          "team_centred": {
+            "icc_across_teams": 0.3778,
+            "spearman_first_vs_second_team": 0.2176,
+            "mean_abs_change_sd": 0.4776
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3818,
+            0.8371
+          ]
+        },
+        "D2nd": {
+          "raw": {
+            "icc_across_teams": 0.2621,
+            "spearman_first_vs_second_team": 0.178,
+            "mean_abs_change_sd": 0.7383
+          },
+          "team_centred": {
+            "icc_across_teams": 0.5753,
+            "spearman_first_vs_second_team": 0.578,
+            "mean_abs_change_sd": 0.5539
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            0.0487,
+            0.5925
+          ]
+        },
+        "D1s": {
+          "raw": {
+            "icc_across_teams": 0.8094,
+            "spearman_first_vs_second_team": 0.7143,
+            "mean_abs_change_sd": 0.6166
+          },
+          "team_centred": {
+            "icc_across_teams": 0.6872,
+            "spearman_first_vs_second_team": 0.6967,
+            "mean_abs_change_sd": 0.7454
+          },
+          "icc_difference_team_centred_minus_raw_95": [
+            -0.3108,
+            -0.0014
+          ]
+        },
+        "D1_scaled_minus_raw_icc_across_teams": -0.0535
+      }
+    }
+  },
+  "ad1_location_block": {
+    "standardisation": "rank z-score within coarse role (season values)",
+    "grid_index": "C1_3x3_ij: i = depth third (0 own, 2 attacking), j = side (0 left, 2 right); folded: c = central (j = 1), w = wide (j = 0+2)",
+    "cell_r2_on_C3_C4_C5_and_squares": {
+      "C1_3x3_00": 0.7202,
+      "C1_3x3_01": 0.6512,
+      "C1_3x3_02": 0.7177,
+      "C1_3x3_10": 0.9012,
+      "C1_3x3_11": 0.8131,
+      "C1_3x3_12": 0.9165,
+      "C1_3x3_20": 0.8017,
+      "C1_3x3_21": 0.3221,
+      "C1_3x3_22": 0.8007,
+      "C1f_0c": 0.6512,
+      "C1f_0w": 0.3162,
+      "C1f_1c": 0.8131,
+      "C1f_1w": 0.2802,
+      "C1f_2c": 0.3221,
+      "C1f_2w": 0.7645
+    },
+    "cell_spearman_with_C3_C4_C5": {
+      "C1_3x3_00": {
+        "C3": -0.2237,
+        "C4": 0.0076,
+        "C5": 0.8
+      },
+      "C1_3x3_01": {
+        "C3": -0.6687,
+        "C4": -0.7267,
+        "C5": -0.0211
+      },
+      "C1_3x3_02": {
+        "C3": -0.1982,
+        "C4": 0.0029,
+        "C5": -0.8014
+      },
+      "C1_3x3_10": {
+        "C3": -0.0066,
+        "C4": 0.0713,
+        "C5": 0.9418
+      },
+      "C1_3x3_11": {
+        "C3": -0.5955,
+        "C4": -0.8802,
+        "C5": 0.0054
+      },
+      "C1_3x3_12": {
+        "C3": 0.0163,
+        "C4": 0.0409,
+        "C5": -0.9498
+      },
+      "C1_3x3_20": {
+        "C3": 0.4085,
+        "C4": 0.3419,
+        "C5": 0.7508
+      },
+      "C1_3x3_21": {
+        "C3": 0.1319,
+        "C4": -0.3882,
+        "C5": -0.0184
+      },
+      "C1_3x3_22": {
+        "C3": 0.4064,
+        "C4": 0.3006,
+        "C5": -0.7579
+      },
+      "C1f_0c": {
+        "C3": -0.6687,
+        "C4": -0.7267,
+        "C5": -0.0211
+      },
+      "C1f_0w": {
+        "C3": -0.3867,
+        "C4": 0.1264,
+        "C5": 0.0054
+      },
+      "C1f_1c": {
+        "C3": -0.5955,
+        "C4": -0.8802,
+        "C5": 0.0054
+      },
+      "C1f_1w": {
+        "C3": 0.1322,
+        "C4": 0.475,
+        "C5": 0.0456
+      },
+      "C1f_2c": {
+        "C3": 0.1319,
+        "C4": -0.3882,
+        "C5": -0.0184
+      },
+      "C1f_2w": {
+        "C3": 0.7275,
+        "C4": 0.7833,
+        "C5": -0.0014
+      }
+    },
+    "effective_dimension": {
+      "A_action_mix": {
+        "columns": 5,
+        "participation_ratio": 2.8604
+      },
+      "B_passing": {
+        "columns": 7,
+        "participation_ratio": 3.3056
+      },
+      "D_volume": {
+        "columns": 2,
+        "participation_ratio": 1.9532
+      },
+      "C_grid3x3_plus_C3_C4_C5": {
+        "columns": 12,
+        "participation_ratio": 3.3004
+      },
+      "C_folded_plus_C3_C4_C5": {
+        "columns": 9,
+        "participation_ratio": 3.5109
+      },
+      "C_C3_C4_C5_only": {
+        "columns": 3,
+        "participation_ratio": 2.5588
+      }
+    },
+    "variance_share": {
+      "grid3x3_plus_C3_C4_C5": {
+        "total_columns": 26,
+        "total_participation_ratio": 6.4769,
+        "equal_column_weights": {
+          "A_action_mix": 0.1923,
+          "B_passing": 0.2692,
+          "D_volume": 0.0769,
+          "C_location": 0.4615
+        },
+        "block_weight_proportional_to_effective_dimension": {
+          "A_action_mix": 0.2505,
+          "B_passing": 0.2895,
+          "D_volume": 0.171,
+          "C_location": 0.289
+        }
+      },
+      "folded_plus_C3_C4_C5": {
+        "total_columns": 23,
+        "total_participation_ratio": 6.0065,
+        "equal_column_weights": {
+          "A_action_mix": 0.2174,
+          "B_passing": 0.3043,
+          "D_volume": 0.087,
+          "C_location": 0.3913
+        },
+        "block_weight_proportional_to_effective_dimension": {
+          "A_action_mix": 0.2459,
+          "B_passing": 0.2842,
+          "D_volume": 0.1679,
+          "C_location": 0.3019
+        }
+      },
+      "C3_C4_C5_only": {
+        "total_columns": 17,
+        "total_participation_ratio": 5.802,
+        "equal_column_weights": {
+          "A_action_mix": 0.2941,
+          "B_passing": 0.4118,
+          "D_volume": 0.1176,
+          "C_location": 0.1765
+        },
+        "block_weight_proportional_to_effective_dimension": {
+          "A_action_mix": 0.2679,
+          "B_passing": 0.3096,
+          "D_volume": 0.1829,
+          "C_location": 0.2396
+        }
+      }
+    }
+  },
+  "memory": [
+    {
+      "step": "start phase 1.3 addendum",
+      "ws": 80,
+      "peak_ws": 80,
+      "commit": 540,
+      "peak_commit": 540
+    },
+    {
+      "step": "inputs loaded",
+      "ws": 263,
+      "peak_ws": 337,
+      "commit": 851,
+      "peak_commit": 923
+    },
+    {
+      "step": "AD1 location block done",
+      "ws": 271,
+      "peak_ws": 337,
+      "commit": 891,
+      "peak_commit": 923
+    },
+    {
+      "step": "disjoint sample 0 done",
+      "ws": 266,
+      "peak_ws": 337,
+      "commit": 866,
+      "peak_commit": 946
+    },
+    {
+      "step": "disjoint sample 1 done",
+      "ws": 271,
+      "peak_ws": 337,
+      "commit": 870,
+      "peak_commit": 946
+    },
+    {
+      "step": "disjoint sample 2 done",
+      "ws": 271,
+      "peak_ws": 337,
+      "commit": 871,
+      "peak_commit": 946
+    },
+    {
+      "step": "disjoint sample 3 done",
+      "ws": 274,
+      "peak_ws": 337,
+      "commit": 875,
+      "peak_commit": 946
+    },
+    {
+      "step": "disjoint sample 4 done",
+      "ws": 274,
+      "peak_ws": 337,
+      "commit": 874,
+      "peak_commit": 946
+    },
+    {
+      "step": "AD2 individual signal done",
+      "ws": 272,
+      "peak_ws": 337,
+      "commit": 867,
+      "peak_commit": 946
+    },
+    {
+      "step": "AD3 movers done",
+      "ws": 254,
+      "peak_ws": 337,
+      "commit": 849,
+      "peak_commit": 946
+    }
+  ],
+  "runtime_seconds": 24.8
+}

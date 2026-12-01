@@ -1,0 +1,1625 @@
+{
+  "scope": {
+    "leagues": [
+      "England",
+      "France",
+      "Germany",
+      "Italy",
+      "Spain"
+    ],
+    "tolerance_minutes": 2.0,
+    "thresholds_reported": [
+      600.0,
+      900.0,
+      1500.0
+    ],
+    "note": "Thresholds are reported, not approved; 900 is a provisional reference."
+  },
+  "classification": {
+    "max_substitutions_assumed": 3,
+    "classes": {
+      "ambiguous": {
+        "players": 3,
+        "team_matches": 3,
+        "by_league": {
+          "France": 2,
+          "England": 1
+        },
+        "recorded_substitutions": {
+          "2": 3
+        },
+        "events_per_player": {
+          "1": 2,
+          "6": 1
+        },
+        "compatible_candidates": {
+          "0": 1,
+          "8": 1,
+          "11": 1
+        },
+        "recorded_incoming_without_events": {
+          "1": 2,
+          "0": 1
+        }
+      },
+      "off_pitch_disciplinary": {
+        "players": 16,
+        "team_matches": 15,
+        "by_league": {
+          "Spain": 6,
+          "Italy": 5,
+          "England": 2,
+          "Germany": 2,
+          "France": 1
+        },
+        "recorded_substitutions": {
+          "3": 15,
+          "2": 1
+        },
+        "events_per_player": {
+          "1": 16
+        },
+        "compatible_candidates": {
+          "0": 8,
+          "2": 1,
+          "3": 3,
+          "7": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1
+        },
+        "recorded_incoming_without_events": {
+          "0": 16
+        }
+      },
+      "probable_missing_substitution": {
+        "players": 22,
+        "team_matches": 22,
+        "by_league": {
+          "Italy": 8,
+          "Germany": 6,
+          "England": 4,
+          "France": 3,
+          "Spain": 1
+        },
+        "recorded_substitutions": {
+          "2": 22
+        },
+        "events_per_player": {
+          "2": 1,
+          "4": 2,
+          "7": 1,
+          "8": 2,
+          "9": 2,
+          "10": 1,
+          "11": 1,
+          "14": 2,
+          "15": 1,
+          "20": 1,
+          "21": 1,
+          "22": 2,
+          "23": 2,
+          "27": 1,
+          "29": 1,
+          "41": 1
+        },
+        "compatible_candidates": {
+          "1": 19,
+          "2": 2,
+          "7": 1
+        },
+        "recorded_incoming_without_events": {
+          "0": 22
+        }
+      }
+    },
+    "suspect_events": {
+      "events": 8,
+      "by_type": {
+        "Pass": 4,
+        "Duel": 3,
+        "Free Kick": 1
+      },
+      "open_play": 7
+    }
+  },
+  "misattribution_impact": {
+    "attribution_suspect": {
+      "profiles_affected": 3,
+      "player_matches": 3,
+      "phase1_1_minutes_attributed__regulation": 1.0,
+      "phase1_1_events_counted__actual": 8,
+      "regulation": {
+        "minutes_removed_total": 1.0,
+        "profiles_left_with_zero_minutes": 0,
+        "rel_rate_change_quantiles": [
+          0.0,
+          0.0,
+          0.0003,
+          0.0003,
+          0.0003
+        ],
+        "eligible_900_changes": 0
+      },
+      "actual": {
+        "minutes_removed_total": 9.9,
+        "profiles_left_with_zero_minutes": 0,
+        "rel_rate_change_quantiles": [
+          0.0013,
+          0.0026,
+          0.0026,
+          0.0026,
+          0.0026
+        ],
+        "eligible_900_changes": 0
+      },
+      "teammates": {
+        "player_matches": 51,
+        "flagged_R08t_in_phase1_1": 51,
+        "exposure_class_now": {
+          "exact": 23,
+          "possible_replaced_player": 19,
+          "substitution_interval": 8,
+          "red_card_interval": 1
+        }
+      }
+    },
+    "off_pitch_disciplinary": {
+      "profiles_affected": 16,
+      "player_matches": 16,
+      "phase1_1_minutes_attributed__regulation": 204.0,
+      "phase1_1_events_counted__actual": 16,
+      "regulation": {
+        "minutes_removed_total": 204.0,
+        "profiles_left_with_zero_minutes": 1,
+        "rel_rate_change_quantiles": [
+          0.0,
+          0.0004,
+          0.112,
+          0.8516,
+          0.9643
+        ],
+        "eligible_900_changes": 0
+      },
+      "actual": {
+        "minutes_removed_total": 241.4,
+        "profiles_left_with_zero_minutes": 1,
+        "rel_rate_change_quantiles": [
+          0.0003,
+          0.0139,
+          0.1439,
+          0.8123,
+          0.9181
+        ],
+        "eligible_900_changes": 0
+      },
+      "teammates": {
+        "player_matches": 278,
+        "flagged_R08t_in_phase1_1": 278,
+        "exposure_class_now": {
+          "exact": 187,
+          "substitution_interval": 87,
+          "red_card_interval": 4
+        }
+      }
+    }
+  },
+  "exposure": {
+    "exposure_class": {
+      "exact": 47684,
+      "substitution_interval": 20730,
+      "red_card_interval": 323,
+      "record_event_conflict": 60,
+      "possible_replaced_player": 49,
+      "unrecorded_probable_missing_substitution": 22,
+      "unrecorded_off_pitch_disciplinary": 16,
+      "unrecorded_ambiguous": 3
+    },
+    "unreliable_player_matches": 61,
+    "unreliable_by_class": {
+      "record_event_conflict": 60,
+      "unrecorded_ambiguous": 1
+    },
+    "regulation": {
+      "lo_gt_hi": 0,
+      "width_quantiles_by_class": {
+        "substitution_interval": [
+          0.0,
+          2.295,
+          4.0,
+          4.0,
+          7.019
+        ],
+        "exact": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unrecorded_off_pitch_disciplinary": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "red_card_interval": [
+          0.0,
+          2.469,
+          3.457,
+          4.924,
+          5.372
+        ],
+        "possible_replaced_player": [
+          0.0,
+          5.059,
+          31.341,
+          44.46,
+          47.472
+        ],
+        "unrecorded_probable_missing_substitution": [
+          1.295,
+          3.568,
+          5.851,
+          14.187,
+          16.23
+        ],
+        "record_event_conflict": [
+          0.0,
+          22.0,
+          90.0,
+          90.0,
+          90.0
+        ],
+        "unrecorded_ambiguous": [
+          6.057,
+          6.211,
+          73.242,
+          88.324,
+          90.0
+        ]
+      },
+      "phase1_1_point_above_hi": 1998,
+      "phase1_1_point_above_hi_max": 57.0,
+      "phase1_1_point_above_hi_by_class": {
+        "substitution_interval": 1990,
+        "unrecorded_off_pitch_disciplinary": 8
+      },
+      "phase1_1_point_below_lo": 1,
+      "phase1_1_point_below_lo_max": 1.0,
+      "team_matches_sum_lo_above_11T": 0,
+      "clean_team_matches_sum_hi_below_11T": 0
+    },
+    "actual": {
+      "lo_gt_hi": 0,
+      "width_quantiles_by_class": {
+        "substitution_interval": [
+          0.041,
+          2.375,
+          4.0,
+          4.0,
+          7.019
+        ],
+        "exact": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unrecorded_off_pitch_disciplinary": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "red_card_interval": [
+          0.0,
+          2.563,
+          4.0,
+          5.589,
+          6.26
+        ],
+        "possible_replaced_player": [
+          1.041,
+          9.979,
+          32.718,
+          47.634,
+          52.776
+        ],
+        "unrecorded_probable_missing_substitution": [
+          1.645,
+          3.636,
+          5.851,
+          14.187,
+          16.23
+        ],
+        "record_event_conflict": [
+          6.365,
+          57.532,
+          98.409,
+          106.069,
+          107.286
+        ],
+        "unrecorded_ambiguous": [
+          12.083,
+          13.904,
+          81.484,
+          96.689,
+          98.379
+        ]
+      },
+      "phase1_1_point_above_hi": 2082,
+      "phase1_1_point_above_hi_max": 64.012,
+      "phase1_1_point_above_hi_by_class": {
+        "substitution_interval": 2066,
+        "unrecorded_off_pitch_disciplinary": 16
+      },
+      "phase1_1_point_below_lo": 0,
+      "phase1_1_point_below_lo_max": 0.0,
+      "team_matches_sum_lo_above_11T": 0,
+      "clean_team_matches_sum_hi_below_11T": 0
+    }
+  },
+  "eligibility": {
+    "outfield_profiles": 2419,
+    "600__regulation": {
+      "status_counts": {
+        "certainly_eligible": 1710,
+        "certainly_ineligible": 693,
+        "uncertain": 15,
+        "unresolved": 1
+      },
+      "scenario_eligible": {
+        "conservative": 1710,
+        "permissive": 1726,
+        "phase1_1_point": 1716,
+        "phase1_1_team_match_exclusion": 1710
+      },
+      "scenario_eligible_by_league": {
+        "conservative": {
+          "England": 338,
+          "France": 352,
+          "Germany": 311,
+          "Italy": 351,
+          "Spain": 358
+        },
+        "permissive": {
+          "England": 342,
+          "France": 355,
+          "Germany": 317,
+          "Italy": 352,
+          "Spain": 360
+        },
+        "phase1_1_point": {
+          "England": 339,
+          "France": 355,
+          "Germany": 312,
+          "Italy": 351,
+          "Spain": 359
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 339,
+          "France": 355,
+          "Germany": 312,
+          "Italy": 346,
+          "Spain": 358
+        }
+      },
+      "status_by_league": {
+        "England": {
+          "certainly_eligible": 338,
+          "certainly_ineligible": 135,
+          "uncertain": 4,
+          "unresolved": 0
+        },
+        "France": {
+          "certainly_eligible": 352,
+          "certainly_ineligible": 146,
+          "uncertain": 3,
+          "unresolved": 0
+        },
+        "Germany": {
+          "certainly_eligible": 311,
+          "certainly_ineligible": 123,
+          "uncertain": 6,
+          "unresolved": 0
+        },
+        "Italy": {
+          "certainly_eligible": 351,
+          "certainly_ineligible": 142,
+          "uncertain": 0,
+          "unresolved": 1
+        },
+        "Spain": {
+          "certainly_eligible": 358,
+          "certainly_ineligible": 147,
+          "uncertain": 2,
+          "unresolved": 0
+        }
+      },
+      "status_by_band": {
+        "<450": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 602,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "450-900": {
+          "certainly_eligible": 204,
+          "certainly_ineligible": 91,
+          "uncertain": 15,
+          "unresolved": 1
+        },
+        "900-1500": {
+          "certainly_eligible": 421,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        ">=1500": {
+          "certainly_eligible": 1085,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        }
+      },
+      "status_by_role": {
+        "DF": {
+          "certainly_eligible": 672,
+          "certainly_ineligible": 223,
+          "uncertain": 1,
+          "unresolved": 0
+        },
+        "FW": {
+          "certainly_eligible": 376,
+          "certainly_ineligible": 192,
+          "uncertain": 6,
+          "unresolved": 0
+        },
+        "MD": {
+          "certainly_eligible": 662,
+          "certainly_ineligible": 278,
+          "uncertain": 8,
+          "unresolved": 1
+        }
+      },
+      "exclusion_vs_conservative": {
+        "eligible_in_conservative_not_in_exclusion": 5,
+        "eligible_in_exclusion_not_in_conservative": 5
+      },
+      "point_vs_bounds": {
+        "point_eligible_but_not_certain": 6,
+        "point_ineligible_but_not_certainly_ineligible": 10
+      },
+      "league_share_among_eligible": {
+        "conservative": {
+          "England": 0.1977,
+          "France": 0.2058,
+          "Germany": 0.1819,
+          "Italy": 0.2053,
+          "Spain": 0.2094
+        },
+        "permissive": {
+          "England": 0.1981,
+          "France": 0.2057,
+          "Germany": 0.1837,
+          "Italy": 0.2039,
+          "Spain": 0.2086
+        },
+        "phase1_1_point": {
+          "England": 0.1976,
+          "France": 0.2069,
+          "Germany": 0.1818,
+          "Italy": 0.2045,
+          "Spain": 0.2092
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 0.1982,
+          "France": 0.2076,
+          "Germany": 0.1825,
+          "Italy": 0.2023,
+          "Spain": 0.2094
+        }
+      }
+    },
+    "900__regulation": {
+      "status_counts": {
+        "certainly_eligible": 1492,
+        "certainly_ineligible": 902,
+        "uncertain": 23,
+        "unresolved": 2
+      },
+      "scenario_eligible": {
+        "conservative": 1492,
+        "permissive": 1517,
+        "phase1_1_point": 1506,
+        "phase1_1_team_match_exclusion": 1493
+      },
+      "scenario_eligible_by_league": {
+        "conservative": {
+          "England": 305,
+          "France": 303,
+          "Germany": 267,
+          "Italy": 301,
+          "Spain": 316
+        },
+        "permissive": {
+          "England": 306,
+          "France": 311,
+          "Germany": 272,
+          "Italy": 307,
+          "Spain": 321
+        },
+        "phase1_1_point": {
+          "England": 306,
+          "France": 306,
+          "Germany": 269,
+          "Italy": 306,
+          "Spain": 319
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 305,
+          "France": 305,
+          "Germany": 266,
+          "Italy": 303,
+          "Spain": 314
+        }
+      },
+      "status_by_league": {
+        "England": {
+          "certainly_eligible": 305,
+          "certainly_ineligible": 171,
+          "uncertain": 1,
+          "unresolved": 0
+        },
+        "France": {
+          "certainly_eligible": 303,
+          "certainly_ineligible": 190,
+          "uncertain": 7,
+          "unresolved": 1
+        },
+        "Germany": {
+          "certainly_eligible": 267,
+          "certainly_ineligible": 168,
+          "uncertain": 5,
+          "unresolved": 0
+        },
+        "Italy": {
+          "certainly_eligible": 301,
+          "certainly_ineligible": 187,
+          "uncertain": 5,
+          "unresolved": 1
+        },
+        "Spain": {
+          "certainly_eligible": 316,
+          "certainly_ineligible": 186,
+          "uncertain": 5,
+          "unresolved": 0
+        }
+      },
+      "status_by_band": {
+        "<450": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 602,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "450-900": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 300,
+          "uncertain": 10,
+          "unresolved": 1
+        },
+        "900-1500": {
+          "certainly_eligible": 407,
+          "certainly_ineligible": 0,
+          "uncertain": 13,
+          "unresolved": 1
+        },
+        ">=1500": {
+          "certainly_eligible": 1085,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        }
+      },
+      "status_by_role": {
+        "DF": {
+          "certainly_eligible": 598,
+          "certainly_ineligible": 293,
+          "uncertain": 5,
+          "unresolved": 0
+        },
+        "FW": {
+          "certainly_eligible": 313,
+          "certainly_ineligible": 250,
+          "uncertain": 10,
+          "unresolved": 1
+        },
+        "MD": {
+          "certainly_eligible": 581,
+          "certainly_ineligible": 359,
+          "uncertain": 8,
+          "unresolved": 1
+        }
+      },
+      "exclusion_vs_conservative": {
+        "eligible_in_conservative_not_in_exclusion": 10,
+        "eligible_in_exclusion_not_in_conservative": 11
+      },
+      "point_vs_bounds": {
+        "point_eligible_but_not_certain": 14,
+        "point_ineligible_but_not_certainly_ineligible": 11
+      },
+      "league_share_among_eligible": {
+        "conservative": {
+          "England": 0.2044,
+          "France": 0.2031,
+          "Germany": 0.179,
+          "Italy": 0.2017,
+          "Spain": 0.2118
+        },
+        "permissive": {
+          "England": 0.2017,
+          "France": 0.205,
+          "Germany": 0.1793,
+          "Italy": 0.2024,
+          "Spain": 0.2116
+        },
+        "phase1_1_point": {
+          "England": 0.2032,
+          "France": 0.2032,
+          "Germany": 0.1786,
+          "Italy": 0.2032,
+          "Spain": 0.2118
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 0.2043,
+          "France": 0.2043,
+          "Germany": 0.1782,
+          "Italy": 0.2029,
+          "Spain": 0.2103
+        }
+      }
+    },
+    "1500__regulation": {
+      "status_counts": {
+        "certainly_ineligible": 1325,
+        "certainly_eligible": 1074,
+        "uncertain": 18,
+        "unresolved": 2
+      },
+      "scenario_eligible": {
+        "conservative": 1074,
+        "permissive": 1094,
+        "phase1_1_point": 1085,
+        "phase1_1_team_match_exclusion": 1065
+      },
+      "scenario_eligible_by_league": {
+        "conservative": {
+          "England": 232,
+          "France": 228,
+          "Germany": 179,
+          "Italy": 215,
+          "Spain": 220
+        },
+        "permissive": {
+          "England": 235,
+          "France": 232,
+          "Germany": 183,
+          "Italy": 219,
+          "Spain": 225
+        },
+        "phase1_1_point": {
+          "England": 234,
+          "France": 229,
+          "Germany": 183,
+          "Italy": 218,
+          "Spain": 221
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 229,
+          "France": 227,
+          "Germany": 178,
+          "Italy": 210,
+          "Spain": 221
+        }
+      },
+      "status_by_league": {
+        "England": {
+          "certainly_eligible": 232,
+          "certainly_ineligible": 242,
+          "uncertain": 2,
+          "unresolved": 1
+        },
+        "France": {
+          "certainly_eligible": 228,
+          "certainly_ineligible": 269,
+          "uncertain": 3,
+          "unresolved": 1
+        },
+        "Germany": {
+          "certainly_eligible": 179,
+          "certainly_ineligible": 257,
+          "uncertain": 4,
+          "unresolved": 0
+        },
+        "Italy": {
+          "certainly_eligible": 215,
+          "certainly_ineligible": 275,
+          "uncertain": 4,
+          "unresolved": 0
+        },
+        "Spain": {
+          "certainly_eligible": 220,
+          "certainly_ineligible": 282,
+          "uncertain": 5,
+          "unresolved": 0
+        }
+      },
+      "status_by_band": {
+        "<450": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 602,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "450-900": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 311,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "900-1500": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 412,
+          "uncertain": 7,
+          "unresolved": 2
+        },
+        ">=1500": {
+          "certainly_eligible": 1074,
+          "certainly_ineligible": 0,
+          "uncertain": 11,
+          "unresolved": 0
+        }
+      },
+      "status_by_role": {
+        "DF": {
+          "certainly_eligible": 449,
+          "certainly_ineligible": 442,
+          "uncertain": 5,
+          "unresolved": 0
+        },
+        "FW": {
+          "certainly_eligible": 217,
+          "certainly_ineligible": 349,
+          "uncertain": 6,
+          "unresolved": 2
+        },
+        "MD": {
+          "certainly_eligible": 408,
+          "certainly_ineligible": 534,
+          "uncertain": 7,
+          "unresolved": 0
+        }
+      },
+      "exclusion_vs_conservative": {
+        "eligible_in_conservative_not_in_exclusion": 16,
+        "eligible_in_exclusion_not_in_conservative": 7
+      },
+      "point_vs_bounds": {
+        "point_eligible_but_not_certain": 11,
+        "point_ineligible_but_not_certainly_ineligible": 9
+      },
+      "league_share_among_eligible": {
+        "conservative": {
+          "England": 0.216,
+          "France": 0.2123,
+          "Germany": 0.1667,
+          "Italy": 0.2002,
+          "Spain": 0.2048
+        },
+        "permissive": {
+          "England": 0.2148,
+          "France": 0.2121,
+          "Germany": 0.1673,
+          "Italy": 0.2002,
+          "Spain": 0.2057
+        },
+        "phase1_1_point": {
+          "England": 0.2157,
+          "France": 0.2111,
+          "Germany": 0.1687,
+          "Italy": 0.2009,
+          "Spain": 0.2037
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 0.215,
+          "France": 0.2131,
+          "Germany": 0.1671,
+          "Italy": 0.1972,
+          "Spain": 0.2075
+        }
+      }
+    },
+    "600__actual": {
+      "status_counts": {
+        "certainly_eligible": 1738,
+        "certainly_ineligible": 669,
+        "uncertain": 11,
+        "unresolved": 1
+      },
+      "scenario_eligible": {
+        "conservative": 1738,
+        "permissive": 1750,
+        "phase1_1_point": 1743,
+        "phase1_1_team_match_exclusion": 1736
+      },
+      "scenario_eligible_by_league": {
+        "conservative": {
+          "England": 344,
+          "France": 357,
+          "Germany": 318,
+          "Italy": 358,
+          "Spain": 361
+        },
+        "permissive": {
+          "England": 346,
+          "France": 359,
+          "Germany": 319,
+          "Italy": 361,
+          "Spain": 365
+        },
+        "phase1_1_point": {
+          "England": 345,
+          "France": 358,
+          "Germany": 318,
+          "Italy": 360,
+          "Spain": 362
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 344,
+          "France": 358,
+          "Germany": 317,
+          "Italy": 356,
+          "Spain": 361
+        }
+      },
+      "status_by_league": {
+        "England": {
+          "certainly_eligible": 344,
+          "certainly_ineligible": 131,
+          "uncertain": 2,
+          "unresolved": 0
+        },
+        "France": {
+          "certainly_eligible": 357,
+          "certainly_ineligible": 142,
+          "uncertain": 2,
+          "unresolved": 0
+        },
+        "Germany": {
+          "certainly_eligible": 318,
+          "certainly_ineligible": 121,
+          "uncertain": 1,
+          "unresolved": 0
+        },
+        "Italy": {
+          "certainly_eligible": 358,
+          "certainly_ineligible": 133,
+          "uncertain": 2,
+          "unresolved": 1
+        },
+        "Spain": {
+          "certainly_eligible": 361,
+          "certainly_ineligible": 142,
+          "uncertain": 4,
+          "unresolved": 0
+        }
+      },
+      "status_by_band": {
+        "<450": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 602,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "450-900": {
+          "certainly_eligible": 232,
+          "certainly_ineligible": 67,
+          "uncertain": 11,
+          "unresolved": 1
+        },
+        "900-1500": {
+          "certainly_eligible": 421,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        ">=1500": {
+          "certainly_eligible": 1085,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        }
+      },
+      "status_by_role": {
+        "DF": {
+          "certainly_eligible": 677,
+          "certainly_ineligible": 218,
+          "uncertain": 1,
+          "unresolved": 0
+        },
+        "FW": {
+          "certainly_eligible": 384,
+          "certainly_ineligible": 185,
+          "uncertain": 5,
+          "unresolved": 0
+        },
+        "MD": {
+          "certainly_eligible": 677,
+          "certainly_ineligible": 266,
+          "uncertain": 5,
+          "unresolved": 1
+        }
+      },
+      "exclusion_vs_conservative": {
+        "eligible_in_conservative_not_in_exclusion": 7,
+        "eligible_in_exclusion_not_in_conservative": 5
+      },
+      "point_vs_bounds": {
+        "point_eligible_but_not_certain": 5,
+        "point_ineligible_but_not_certainly_ineligible": 7
+      },
+      "league_share_among_eligible": {
+        "conservative": {
+          "England": 0.1979,
+          "France": 0.2054,
+          "Germany": 0.183,
+          "Italy": 0.206,
+          "Spain": 0.2077
+        },
+        "permissive": {
+          "England": 0.1977,
+          "France": 0.2051,
+          "Germany": 0.1823,
+          "Italy": 0.2063,
+          "Spain": 0.2086
+        },
+        "phase1_1_point": {
+          "England": 0.1979,
+          "France": 0.2054,
+          "Germany": 0.1824,
+          "Italy": 0.2065,
+          "Spain": 0.2077
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 0.1982,
+          "France": 0.2062,
+          "Germany": 0.1826,
+          "Italy": 0.2051,
+          "Spain": 0.2079
+        }
+      }
+    },
+    "900__actual": {
+      "status_counts": {
+        "certainly_eligible": 1531,
+        "certainly_ineligible": 860,
+        "uncertain": 26,
+        "unresolved": 2
+      },
+      "scenario_eligible": {
+        "conservative": 1531,
+        "permissive": 1559,
+        "phase1_1_point": 1545,
+        "phase1_1_team_match_exclusion": 1539
+      },
+      "scenario_eligible_by_league": {
+        "conservative": {
+          "England": 310,
+          "France": 312,
+          "Germany": 275,
+          "Italy": 309,
+          "Spain": 325
+        },
+        "permissive": {
+          "England": 316,
+          "France": 325,
+          "Germany": 277,
+          "Italy": 314,
+          "Spain": 327
+        },
+        "phase1_1_point": {
+          "England": 311,
+          "France": 320,
+          "Germany": 277,
+          "Italy": 311,
+          "Spain": 326
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 310,
+          "France": 318,
+          "Germany": 276,
+          "Italy": 311,
+          "Spain": 324
+        }
+      },
+      "status_by_league": {
+        "England": {
+          "certainly_eligible": 310,
+          "certainly_ineligible": 161,
+          "uncertain": 6,
+          "unresolved": 0
+        },
+        "France": {
+          "certainly_eligible": 312,
+          "certainly_ineligible": 176,
+          "uncertain": 11,
+          "unresolved": 2
+        },
+        "Germany": {
+          "certainly_eligible": 275,
+          "certainly_ineligible": 163,
+          "uncertain": 2,
+          "unresolved": 0
+        },
+        "Italy": {
+          "certainly_eligible": 309,
+          "certainly_ineligible": 180,
+          "uncertain": 5,
+          "unresolved": 0
+        },
+        "Spain": {
+          "certainly_eligible": 325,
+          "certainly_ineligible": 180,
+          "uncertain": 2,
+          "unresolved": 0
+        }
+      },
+      "status_by_band": {
+        "<450": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 602,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "450-900": {
+          "certainly_eligible": 25,
+          "certainly_ineligible": 258,
+          "uncertain": 26,
+          "unresolved": 2
+        },
+        "900-1500": {
+          "certainly_eligible": 421,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        ">=1500": {
+          "certainly_eligible": 1085,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        }
+      },
+      "status_by_role": {
+        "DF": {
+          "certainly_eligible": 610,
+          "certainly_ineligible": 283,
+          "uncertain": 3,
+          "unresolved": 0
+        },
+        "FW": {
+          "certainly_eligible": 328,
+          "certainly_ineligible": 231,
+          "uncertain": 13,
+          "unresolved": 2
+        },
+        "MD": {
+          "certainly_eligible": 593,
+          "certainly_ineligible": 346,
+          "uncertain": 10,
+          "unresolved": 0
+        }
+      },
+      "exclusion_vs_conservative": {
+        "eligible_in_conservative_not_in_exclusion": 6,
+        "eligible_in_exclusion_not_in_conservative": 14
+      },
+      "point_vs_bounds": {
+        "point_eligible_but_not_certain": 14,
+        "point_ineligible_but_not_certainly_ineligible": 14
+      },
+      "league_share_among_eligible": {
+        "conservative": {
+          "England": 0.2025,
+          "France": 0.2038,
+          "Germany": 0.1796,
+          "Italy": 0.2018,
+          "Spain": 0.2123
+        },
+        "permissive": {
+          "England": 0.2027,
+          "France": 0.2085,
+          "Germany": 0.1777,
+          "Italy": 0.2014,
+          "Spain": 0.2097
+        },
+        "phase1_1_point": {
+          "England": 0.2013,
+          "France": 0.2071,
+          "Germany": 0.1793,
+          "Italy": 0.2013,
+          "Spain": 0.211
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 0.2014,
+          "France": 0.2066,
+          "Germany": 0.1793,
+          "Italy": 0.2021,
+          "Spain": 0.2105
+        }
+      }
+    },
+    "1500__actual": {
+      "status_counts": {
+        "certainly_ineligible": 1282,
+        "certainly_eligible": 1119,
+        "uncertain": 17,
+        "unresolved": 1
+      },
+      "scenario_eligible": {
+        "conservative": 1119,
+        "permissive": 1137,
+        "phase1_1_point": 1128,
+        "phase1_1_team_match_exclusion": 1116
+      },
+      "scenario_eligible_by_league": {
+        "conservative": {
+          "England": 242,
+          "France": 238,
+          "Germany": 187,
+          "Italy": 225,
+          "Spain": 227
+        },
+        "permissive": {
+          "England": 244,
+          "France": 243,
+          "Germany": 191,
+          "Italy": 226,
+          "Spain": 233
+        },
+        "phase1_1_point": {
+          "England": 243,
+          "France": 240,
+          "Germany": 190,
+          "Italy": 225,
+          "Spain": 230
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 242,
+          "France": 237,
+          "Germany": 186,
+          "Italy": 222,
+          "Spain": 229
+        }
+      },
+      "status_by_league": {
+        "England": {
+          "certainly_eligible": 242,
+          "certainly_ineligible": 233,
+          "uncertain": 1,
+          "unresolved": 1
+        },
+        "France": {
+          "certainly_eligible": 238,
+          "certainly_ineligible": 258,
+          "uncertain": 5,
+          "unresolved": 0
+        },
+        "Germany": {
+          "certainly_eligible": 187,
+          "certainly_ineligible": 249,
+          "uncertain": 4,
+          "unresolved": 0
+        },
+        "Italy": {
+          "certainly_eligible": 225,
+          "certainly_ineligible": 268,
+          "uncertain": 1,
+          "unresolved": 0
+        },
+        "Spain": {
+          "certainly_eligible": 227,
+          "certainly_ineligible": 274,
+          "uncertain": 6,
+          "unresolved": 0
+        }
+      },
+      "status_by_band": {
+        "<450": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 602,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "450-900": {
+          "certainly_eligible": 0,
+          "certainly_ineligible": 311,
+          "uncertain": 0,
+          "unresolved": 0
+        },
+        "900-1500": {
+          "certainly_eligible": 34,
+          "certainly_ineligible": 369,
+          "uncertain": 17,
+          "unresolved": 1
+        },
+        ">=1500": {
+          "certainly_eligible": 1085,
+          "certainly_ineligible": 0,
+          "uncertain": 0,
+          "unresolved": 0
+        }
+      },
+      "status_by_role": {
+        "DF": {
+          "certainly_eligible": 470,
+          "certainly_ineligible": 422,
+          "uncertain": 4,
+          "unresolved": 0
+        },
+        "FW": {
+          "certainly_eligible": 227,
+          "certainly_ineligible": 345,
+          "uncertain": 2,
+          "unresolved": 0
+        },
+        "MD": {
+          "certainly_eligible": 422,
+          "certainly_ineligible": 515,
+          "uncertain": 11,
+          "unresolved": 1
+        }
+      },
+      "exclusion_vs_conservative": {
+        "eligible_in_conservative_not_in_exclusion": 9,
+        "eligible_in_exclusion_not_in_conservative": 6
+      },
+      "point_vs_bounds": {
+        "point_eligible_but_not_certain": 9,
+        "point_ineligible_but_not_certainly_ineligible": 9
+      },
+      "league_share_among_eligible": {
+        "conservative": {
+          "England": 0.2163,
+          "France": 0.2127,
+          "Germany": 0.1671,
+          "Italy": 0.2011,
+          "Spain": 0.2029
+        },
+        "permissive": {
+          "England": 0.2146,
+          "France": 0.2137,
+          "Germany": 0.168,
+          "Italy": 0.1988,
+          "Spain": 0.2049
+        },
+        "phase1_1_point": {
+          "England": 0.2154,
+          "France": 0.2128,
+          "Germany": 0.1684,
+          "Italy": 0.1995,
+          "Spain": 0.2039
+        },
+        "phase1_1_team_match_exclusion": {
+          "England": 0.2168,
+          "France": 0.2124,
+          "Germany": 0.1667,
+          "Italy": 0.1989,
+          "Spain": 0.2052
+        }
+      }
+    }
+  },
+  "rate_intervals_900_conservative": {
+    "profiles": 1492,
+    "regulation": {
+      "relative_width_quantiles": [
+        0.0,
+        0.01105,
+        0.03425,
+        0.05432,
+        0.09214
+      ],
+      "profiles_width_over_1pct": 801,
+      "profiles_width_over_0.1pct": 1394
+    },
+    "actual": {
+      "relative_width_quantiles": [
+        0.0,
+        0.01101,
+        0.03326,
+        0.05326,
+        0.09222
+      ],
+      "profiles_width_over_1pct": 794,
+      "profiles_width_over_0.1pct": 1397
+    }
+  },
+  "possession": {
+    "max_share_sum_deviation": 0.0,
+    "comparison": {
+      "team_matches": 3652,
+      "regulation": {
+        "pearson_pass_vs_on_ball": 0.9919,
+        "spearman_pass_vs_on_ball": 0.994,
+        "mean_abs_difference": 0.0439,
+        "p95_abs_difference": 0.102,
+        "pass_share_sd": 0.1255,
+        "on_ball_share_sd": 0.0733,
+        "pass_share_range": [
+          0.15,
+          0.85
+        ],
+        "on_ball_share_range": [
+          0.248,
+          0.752
+        ],
+        "home_mean": {
+          "pass_share": 0.5136,
+          "on_ball_share": 0.5078
+        }
+      },
+      "actual": {
+        "pearson_pass_vs_on_ball": 0.9916,
+        "spearman_pass_vs_on_ball": 0.9939,
+        "mean_abs_difference": 0.0441,
+        "p95_abs_difference": 0.1015,
+        "pass_share_sd": 0.1248,
+        "on_ball_share_sd": 0.0723,
+        "pass_share_range": [
+          0.152,
+          0.848
+        ],
+        "on_ball_share_range": [
+          0.257,
+          0.743
+        ],
+        "home_mean": {
+          "pass_share": 0.5133,
+          "on_ball_share": 0.5076
+        }
+      },
+      "regulation_vs_actual_pearson": {
+        "pass_share": 0.99804,
+        "on_ball_share": 0.99817
+      },
+      "pass_share_share_of_variance_between_teams": 0.3325,
+      "on_ball_share_share_of_variance_between_teams": 0.3481,
+      "by_league_pass_share_sd": {
+        "England": 0.1462,
+        "France": 0.1187,
+        "Germany": 0.1215,
+        "Italy": 0.1202,
+        "Spain": 0.1181
+      }
+    }
+  },
+  "league_coverage": {
+    "regulation_events_per_match_by_type": {
+      "England": {
+        "Duel": 432.9,
+        "Foul": 19.7,
+        "Free Kick": 88.7,
+        "Goalkeeper leaving line": 3.0,
+        "Interruption": 67.8,
+        "Offside": 3.8,
+        "Others on the ball": 125.9,
+        "Pass": 819.3,
+        "Save attempt": 8.2,
+        "Shot": 20.7
+      },
+      "France": {
+        "Duel": 426.6,
+        "Foul": 25.3,
+        "Free Kick": 96.4,
+        "Goalkeeper leaving line": 3.0,
+        "Interruption": 69.5,
+        "Offside": 3.8,
+        "Others on the ball": 127.0,
+        "Pass": 806.7,
+        "Save attempt": 8.5,
+        "Shot": 20.6
+      },
+      "Germany": {
+        "Duel": 446.9,
+        "Foul": 26.8,
+        "Free Kick": 96.0,
+        "Goalkeeper leaving line": 2.8,
+        "Interruption": 67.6,
+        "Offside": 3.8,
+        "Others on the ball": 125.7,
+        "Pass": 823.2,
+        "Save attempt": 8.6,
+        "Shot": 21.3
+      },
+      "Italy": {
+        "Duel": 412.7,
+        "Foul": 24.5,
+        "Free Kick": 93.2,
+        "Goalkeeper leaving line": 2.7,
+        "Interruption": 66.8,
+        "Offside": 4.0,
+        "Others on the ball": 129.5,
+        "Pass": 845.1,
+        "Save attempt": 8.8,
+        "Shot": 21.8
+      },
+      "Spain": {
+        "Duel": 430.1,
+        "Foul": 27.2,
+        "Free Kick": 94.7,
+        "Goalkeeper leaving line": 3.1,
+        "Interruption": 65.3,
+        "Offside": 4.7,
+        "Others on the ball": 121.3,
+        "Pass": 809.0,
+        "Save attempt": 8.5,
+        "Shot": 19.9
+      }
+    },
+    "regulation_type_shares": {
+      "England": {
+        "Duel": 0.2723,
+        "Foul": 0.0124,
+        "Free Kick": 0.0558,
+        "Goalkeeper leaving line": 0.0019,
+        "Interruption": 0.0426,
+        "Offside": 0.0024,
+        "Others on the ball": 0.0792,
+        "Pass": 0.5153,
+        "Save attempt": 0.0051,
+        "Shot": 0.013
+      },
+      "France": {
+        "Duel": 0.2687,
+        "Foul": 0.0159,
+        "Free Kick": 0.0608,
+        "Goalkeeper leaving line": 0.0019,
+        "Interruption": 0.0438,
+        "Offside": 0.0024,
+        "Others on the ball": 0.08,
+        "Pass": 0.5082,
+        "Save attempt": 0.0053,
+        "Shot": 0.013
+      },
+      "Germany": {
+        "Duel": 0.2754,
+        "Foul": 0.0165,
+        "Free Kick": 0.0592,
+        "Goalkeeper leaving line": 0.0017,
+        "Interruption": 0.0417,
+        "Offside": 0.0023,
+        "Others on the ball": 0.0775,
+        "Pass": 0.5073,
+        "Save attempt": 0.0053,
+        "Shot": 0.0131
+      },
+      "Italy": {
+        "Duel": 0.2565,
+        "Foul": 0.0152,
+        "Free Kick": 0.0579,
+        "Goalkeeper leaving line": 0.0017,
+        "Interruption": 0.0415,
+        "Offside": 0.0025,
+        "Others on the ball": 0.0805,
+        "Pass": 0.5252,
+        "Save attempt": 0.0054,
+        "Shot": 0.0135
+      },
+      "Spain": {
+        "Duel": 0.2716,
+        "Foul": 0.0172,
+        "Free Kick": 0.0598,
+        "Goalkeeper leaving line": 0.0019,
+        "Interruption": 0.0412,
+        "Offside": 0.003,
+        "Others on the ball": 0.0766,
+        "Pass": 0.5108,
+        "Save attempt": 0.0054,
+        "Shot": 0.0125
+      }
+    },
+    "unattributed_share_by_type": {
+      "England": {
+        "Duel": 0.1025,
+        "Free Kick": 0.0625,
+        "Pass": 0.0
+      },
+      "France": {
+        "Duel": 0.0983,
+        "Free Kick": 0.0638,
+        "Pass": 0.0
+      },
+      "Germany": {
+        "Duel": 0.0964,
+        "Free Kick": 0.0492,
+        "Pass": 0.0
+      },
+      "Italy": {
+        "Duel": 0.1001,
+        "Free Kick": 0.0755,
+        "Pass": 0.0
+      },
+      "Spain": {
+        "Duel": 0.102,
+        "Free Kick": 0.0774,
+        "Pass": 0.0
+      }
+    },
+    "stoppage_minutes_per_match": {
+      "England": {
+        "1H_mean": 1.95,
+        "2H_mean": 4.2,
+        "total_mean": 6.15,
+        "total_p90": 8.53
+      },
+      "France": {
+        "1H_mean": 1.23,
+        "2H_mean": 3.44,
+        "total_mean": 4.67,
+        "total_p90": 7.09
+      },
+      "Germany": {
+        "1H_mean": 1.2,
+        "2H_mean": 3.22,
+        "total_mean": 4.42,
+        "total_p90": 6.84
+      },
+      "Italy": {
+        "1H_mean": 1.49,
+        "2H_mean": 4.08,
+        "total_mean": 5.57,
+        "total_p90": 8.22
+      },
+      "Spain": {
+        "1H_mean": 0.78,
+        "2H_mean": 3.35,
+        "total_mean": 4.13,
+        "total_p90": 6.1
+      }
+    },
+    "share_of_attributed_events_in_stoppage": {
+      "England": 0.0601,
+      "France": 0.0464,
+      "Germany": 0.0436,
+      "Italy": 0.0549,
+      "Spain": 0.0422
+    },
+    "dq_r04a_end_share": {
+      "England": 0.0597,
+      "France": 0.0614,
+      "Germany": 0.0589,
+      "Italy": 0.0595,
+      "Spain": 0.0589
+    },
+    "dq_r04b_end_share": {
+      "England": 0.012,
+      "France": 0.0123,
+      "Germany": 0.0112,
+      "Italy": 0.0118,
+      "Spain": 0.0122
+    }
+  },
+  "row_counts": {
+    "player_match": 68887,
+    "profiles": 2621,
+    "team_match_possession": 3652
+  },
+  "runtime_seconds": 138.7
+}

@@ -1,0 +1,56 @@
+{
+  "note": "Transcription of docs/phase2b_robustness_protocol.md (Gate 3 approved 2026-11-16). The run script refuses to start if the protocol blob differs, and refuses R1-R4 execution while execution_authorised is false.",
+  "protocol_path": "docs/phase2b_robustness_protocol.md",
+  "protocol_git_blob": "389b513897455142b1e74aeacd8454863fca6eee",
+  "protocol_commit": "68f5386",
+  "execution_authorised": true,
+  "execution_authorisation": "G3.7 for R1-R4 only, given by Diogo in chat on 2026-11-17; R5 and the World Cup data build are NOT authorised",
+  "wp6_config": "configs/wp6_config.json",
+  "r1": {
+    "representation": "X3",
+    "width_feature": "C4",
+    "width_definition_primary": "reference_half",
+    "width_definition_sensitivity": "season",
+    "width_definition_registered_in_protocol": "season",
+    "deviation": "DEV-1, approved by Diogo 2026-11-16 before any WP7 result: reference-half width classes primary; registered season definition as sensitivity",
+    "min_cell": 2,
+    "secondary": [
+      "primary",
+      "primary_side_blind"
+    ],
+    "descriptive_zero_filled_lower_bound": "ADD-2, approved 2026-11-16 before any WP7 result: R1 primary estimand = stable-width players; zero-filled variant (absent correct candidate = RR 0 for representation and null) reported as a descriptive lower bound"
+  },
+  "r2": {
+    "per_part_min_minutes_lo": 300,
+    "representation": "primary",
+    "descriptive_control": "matched_interleaved"
+  },
+  "r3": {
+    "representation": "primary"
+  },
+  "r4": {
+    "n_splits": 20,
+    "split_seed_base": 20261200,
+    "sample_seed_base": 20261300,
+    "reliability_target_minutes": 900,
+    "reliability_repeats": 5,
+    "threshold": 0.7,
+    "candidates_added_to_primary": {
+      "A4": "A_action_mix",
+      "B5": "B_passing",
+      "D4": "D_volume"
+    },
+    "exclude_cross_group_profiles": "DEV-2, approved 2026-11-16 before any WP7 result: profiles with matches at teams in both groups are excluded from selection and evaluation in that split"
+  },
+  "confirmatory_family": [
+    "R1",
+    "R2"
+  ],
+  "alpha": 0.05,
+  "delta_min": 0.1,
+  "bootstrap": {
+    "n": 2000,
+    "seed": 20261121,
+    "cluster": "team"
+  }
+}

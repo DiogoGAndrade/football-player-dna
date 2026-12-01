@@ -1,0 +1,1810 @@
+{
+  "scope": {
+    "leagues": [
+      "England",
+      "France",
+      "Germany",
+      "Italy",
+      "Spain"
+    ],
+    "season": "2017/18",
+    "tolerance_minutes": 2.0,
+    "provenance_file": "provenance.json"
+  },
+  "rules": [
+    {
+      "rule_id": "R01",
+      "level": "event",
+      "issue": "Event duplicates another event's content (ids differ)",
+      "default": "Keep the lowest event id; flag the others and exclude them from counts",
+      "sensitivity": "Keep both"
+    },
+    {
+      "rule_id": "R02",
+      "level": "event",
+      "issue": "Coordinate outside [0, 100]",
+      "default": "Keep the original; clean coordinate clipped to [0, 100]",
+      "sensitivity": "Set to missing"
+    },
+    {
+      "rule_id": "R03",
+      "level": "event",
+      "issue": "Only one position recorded",
+      "default": "End position missing (no imputation)",
+      "sensitivity": "None"
+    },
+    {
+      "rule_id": "R04a",
+      "level": "event",
+      "issue": "Structural placeholder: coordinate category is always (0,0) or (100,100)",
+      "default": "Keep the original; clean coordinate missing for the whole category",
+      "sensitivity": "None"
+    },
+    {
+      "rule_id": "R04b",
+      "level": "event",
+      "issue": "Individual placeholder: exact (0,0) or (100,100) outside structural categories (corner-kick starts exempt)",
+      "default": "Keep the original; clean coordinate missing",
+      "sensitivity": "Keep the coordinate"
+    },
+    {
+      "rule_id": "R05",
+      "level": "event",
+      "issue": "Offside without a subtype",
+      "default": "Clean subtype 'Offside'; original kept",
+      "sensitivity": "None"
+    },
+    {
+      "rule_id": "R06",
+      "level": "event",
+      "issue": "Penalty shoot-out period",
+      "default": "Not playing time; excluded from counts",
+      "sensitivity": "None"
+    },
+    {
+      "rule_id": "R07",
+      "level": "event",
+      "issue": "No player attributed (playerId 0)",
+      "default": "Excluded from player counts; kept for team-level use",
+      "sensitivity": "Duel-free feature set (Phase 1.5)"
+    },
+    {
+      "rule_id": "R08",
+      "level": "player_match",
+      "issue": "Bench player with events but no substitution record (and no R09 pairing)",
+      "default": "Minutes start at the first event, floored to the minute (lower bound); the team-match is flagged because the replaced teammate is unknown",
+      "sensitivity": "Exclude the team-match from aggregation"
+    },
+    {
+      "rule_id": "R09",
+      "level": "player_match",
+      "issue": "Substitution recorded with playerIn = 0",
+      "default": "Pair with unrecorded substitutes of the same team by time order when counts match and each minute <= first event + tolerance; use the recorded minute",
+      "sensitivity": "Treat as R08"
+    },
+    {
+      "rule_id": "R10p",
+      "level": "player_match",
+      "issue": "Events outside the recorded window by at most the tolerance (minute precision)",
+      "default": "Window extended to the event (exposure and count use the same window); flagged",
+      "sensitivity": "Tolerance 0, 1, 3 or 5 minutes"
+    },
+    {
+      "rule_id": "R10c",
+      "level": "player_match",
+      "issue": "Events outside the window by more than the tolerance (genuine conflict between the substitution/card record and event attribution)",
+      "default": "Window unchanged; player-match flagged and excluded from default aggregation",
+      "sensitivity": "Include with the window extended to cover the events"
+    },
+    {
+      "rule_id": "R11",
+      "level": "team_match",
+      "issue": "First half shorter than 44 minutes (possible truncated log)",
+      "default": "Flag only",
+      "sensitivity": "Exclude the match"
+    },
+    {
+      "rule_id": "R12",
+      "level": "player_match",
+      "issue": "Listed player missing from players.json",
+      "default": "Kept with role missing",
+      "sensitivity": "None"
+    },
+    {
+      "rule_id": "R13",
+      "level": "player_match",
+      "issue": "players.json currentTeamId is extraction-time and mixed-type",
+      "default": "Never used; team comes from line-ups",
+      "sensitivity": "None"
+    }
+  ],
+  "r04a_structural_categories": {
+    "start": [
+      [
+        "Free Kick",
+        "Goal kick"
+      ],
+      [
+        "Goalkeeper leaving line",
+        "Goalkeeper leaving line"
+      ],
+      [
+        "Interruption",
+        "Whistle"
+      ],
+      [
+        "Save attempt",
+        "Reflexes"
+      ],
+      [
+        "Save attempt",
+        "Save attempt"
+      ]
+    ],
+    "end": [
+      [
+        "Foul",
+        "Hand foul"
+      ],
+      [
+        "Foul",
+        "Late card foul"
+      ],
+      [
+        "Foul",
+        "Out of game foul"
+      ],
+      [
+        "Foul",
+        "Protest"
+      ],
+      [
+        "Foul",
+        "Simulation"
+      ],
+      [
+        "Foul",
+        "Time lost foul"
+      ],
+      [
+        "Foul",
+        "Violent Foul"
+      ],
+      [
+        "Free Kick",
+        "Free kick shot"
+      ],
+      [
+        "Interruption",
+        "Ball out of the field"
+      ],
+      [
+        "Interruption",
+        "Whistle"
+      ],
+      [
+        "Offside",
+        "Offside"
+      ],
+      [
+        "Shot",
+        "Shot"
+      ]
+    ]
+  },
+  "row_counts": {
+    "events_clean": 3071395,
+    "player_match": 68887,
+    "player_match_default_included": 68859,
+    "profiles": 2621,
+    "profiles_outfield": 2419,
+    "profiles_role_missing": 0
+  },
+  "uniqueness": {
+    "events_clean.event_id_unique": true,
+    "player_match.(match_id,player_id)_unique": true,
+    "player_match.(match_id,team_id,player_id)_unique": true,
+    "profiles.profile_id_unique": true,
+    "profiles.(player_id,league,season_id)_unique": true
+  },
+  "schemas": {
+    "events_clean": [
+      {
+        "column": "event_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "match_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "team_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "player_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "type_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "type_name",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "subtype_id",
+        "dtype": "Float64",
+        "missing": 7821,
+        "missing_share": 0.002546
+      },
+      {
+        "column": "subtype_name",
+        "dtype": "str",
+        "missing": 7821,
+        "missing_share": 0.002546
+      },
+      {
+        "column": "period",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "event_sec",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_positions",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "x",
+        "dtype": "Float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "y",
+        "dtype": "Float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "end_x",
+        "dtype": "Float64",
+        "missing": 709,
+        "missing_share": 0.000231
+      },
+      {
+        "column": "end_y",
+        "dtype": "Float64",
+        "missing": 709,
+        "missing_share": 0.000231
+      },
+      {
+        "column": "tags",
+        "dtype": "object",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "file_key",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "subtype_clean",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r05_offside_subtype",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r01_duplicate",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "x_clean",
+        "dtype": "float64",
+        "missing": 53413,
+        "missing_share": 0.01739
+      },
+      {
+        "column": "y_clean",
+        "dtype": "float64",
+        "missing": 53413,
+        "missing_share": 0.01739
+      },
+      {
+        "column": "end_x_clean",
+        "dtype": "float64",
+        "missing": 220668,
+        "missing_share": 0.071846
+      },
+      {
+        "column": "end_y_clean",
+        "dtype": "float64",
+        "missing": 220668,
+        "missing_share": 0.071846
+      },
+      {
+        "column": "dq_r02_out_of_range",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r03_single_position",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r04a_start",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r04a_end",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r04b_start",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r04b_end",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "in_play",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r06_shootout",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "attributed",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_r07_unattributed",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "in_regulation",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "t_actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "t_nominal",
+        "dtype": "float64",
+        "missing": 154216,
+        "missing_share": 0.05021
+      },
+      {
+        "column": "countable",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "open_play",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      }
+    ],
+    "player_match": [
+      {
+        "column": "match_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "team_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "player_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "status",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "start_recorded__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "end_recorded__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "start_recorded__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "end_recorded__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes_recorded__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes_recorded__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "end_reason",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "sub_in_minute",
+        "dtype": "float64",
+        "missing": 58472,
+        "missing_share": 0.84881
+      },
+      {
+        "column": "sub_out_minute",
+        "dtype": "float64",
+        "missing": 58464,
+        "missing_share": 0.848694
+      },
+      {
+        "column": "red_card_minute",
+        "dtype": "float64",
+        "missing": 68556,
+        "missing_share": 0.995195
+      },
+      {
+        "column": "match_minutes__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "match_minutes__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "first_actual",
+        "dtype": "float64",
+        "missing": 18365,
+        "missing_share": 0.266596
+      },
+      {
+        "column": "last_actual",
+        "dtype": "float64",
+        "missing": 18365,
+        "missing_share": 0.266596
+      },
+      {
+        "column": "n_events_total",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "first_nominal",
+        "dtype": "float64",
+        "missing": 18804,
+        "missing_share": 0.272969
+      },
+      {
+        "column": "last_nominal",
+        "dtype": "float64",
+        "missing": 18804,
+        "missing_share": 0.272969
+      },
+      {
+        "column": "first_period",
+        "dtype": "str",
+        "missing": 18365,
+        "missing_share": 0.266596
+      },
+      {
+        "column": "first_sec",
+        "dtype": "float64",
+        "missing": 18365,
+        "missing_share": 0.266596
+      },
+      {
+        "column": "first_clock",
+        "dtype": "float64",
+        "missing": 18365,
+        "missing_share": 0.266596
+      },
+      {
+        "column": "start_effective__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "end_effective__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "start_effective__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "end_effective__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "start_source",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_events_outside_before_r10__actual",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "max_minutes_outside_window",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes_outside_before_start",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes_outside_after_end",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes_r10c_extended__actual",
+        "dtype": "float64",
+        "missing": 68859,
+        "missing_share": 0.999594
+      },
+      {
+        "column": "minutes_r10c_extended__regulation",
+        "dtype": "float64",
+        "missing": 68859,
+        "missing_share": 0.999594
+      },
+      {
+        "column": "minutes__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "dq_flags",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "include_default",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_events__actual",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_events__regulation",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_open_play__actual",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_open_play__regulation",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_events_outside_window__actual",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_events_outside_window__regulation",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "league",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "competition_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "season_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "side",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "opponent_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "role_code",
+        "dtype": "str",
+        "missing": 23,
+        "missing_share": 0.000334
+      }
+    ],
+    "profiles": [
+      {
+        "column": "profile_id",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "player_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "league",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "competition_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "season_id",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "role_code",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "team_ids",
+        "dtype": "str",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_teams",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "multi_team",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "multi_league_player",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "matches_played",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "starts",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_events__regulation",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_events__actual",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_open_play__regulation",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_open_play__actual",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_player_matches_R08",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_player_matches_R08t",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_player_matches_R09",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_player_matches_R10p",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_player_matches_R10c",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_player_matches_R11",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "n_player_matches_R12",
+        "dtype": "int64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes_excluded_r10c__actual",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "minutes_excluded_r10c__regulation",
+        "dtype": "float64",
+        "missing": 0,
+        "missing_share": 0.0
+      },
+      {
+        "column": "eligible_provisional_900__regulation",
+        "dtype": "bool",
+        "missing": 0,
+        "missing_share": 0.0
+      }
+    ]
+  },
+  "event_rule_impact": [
+    {
+      "rule_flag": "dq_r01_duplicate",
+      "events": 14,
+      "attributed_events": 2,
+      "matches": 10,
+      "players": 2
+    },
+    {
+      "rule_flag": "dq_r02_out_of_range",
+      "events": 3,
+      "attributed_events": 3,
+      "matches": 2,
+      "players": 3
+    },
+    {
+      "rule_flag": "dq_r03_single_position",
+      "events": 709,
+      "attributed_events": 709,
+      "matches": 511,
+      "players": 563
+    },
+    {
+      "rule_flag": "dq_r04a_start",
+      "events": 52988,
+      "attributed_events": 51878,
+      "matches": 1826,
+      "players": 243
+    },
+    {
+      "rule_flag": "dq_r04a_end",
+      "events": 183369,
+      "attributed_events": 53263,
+      "matches": 1826,
+      "players": 2222
+    },
+    {
+      "rule_flag": "dq_r04b_start",
+      "events": 425,
+      "attributed_events": 0,
+      "matches": 321,
+      "players": 0
+    },
+    {
+      "rule_flag": "dq_r04b_end",
+      "events": 36590,
+      "attributed_events": 33451,
+      "matches": 1826,
+      "players": 2329
+    },
+    {
+      "rule_flag": "dq_r05_offside_subtype",
+      "events": 7821,
+      "attributed_events": 7793,
+      "matches": 1771,
+      "players": 1366
+    },
+    {
+      "rule_flag": "dq_r06_shootout",
+      "events": 0,
+      "attributed_events": 0,
+      "matches": 0,
+      "players": 0
+    },
+    {
+      "rule_flag": "dq_r07_unattributed",
+      "events": 226038,
+      "attributed_events": 0,
+      "matches": 1826,
+      "players": 0
+    }
+  ],
+  "r04b_breakdown": [
+    {
+      "coordinate": "start",
+      "type": "Interruption",
+      "subtype": "Ball out of the field",
+      "flagged_00_or_100100": 385,
+      "baseline_0100_or_1000": 33
+    },
+    {
+      "coordinate": "start",
+      "type": "Free Kick",
+      "subtype": "Free Kick",
+      "flagged_00_or_100100": 28,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "start",
+      "type": "Free Kick",
+      "subtype": "Throw in",
+      "flagged_00_or_100100": 11,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "start",
+      "type": "Others on the ball",
+      "subtype": "Touch",
+      "flagged_00_or_100100": 1,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Pass",
+      "subtype": "Cross",
+      "flagged_00_or_100100": 12422,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Duel",
+      "subtype": "Ground defending duel",
+      "flagged_00_or_100100": 4594,
+      "baseline_0100_or_1000": 1059
+    },
+    {
+      "coordinate": "end",
+      "type": "Duel",
+      "subtype": "Ground attacking duel",
+      "flagged_00_or_100100": 4508,
+      "baseline_0100_or_1000": 1062
+    },
+    {
+      "coordinate": "end",
+      "type": "Duel",
+      "subtype": "Ground loose ball duel",
+      "flagged_00_or_100100": 3548,
+      "baseline_0100_or_1000": 586
+    },
+    {
+      "coordinate": "end",
+      "type": "Duel",
+      "subtype": "Air duel",
+      "flagged_00_or_100100": 3261,
+      "baseline_0100_or_1000": 725
+    },
+    {
+      "coordinate": "end",
+      "type": "Free Kick",
+      "subtype": "Corner",
+      "flagged_00_or_100100": 1447,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Pass",
+      "subtype": "Simple pass",
+      "flagged_00_or_100100": 1282,
+      "baseline_0100_or_1000": 1
+    },
+    {
+      "coordinate": "end",
+      "type": "Others on the ball",
+      "subtype": "Touch",
+      "flagged_00_or_100100": 1019,
+      "baseline_0100_or_1000": 7
+    },
+    {
+      "coordinate": "end",
+      "type": "Free Kick",
+      "subtype": "Free kick cross",
+      "flagged_00_or_100100": 776,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Goalkeeper leaving line",
+      "subtype": "Goalkeeper leaving line",
+      "flagged_00_or_100100": 562,
+      "baseline_0100_or_1000": 760
+    },
+    {
+      "coordinate": "end",
+      "type": "Pass",
+      "subtype": "High pass",
+      "flagged_00_or_100100": 549,
+      "baseline_0100_or_1000": 4
+    },
+    {
+      "coordinate": "end",
+      "type": "Others on the ball",
+      "subtype": "Clearance",
+      "flagged_00_or_100100": 548,
+      "baseline_0100_or_1000": 9
+    },
+    {
+      "coordinate": "end",
+      "type": "Free Kick",
+      "subtype": "Free Kick",
+      "flagged_00_or_100100": 410,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Save attempt",
+      "subtype": "Reflexes",
+      "flagged_00_or_100100": 396,
+      "baseline_0100_or_1000": 18
+    },
+    {
+      "coordinate": "end",
+      "type": "Free Kick",
+      "subtype": "Goal kick",
+      "flagged_00_or_100100": 376,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Pass",
+      "subtype": "Head pass",
+      "flagged_00_or_100100": 337,
+      "baseline_0100_or_1000": 1
+    },
+    {
+      "coordinate": "end",
+      "type": "Pass",
+      "subtype": "Launch",
+      "flagged_00_or_100100": 210,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Free Kick",
+      "subtype": "Throw in",
+      "flagged_00_or_100100": 173,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Save attempt",
+      "subtype": "Save attempt",
+      "flagged_00_or_100100": 64,
+      "baseline_0100_or_1000": 44
+    },
+    {
+      "coordinate": "end",
+      "type": "Pass",
+      "subtype": "Smart pass",
+      "flagged_00_or_100100": 51,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Pass",
+      "subtype": "Hand pass",
+      "flagged_00_or_100100": 43,
+      "baseline_0100_or_1000": 0
+    },
+    {
+      "coordinate": "end",
+      "type": "Others on the ball",
+      "subtype": "Acceleration",
+      "flagged_00_or_100100": 14,
+      "baseline_0100_or_1000": 0
+    }
+  ],
+  "player_match_rule_impact": [
+    {
+      "rule": "R08",
+      "player_matches": 41,
+      "players": 41,
+      "matches": 40,
+      "team_matches": 40,
+      "events_of_flagged_player_matches": 367,
+      "minutes_added__actual": 690.99,
+      "minutes_added__regulation": 567.0,
+      "max_minutes_added__actual": 64.01
+    },
+    {
+      "rule": "R08t",
+      "player_matches": 734,
+      "players": 599,
+      "matches": 40,
+      "team_matches": 40,
+      "events_of_flagged_player_matches": 28853,
+      "minutes_added__actual": 5.95,
+      "minutes_added__regulation": 5.58,
+      "max_minutes_added__actual": 1.1
+    },
+    {
+      "rule": "R09",
+      "player_matches": 8,
+      "players": 8,
+      "matches": 3,
+      "team_matches": 3,
+      "events_of_flagged_player_matches": 84,
+      "minutes_added__actual": 132.82,
+      "minutes_added__regulation": 95.0,
+      "max_minutes_added__actual": 38.93
+    },
+    {
+      "rule": "R10p",
+      "player_matches": 2096,
+      "players": 1153,
+      "matches": 1296,
+      "team_matches": 1699,
+      "events_of_flagged_player_matches": 49668,
+      "minutes_added__actual": 733.51,
+      "minutes_added__regulation": 685.69,
+      "max_minutes_added__actual": 1.96
+    },
+    {
+      "rule": "R10c",
+      "player_matches": 28,
+      "players": 27,
+      "matches": 26,
+      "team_matches": 26,
+      "events_of_flagged_player_matches": 1758,
+      "minutes_added__actual": 0.0,
+      "minutes_added__regulation": 0.0,
+      "max_minutes_added__actual": 0.0
+    },
+    {
+      "rule": "R11",
+      "player_matches": 108,
+      "players": 108,
+      "matches": 3,
+      "team_matches": 6,
+      "events_of_flagged_player_matches": 4643,
+      "minutes_added__actual": 1.86,
+      "minutes_added__regulation": 1.92,
+      "max_minutes_added__actual": 0.8
+    },
+    {
+      "rule": "R12",
+      "player_matches": 23,
+      "players": 15,
+      "matches": 22,
+      "team_matches": 22,
+      "events_of_flagged_player_matches": 0,
+      "minutes_added__actual": 0.0,
+      "minutes_added__regulation": 0.0,
+      "max_minutes_added__actual": 0.0
+    }
+  ],
+  "r10_classification": {
+    "tolerance_minutes": 2.0,
+    "by_cause": [
+      {
+        "beyond": false,
+        "cause": "after_red_card_minute",
+        "player_matches": 25,
+        "events_outside": 60,
+        "median_minutes_outside": 0.5,
+        "max_minutes_outside": 1.49,
+        "interpretation": "minute_level_recording_precision"
+      },
+      {
+        "beyond": false,
+        "cause": "replaced_player_after_recorded_exit",
+        "player_matches": 170,
+        "events_outside": 294,
+        "median_minutes_outside": 0.49,
+        "max_minutes_outside": 1.96,
+        "interpretation": "minute_level_recording_precision"
+      },
+      {
+        "beyond": false,
+        "cause": "substitute_before_recorded_entry",
+        "player_matches": 1901,
+        "events_outside": 2821,
+        "median_minutes_outside": 0.27,
+        "max_minutes_outside": 1.96,
+        "interpretation": "minute_level_recording_precision"
+      },
+      {
+        "beyond": true,
+        "cause": "after_red_card_minute",
+        "player_matches": 2,
+        "events_outside": 7,
+        "median_minutes_outside": 2.41,
+        "max_minutes_outside": 2.63,
+        "interpretation": "genuine_conflict_or_record_error"
+      },
+      {
+        "beyond": true,
+        "cause": "replaced_player_after_recorded_exit",
+        "player_matches": 22,
+        "events_outside": 146,
+        "median_minutes_outside": 4.94,
+        "max_minutes_outside": 47.54,
+        "interpretation": "genuine_conflict_or_record_error"
+      },
+      {
+        "beyond": true,
+        "cause": "substitute_before_recorded_entry",
+        "player_matches": 4,
+        "events_outside": 7,
+        "median_minutes_outside": 3.99,
+        "max_minutes_outside": 13.44,
+        "interpretation": "genuine_conflict_or_record_error"
+      }
+    ],
+    "distance_histogram_minutes": {
+      "(0.0, 0.5]": 1607,
+      "(0.5, 1.0]": 404,
+      "(1.0, 2.0]": 85,
+      "(2.0, 3.0]": 10,
+      "(3.0, 5.0]": 6,
+      "(5.0, 10.0]": 4,
+      "(10.0, 30.0]": 5,
+      "(30.0, 200.0]": 3
+    }
+  },
+  "tolerance_comparison": [
+    {
+      "tolerance_minutes": 0.0,
+      "player_matches_precision_extended": 0,
+      "player_matches_conflict_excluded": 2124,
+      "players_conflict": 1168,
+      "matches_conflict": 1307,
+      "events_outside_window_precision": 0,
+      "events_outside_window_conflict": 3335,
+      "all_events_in_conflict_player_matches": 51426,
+      "players_precision": 0,
+      "matches_precision": 0
+    },
+    {
+      "tolerance_minutes": 1.0,
+      "player_matches_precision_extended": 2011,
+      "player_matches_conflict_excluded": 113,
+      "players_conflict": 111,
+      "matches_conflict": 91,
+      "events_outside_window_precision": 2970,
+      "events_outside_window_conflict": 365,
+      "all_events_in_conflict_player_matches": 6061,
+      "players_precision": 1121,
+      "matches_precision": 1269
+    },
+    {
+      "tolerance_minutes": 2.0,
+      "player_matches_precision_extended": 2096,
+      "player_matches_conflict_excluded": 28,
+      "players_conflict": 27,
+      "matches_conflict": 26,
+      "events_outside_window_precision": 3175,
+      "events_outside_window_conflict": 160,
+      "all_events_in_conflict_player_matches": 1758,
+      "players_precision": 1153,
+      "matches_precision": 1296
+    },
+    {
+      "tolerance_minutes": 3.0,
+      "player_matches_precision_extended": 2106,
+      "player_matches_conflict_excluded": 18,
+      "players_conflict": 17,
+      "matches_conflict": 17,
+      "events_outside_window_precision": 3200,
+      "events_outside_window_conflict": 135,
+      "all_events_in_conflict_player_matches": 1017,
+      "players_precision": 1159,
+      "matches_precision": 1298
+    },
+    {
+      "tolerance_minutes": 5.0,
+      "player_matches_precision_extended": 2112,
+      "player_matches_conflict_excluded": 12,
+      "players_conflict": 12,
+      "matches_conflict": 11,
+      "events_outside_window_precision": 3217,
+      "events_outside_window_conflict": 118,
+      "all_events_in_conflict_player_matches": 701,
+      "players_precision": 1162,
+      "matches_precision": 1302
+    }
+  ],
+  "variant_comparison": [
+    {
+      "variant": "tolerance_0min",
+      "profiles_minutes_changed__regulation": 1156,
+      "total_minutes_change__regulation": -51896.69,
+      "max_abs_profile_minutes_change__regulation": 240.85,
+      "profiles_minutes_changed__actual": 1163,
+      "total_minutes_change__actual": -59302.64,
+      "max_abs_profile_minutes_change__actual": 253.53,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1477,
+      "profiles_crossing_900": 29,
+      "eligible_profiles_open_play_p90_changed__regulation": 710,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 139,
+      "max_rel_change_open_play_p90__regulation": 0.0563,
+      "eligible_profiles_open_play_p90_changed__actual": 714,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 142,
+      "max_rel_change_open_play_p90__actual": 0.063
+    },
+    {
+      "variant": "tolerance_1min",
+      "profiles_minutes_changed__regulation": 84,
+      "total_minutes_change__regulation": -5447.67,
+      "max_abs_profile_minutes_change__regulation": 130.43,
+      "profiles_minutes_changed__actual": 84,
+      "total_minutes_change__actual": -5666.63,
+      "max_abs_profile_minutes_change__actual": 137.6,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1505,
+      "profiles_crossing_900": 1,
+      "eligible_profiles_open_play_p90_changed__regulation": 62,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 17,
+      "max_rel_change_open_play_p90__regulation": 0.0713,
+      "eligible_profiles_open_play_p90_changed__actual": 62,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 14,
+      "max_rel_change_open_play_p90__actual": 0.0697
+    },
+    {
+      "variant": "tolerance_3min",
+      "profiles_minutes_changed__regulation": 10,
+      "total_minutes_change__regulation": 802.39,
+      "max_abs_profile_minutes_change__regulation": 90.0,
+      "profiles_minutes_changed__actual": 10,
+      "total_minutes_change__actual": 824.3,
+      "max_abs_profile_minutes_change__actual": 93.68,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1506,
+      "profiles_crossing_900": 0,
+      "eligible_profiles_open_play_p90_changed__regulation": 10,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 2,
+      "max_rel_change_open_play_p90__regulation": 0.0181,
+      "eligible_profiles_open_play_p90_changed__actual": 10,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 2,
+      "max_rel_change_open_play_p90__actual": 0.0157
+    },
+    {
+      "variant": "tolerance_5min",
+      "profiles_minutes_changed__regulation": 16,
+      "total_minutes_change__regulation": 1199.13,
+      "max_abs_profile_minutes_change__regulation": 90.0,
+      "profiles_minutes_changed__actual": 16,
+      "total_minutes_change__actual": 1246.23,
+      "max_abs_profile_minutes_change__actual": 96.53,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1506,
+      "profiles_crossing_900": 0,
+      "eligible_profiles_open_play_p90_changed__regulation": 16,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 2,
+      "max_rel_change_open_play_p90__regulation": 0.0181,
+      "eligible_profiles_open_play_p90_changed__actual": 16,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 2,
+      "max_rel_change_open_play_p90__actual": 0.0157
+    },
+    {
+      "variant": "without_R09",
+      "profiles_minutes_changed__regulation": 4,
+      "total_minutes_change__regulation": -16.0,
+      "max_abs_profile_minutes_change__regulation": 8.0,
+      "profiles_minutes_changed__actual": 5,
+      "total_minutes_change__actual": -20.0,
+      "max_abs_profile_minutes_change__actual": 8.0,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1506,
+      "profiles_crossing_900": 0,
+      "eligible_profiles_open_play_p90_changed__regulation": 4,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 0,
+      "max_rel_change_open_play_p90__regulation": 0.0027,
+      "eligible_profiles_open_play_p90_changed__actual": 4,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 0,
+      "max_rel_change_open_play_p90__actual": 0.0026
+    },
+    {
+      "variant": "without_R08_R09",
+      "profiles_minutes_changed__regulation": 36,
+      "total_minutes_change__regulation": -662.0,
+      "max_abs_profile_minutes_change__regulation": 57.0,
+      "profiles_minutes_changed__actual": 49,
+      "total_minutes_change__actual": -823.8,
+      "max_abs_profile_minutes_change__actual": 64.01,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1506,
+      "profiles_crossing_900": 0,
+      "eligible_profiles_open_play_p90_changed__regulation": 22,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 3,
+      "max_rel_change_open_play_p90__regulation": 0.0357,
+      "eligible_profiles_open_play_p90_changed__actual": 24,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 3,
+      "max_rel_change_open_play_p90__actual": 0.0387
+    },
+    {
+      "variant": "R10c_included_extended",
+      "profiles_minutes_changed__regulation": 27,
+      "total_minutes_change__regulation": 2099.54,
+      "max_abs_profile_minutes_change__regulation": 162.64,
+      "profiles_minutes_changed__actual": 27,
+      "total_minutes_change__actual": 2209.48,
+      "max_abs_profile_minutes_change__actual": 166.87,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1506,
+      "profiles_crossing_900": 0,
+      "eligible_profiles_open_play_p90_changed__regulation": 24,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 7,
+      "max_rel_change_open_play_p90__regulation": 0.0274,
+      "eligible_profiles_open_play_p90_changed__actual": 24,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 6,
+      "max_rel_change_open_play_p90__actual": 0.0265
+    },
+    {
+      "variant": "R08_team_matches_excluded",
+      "profiles_minutes_changed__regulation": 471,
+      "total_minutes_change__regulation": -40002.58,
+      "max_abs_profile_minutes_change__regulation": 270.0,
+      "profiles_minutes_changed__actual": 486,
+      "total_minutes_change__actual": -42478.26,
+      "max_abs_profile_minutes_change__actual": 288.95,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1493,
+      "profiles_crossing_900": 13,
+      "eligible_profiles_open_play_p90_changed__regulation": 348,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 103,
+      "max_rel_change_open_play_p90__regulation": 0.0485,
+      "eligible_profiles_open_play_p90_changed__actual": 352,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 112,
+      "max_rel_change_open_play_p90__actual": 0.0515
+    },
+    {
+      "variant": "R11_matches_excluded",
+      "profiles_minutes_changed__regulation": 84,
+      "total_minutes_change__regulation": -5941.92,
+      "max_abs_profile_minutes_change__regulation": 90.0,
+      "profiles_minutes_changed__actual": 84,
+      "total_minutes_change__actual": -6032.07,
+      "max_abs_profile_minutes_change__actual": 94.07,
+      "eligible_outfield_profiles_base": 1506,
+      "eligible_outfield_profiles_variant": 1505,
+      "profiles_crossing_900": 1,
+      "eligible_profiles_open_play_p90_changed__regulation": 66,
+      "eligible_profiles_open_play_p90_changed_over_1pct__regulation": 10,
+      "max_rel_change_open_play_p90__regulation": 0.0304,
+      "eligible_profiles_open_play_p90_changed__actual": 66,
+      "eligible_profiles_open_play_p90_changed_over_1pct__actual": 10,
+      "max_rel_change_open_play_p90__actual": 0.0317
+    }
+  ],
+  "team_minutes_identity": {
+    "regulation": {
+      "team_matches": 3652,
+      "exact_within_0.01_min": 2022,
+      "gap_over_1_min": 125,
+      "gap_over_1_min_without_any_timing_flag": 0,
+      "gap_over_0.01_min_without_any_timing_flag": 0,
+      "team_matches_with_timing_flag": 1743,
+      "gap_quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        2.36,
+        65.0
+      ]
+    },
+    "actual": {
+      "team_matches": 3652,
+      "exact_within_0.01_min": 1973,
+      "gap_over_1_min": 156,
+      "gap_over_1_min_without_any_timing_flag": 0,
+      "gap_over_0.01_min_without_any_timing_flag": 0,
+      "team_matches_with_timing_flag": 1743,
+      "gap_quantiles": [
+        -0.0,
+        0.0,
+        0.0,
+        2.74,
+        77.49
+      ]
+    }
+  },
+  "count_coverage": {
+    "countable_events": 2845355,
+    "countable_regulation_events": 2703855,
+    "counted__actual_all_rows": 2845195,
+    "counted__regulation_all_rows": 2703728,
+    "counted__actual_default_rows": 2843597,
+    "counted__regulation_default_rows": 2702184,
+    "events_outside_window_in_default_rows__actual": 0,
+    "events_outside_window_in_default_rows__regulation": 0,
+    "events_in_r10c_rows_excluded": 1758
+  },
+  "basis_comparison": {
+    "by_league": [
+      {
+        "league": "England",
+        "minutes__regulation": 750986.2872,
+        "minutes__actual": 802245.8558,
+        "n_events__regulation": 558919,
+        "n_events__actual": 594675,
+        "minutes_ratio_actual_over_regulation": 1.0683,
+        "events_ratio_actual_over_regulation": 1.064
+      },
+      {
+        "league": "France",
+        "minutes__regulation": 749793.1319,
+        "minutes__actual": 788498.7827,
+        "n_events__regulation": 557948,
+        "n_events__actual": 585089,
+        "minutes_ratio_actual_over_regulation": 1.0516,
+        "events_ratio_actual_over_regulation": 1.0486
+      },
+      {
+        "league": "Germany",
+        "minutes__regulation": 604699.0475,
+        "minutes__actual": 634107.9732,
+        "n_events__regulation": 460982,
+        "n_events__actual": 482009,
+        "minutes_ratio_actual_over_regulation": 1.0486,
+        "events_ratio_actual_over_regulation": 1.0456
+      },
+      {
+        "league": "Italy",
+        "minutes__regulation": 749878.6567,
+        "minutes__actual": 796003.6916,
+        "n_events__regulation": 567329,
+        "n_events__actual": 600290,
+        "minutes_ratio_actual_over_regulation": 1.0615,
+        "events_ratio_actual_over_regulation": 1.0581
+      },
+      {
+        "league": "Spain",
+        "minutes__regulation": 750826.5697,
+        "minutes__actual": 784989.5112,
+        "n_events__regulation": 557006,
+        "n_events__actual": 581534,
+        "minutes_ratio_actual_over_regulation": 1.0455,
+        "events_ratio_actual_over_regulation": 1.044
+      }
+    ],
+    "eligible_outfield_900": {
+      "regulation": 1506,
+      "actual": 1545
+    },
+    "open_play_p90_by_league_role": [
+      {
+        "league": "England",
+        "role": "DF",
+        "profiles": 124,
+        "spearman_open_play_p90": 0.9979,
+        "median_open_play_p90__regulation": 60.12,
+        "median_open_play_p90__actual": 59.59,
+        "mean_difference_in_pooled_sd": 0.0376
+      },
+      {
+        "league": "England",
+        "role": "FW",
+        "profiles": 60,
+        "spearman_open_play_p90": 0.9966,
+        "median_open_play_p90__regulation": 57.19,
+        "median_open_play_p90__actual": 57.12,
+        "mean_difference_in_pooled_sd": 0.0001
+      },
+      {
+        "league": "England",
+        "role": "MD",
+        "profiles": 122,
+        "spearman_open_play_p90": 0.9982,
+        "median_open_play_p90__regulation": 66.36,
+        "median_open_play_p90__actual": 66.0,
+        "mean_difference_in_pooled_sd": 0.0244
+      },
+      {
+        "league": "France",
+        "role": "DF",
+        "profiles": 123,
+        "spearman_open_play_p90": 0.9965,
+        "median_open_play_p90__regulation": 62.76,
+        "median_open_play_p90__actual": 62.06,
+        "mean_difference_in_pooled_sd": 0.0272
+      },
+      {
+        "league": "France",
+        "role": "FW",
+        "profiles": 67,
+        "spearman_open_play_p90": 0.9984,
+        "median_open_play_p90__regulation": 55.37,
+        "median_open_play_p90__actual": 54.8,
+        "mean_difference_in_pooled_sd": -0.0016
+      },
+      {
+        "league": "France",
+        "role": "MD",
+        "profiles": 116,
+        "spearman_open_play_p90": 0.9978,
+        "median_open_play_p90__regulation": 68.83,
+        "median_open_play_p90__actual": 68.73,
+        "mean_difference_in_pooled_sd": 0.0218
+      },
+      {
+        "league": "Germany",
+        "role": "DF",
+        "profiles": 104,
+        "spearman_open_play_p90": 0.9978,
+        "median_open_play_p90__regulation": 66.83,
+        "median_open_play_p90__actual": 66.09,
+        "mean_difference_in_pooled_sd": 0.0306
+      },
+      {
+        "league": "Germany",
+        "role": "FW",
+        "profiles": 55,
+        "spearman_open_play_p90": 0.9948,
+        "median_open_play_p90__regulation": 55.32,
+        "median_open_play_p90__actual": 55.32,
+        "mean_difference_in_pooled_sd": 0.001
+      },
+      {
+        "league": "Germany",
+        "role": "MD",
+        "profiles": 110,
+        "spearman_open_play_p90": 0.9978,
+        "median_open_play_p90__regulation": 68.15,
+        "median_open_play_p90__actual": 67.97,
+        "mean_difference_in_pooled_sd": 0.0148
+      },
+      {
+        "league": "Italy",
+        "role": "DF",
+        "profiles": 122,
+        "spearman_open_play_p90": 0.9982,
+        "median_open_play_p90__regulation": 67.27,
+        "median_open_play_p90__actual": 66.89,
+        "mean_difference_in_pooled_sd": 0.0401
+      },
+      {
+        "league": "Italy",
+        "role": "FW",
+        "profiles": 72,
+        "spearman_open_play_p90": 0.9957,
+        "median_open_play_p90__regulation": 57.82,
+        "median_open_play_p90__actual": 57.45,
+        "mean_difference_in_pooled_sd": 0.0013
+      },
+      {
+        "league": "Italy",
+        "role": "MD",
+        "profiles": 112,
+        "spearman_open_play_p90": 0.9982,
+        "median_open_play_p90__regulation": 70.6,
+        "median_open_play_p90__actual": 70.76,
+        "mean_difference_in_pooled_sd": 0.0165
+      },
+      {
+        "league": "Spain",
+        "role": "DF",
+        "profiles": 128,
+        "spearman_open_play_p90": 0.9989,
+        "median_open_play_p90__regulation": 62.75,
+        "median_open_play_p90__actual": 62.18,
+        "mean_difference_in_pooled_sd": 0.0247
+      },
+      {
+        "league": "Spain",
+        "role": "FW",
+        "profiles": 64,
+        "spearman_open_play_p90": 0.9986,
+        "median_open_play_p90__regulation": 54.33,
+        "median_open_play_p90__actual": 54.56,
+        "mean_difference_in_pooled_sd": -0.0089
+      },
+      {
+        "league": "Spain",
+        "role": "MD",
+        "profiles": 127,
+        "spearman_open_play_p90": 0.999,
+        "median_open_play_p90__regulation": 68.39,
+        "median_open_play_p90__actual": 68.08,
+        "mean_difference_in_pooled_sd": 0.0095
+      }
+    ],
+    "eligible_minutes_ratio_quantiles": [
+      1.0173,
+      1.0354,
+      1.0522,
+      1.0769,
+      1.1372
+    ],
+    "note": "Descriptive only. The choice of primary basis follows criteria T05-T07, evaluated in Phase 1.2 on the final features."
+  },
+  "profiles_summary": {
+    "multi_league_players": 50,
+    "multi_team_profiles": 74,
+    "eligible_provisional_900_outfield": 1506,
+    "eligible_by_league": {
+      "England": 306,
+      "France": 306,
+      "Germany": 269,
+      "Italy": 306,
+      "Spain": 319
+    }
+  },
+  "runtime_seconds": 113.3
+}

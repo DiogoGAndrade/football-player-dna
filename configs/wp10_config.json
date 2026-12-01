@@ -1,0 +1,27 @@
+{
+  "note": "Registered BEFORE any item was generated or inspected. Final exploratory WP10 pilot design v1.0. Changing a value here after items exist invalidates the pilot; the hash of this file is stored in the item file.",
+  "design_version": "wp10-pilot-v1.0",
+  "protocol": "docs/wp10_pilot_final_design.md",
+  "population": "WP9 harmonised population H (1,117 single-team 2017/18 outfield profiles), rebuilt via run_wp9.build_design; strata from the local E3 weighted c10 of the WP9 run",
+  "representation": {"primary": "primary", "location_only": "X2_location_only", "gallery": "G_rw",
+                     "basis": "full season (all matches as one part), standardised on H; identity, role, width and teammate exclusions as WP8/WP9"},
+  "evaluators": ["P01", "P02", "P03"],
+  "queries_per_role": 6,
+  "queries_per_stability_tertile_per_role": 2,
+  "stability_variable": "within-role tertile of E3 weighted c10 (ties broken by seeded hash)",
+  "conditions": ["C_far", "C_ctx", "C_near"],
+  "items_per_evaluator": 54,
+  "comparators": {
+    "B": "nearest eligible profile (rank 1) in the primary full-season pool; exact ties by seeded hash",
+    "C_near": "seeded pick among exposure-matched pool members at ranks 11-30",
+    "C_ctx": "nearest pool member by the location-only representation, outside the primary top 10, exposure-matched",
+    "C_far": "seeded pick among exposure-matched pool members in the outer half of the primary ranking",
+    "exposure_tolerance": 0.25,
+    "exposure_rule": "season minutes within +/-25% of the season minutes of B",
+    "distinct": "A, B and the three comparators are distinct profiles and distinct people; no substitution when a condition cannot be built"
+  },
+  "seeds": {"query_selection": 20261201, "tertile_ties": 20261202, "comparators": 20261203,
+            "item_ids": 20261204, "evaluator_order": 20261205, "evaluator_side": 20261206},
+  "analysis": {"alpha_feasibility_floor": 0.40, "bootstrap_n": 2000, "bootstrap_seed": 20261207,
+               "min_ratings_per_item_for_model_agreement": 3}
+}

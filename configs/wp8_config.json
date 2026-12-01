@@ -1,0 +1,59 @@
+{
+  "note": "Transcription of docs/phase3_similarity_protocol.md (v1.0, Tier 1 FROZEN, Gate 4 G4.1-G4.10 approved 2026-11-19). The run script refuses to start if the protocol blob differs, and refuses --execute while execution_authorised is false. Only --check (metadata, no distances) and --dryrun (every feature replaced by noise) are available before G4.12 execution is authorised.",
+  "protocol_path": "docs/phase3_similarity_protocol.md",
+  "protocol_git_blob": "7acff6bc9d02c608ce0a3266181f669d3ccbf0f0",
+  "protocol_commit": "9c2072d",
+  "execution_authorised": false,
+  "execution_authorisation": "G4.12 implementation merged (PR #16, 37e0f01) and ONE scientific execution of Phase 3 Tier 1 authorised by Diogo Andrade in chat on 2026-11-20; frozen protocol blob 7acff6bc9d02c608ce0a3266181f669d3ccbf0f0; no other field changed; no rerun without separate approval",
+  "execution_history": [{"run": 1, "date": "2026-11-20", "status": "executed once, STAGE execute DONE, exit 0, 43 s; authorised_commit 34177ca, run on 3aba87a (clean tree); execution_authorised restored to false afterwards; any rerun needs separate approval", "results": "reports/phase3/wp8_results.json", "input_hashes": "reports/phase3/wp8_input_hashes.json"}],
+  "wp6_config": "configs/wp6_config.json",
+  "wp7_config": "configs/wp7_config.json",
+  "population": {
+    "description": "single-team WP6 qualifying profiles (odd/even, >= 450 lower-bound regulation minutes in each half)",
+    "expected_queries": 1375,
+    "expected_multi_team_excluded": 52,
+    "expected_same_person_pairs": 2,
+    "candidate_rule": "one profile per person: the one with more season regulation minutes (minutes_mid__regulation); ties to the lower position; all profiles stay queries"
+  },
+  "k": 5,
+  "secondary_k": 10,
+  "primary_representation": "primary",
+  "galleries": {
+    "G_rw": {"status": "primary", "classes": ["role", "width"]},
+    "G_ctx": {"status": "registered_sensitivity", "classes": ["role", "width", "minutes_tertile"]},
+    "G_role": {"status": "registered_sensitivity", "classes": ["role"]}
+  },
+  "decision": {
+    "statistic": "S_5",
+    "threshold": 1.0,
+    "supported_if": "5th percentile of S* > threshold (one-sided 95% percentile bootstrap lower bound)",
+    "below_threshold_if": "97.5th percentile of S* < threshold",
+    "otherwise": "inconclusive",
+    "tail_proportions": "descriptive only, never calibrated p-values",
+    "ladder": {"negligible_lt": 0.5, "weak_lt": 1.0, "moderate_lt": 2.0}
+  },
+  "bootstrap": {"n": 2000, "seed": 20261121, "cluster": "team", "note": "WP6 team-count matrix over the 98 outfield teams; pools and lists are not rebuilt"},
+  "registered_sensitivities": {
+    "gap_split": {"per_part_min_minutes_lo": 300, "population": "single-team profiles with >= 300 lower-bound minutes in each part", "gallery": "G_rw", "pools_rebuilt_on_population": true},
+    "non_location_ablation": {"representation": "X3_non_location", "gallery": "G_rw"},
+    "secondary_k": {"k": 10, "role": "descriptive; the practical threshold is registered for k = 5 only, so no verdict is issued"}
+  },
+  "random_splits": {"seed_base": 20261120, "n": 20, "statistic": "S_5 only, G_rw, never pooled",
+                    "populations": ["per_repeat: single-team profiles qualifying under each split", "fixed: intersection over the 20 splits"],
+                    "note": "protocol D does not say which population; both are reported (WP6 convention) and the choice is flagged for Diogo"},
+  "context_comparators": {"Z_loc": "X2_location_only", "Z_team": "wp7.team_only_vectors on primary standardised vectors of the half", "Z_exp": "half-level minutes_lo and matches, rank-standardised within role, weights 0.5/0.5"},
+  "hubness": {"top_share": 0.05, "flag_at": 0.25},
+  "leave_one_team_out": {"bootstrap_ratio_flag": 1.25},
+  "case_files": {"seed": 20261400, "per_role": 20, "extremes": 10, "local_only": true},
+  "controls": {"shuffle_seed": 20261122, "shuffle_pass_rule": "95% bootstrap interval of S_5 under row-shuffled half-1 labels contains 0"},
+  "stop_conditions": {"minimum_pool": 20, "minimum_queries_per_role": 100},
+  "dryrun": {"noise_seed": 12345, "planted_sigmas": [0.0, 0.3, 0.6, 0.7, 0.8], "planted_seed": 777,
+             "note": "technical only: every feature is replaced by noise; planted shared signal is synthetic"},
+  "resources": {"max_commit_mb_env": "FPDNA_MAX_COMMIT_MB", "expected_peak_mb": 1200, "ceiling_mb": 4000},
+  "pseudonym_seed": 20261401,
+  "outputs": {
+    "interim_dir": "data/interim/phase3",
+    "aggregate_results": "reports/phase3/wp8_results.json",
+    "player_level": "data/interim/phase3 (ignored by Git; never committed)"
+  }
+}

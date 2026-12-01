@@ -1,0 +1,211 @@
+{
+  "leagues": {
+    "England": {
+      "events": 643150,
+      "window_0s": {
+        "player_match_rows": 10798,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 546715
+      },
+      "window_5s": {
+        "player_match_rows": 10798,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 503567
+      },
+      "window_10s": {
+        "player_match_rows": 10798,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 466154
+      }
+    },
+    "France": {
+      "events": 632807,
+      "window_0s": {
+        "player_match_rows": 10878,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 532762
+      },
+      "window_5s": {
+        "player_match_rows": 10878,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 487414
+      },
+      "window_10s": {
+        "player_match_rows": 10878,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 448950
+      }
+    },
+    "Germany": {
+      "events": 519407,
+      "window_0s": {
+        "player_match_rows": 8789,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 439053
+      },
+      "window_5s": {
+        "player_match_rows": 8789,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 400849
+      },
+      "window_10s": {
+        "player_match_rows": 8789,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 368618
+      }
+    },
+    "Italy": {
+      "events": 647372,
+      "window_0s": {
+        "player_match_rows": 10958,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 549207
+      },
+      "window_5s": {
+        "player_match_rows": 10958,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 504703
+      },
+      "window_10s": {
+        "player_match_rows": 10958,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 465927
+      }
+    },
+    "Spain": {
+      "events": 628659,
+      "window_0s": {
+        "player_match_rows": 10925,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 529469
+      },
+      "window_5s": {
+        "player_match_rows": 10925,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 486569
+      },
+      "window_10s": {
+        "player_match_rows": 10925,
+        "duplicate_keys": 0,
+        "columns_not_reconciled": [],
+        "regulation_exceeds_actual": 0,
+        "open_play_actions": 448238
+      }
+    }
+  },
+  "checks": {
+    "player_match_rows_with_events": 52348,
+    "attributed_pairs_missing_from_player_match_table": 0,
+    "unattributed_rows_with_open_play_actions": 0,
+    "open_play_actions_total": 2597206,
+    "open_play_actions_in_events": 2597206,
+    "distinct_pairs": 52348
+  },
+  "memory": [
+    {
+      "step": "start prepare",
+      "ws": 79,
+      "peak_ws": 79,
+      "commit": 539,
+      "peak_commit": 539
+    },
+    {
+      "step": "events loaded",
+      "ws": 1341,
+      "peak_ws": 1477,
+      "commit": 1979,
+      "peak_commit": 2131
+    },
+    {
+      "step": "events cleaned",
+      "ws": 1387,
+      "peak_ws": 2659,
+      "commit": 1993,
+      "peak_commit": 3401
+    },
+    {
+      "step": "player-match foundation built",
+      "ws": 1342,
+      "peak_ws": 2895,
+      "commit": 2048,
+      "peak_commit": 3669
+    },
+    {
+      "step": "events slimmed",
+      "ws": 706,
+      "peak_ws": 2895,
+      "commit": 1406,
+      "peak_commit": 3669
+    },
+    {
+      "step": "possession and duel attribution written",
+      "ws": 1061,
+      "peak_ws": 2895,
+      "commit": 1778,
+      "peak_commit": 3669
+    },
+    {
+      "step": "league England counted and reconciled",
+      "ws": 805,
+      "peak_ws": 2895,
+      "commit": 1493,
+      "peak_commit": 3669
+    },
+    {
+      "step": "league France counted and reconciled",
+      "ws": 788,
+      "peak_ws": 2895,
+      "commit": 1473,
+      "peak_commit": 3669
+    },
+    {
+      "step": "league Germany counted and reconciled",
+      "ws": 851,
+      "peak_ws": 2895,
+      "commit": 1537,
+      "peak_commit": 3669
+    },
+    {
+      "step": "league Italy counted and reconciled",
+      "ws": 878,
+      "peak_ws": 2895,
+      "commit": 1558,
+      "peak_commit": 3669
+    },
+    {
+      "step": "league Spain counted and reconciled",
+      "ws": 858,
+      "peak_ws": 2895,
+      "commit": 1538,
+      "peak_commit": 3669
+    }
+  ]
+}

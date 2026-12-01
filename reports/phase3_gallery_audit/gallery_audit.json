@@ -1,0 +1,347 @@
+{
+ "population": 1375,
+ "season_level_pools": {
+  "G_role": {
+   "n": 1375,
+   "min": 262,
+   "p05": 264.0,
+   "median": 526.0,
+   "p95": 571.0,
+   "max": 572,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.0,
+   "share_gt50": 1.0,
+   "mean_chance_overlap_k5": 0.011,
+   "mean_chance_overlap_k10": 0.0221,
+   "mean_chance_overlap_k20": 0.0441,
+   "share_pool_lt_k5": 0.0,
+   "share_pool_lt_k10": 0.0,
+   "share_pool_lt_k20": 0.0
+  },
+  "G_role_width": {
+   "n": 1375,
+   "min": 129,
+   "p05": 131.0,
+   "median": 265.0,
+   "p95": 286.0,
+   "max": 287,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.0,
+   "share_gt50": 1.0,
+   "mean_chance_overlap_k5": 0.0221,
+   "mean_chance_overlap_k10": 0.0442,
+   "mean_chance_overlap_k20": 0.0884,
+   "share_pool_lt_k5": 0.0,
+   "share_pool_lt_k10": 0.0,
+   "share_pool_lt_k20": 0.0
+  },
+  "G_role_tertile": {
+   "n": 1375,
+   "min": 86,
+   "p05": 87.0,
+   "median": 175.0,
+   "p95": 191.0,
+   "max": 191,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.0,
+   "share_gt50": 1.0,
+   "mean_chance_overlap_k5": 0.0333,
+   "mean_chance_overlap_k10": 0.0665,
+   "mean_chance_overlap_k20": 0.1331,
+   "share_pool_lt_k5": 0.0,
+   "share_pool_lt_k10": 0.0,
+   "share_pool_lt_k20": 0.0
+  },
+  "G_role_width_tertile (G-ctx)": {
+   "n": 1375,
+   "min": 39,
+   "p05": 41.0,
+   "median": 87.0,
+   "p95": 104.0,
+   "max": 105,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.1949,
+   "share_gt50": 0.8051,
+   "mean_chance_overlap_k5": 0.067,
+   "mean_chance_overlap_k10": 0.1339,
+   "mean_chance_overlap_k20": 0.2679,
+   "share_pool_lt_k5": 0.0,
+   "share_pool_lt_k10": 0.0,
+   "share_pool_lt_k20": 0.0
+  },
+  "G_role_league (league-restricted)": {
+   "n": 1375,
+   "min": 42,
+   "p05": 50.0,
+   "median": 104.0,
+   "p95": 117.0,
+   "max": 118,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.0553,
+   "share_gt50": 0.9447,
+   "mean_chance_overlap_k5": 0.0577,
+   "mean_chance_overlap_k10": 0.1154,
+   "mean_chance_overlap_k20": 0.2308,
+   "share_pool_lt_k5": 0.0,
+   "share_pool_lt_k10": 0.0,
+   "share_pool_lt_k20": 0.0
+  },
+  "G_role_width_league": {
+   "n": 1375,
+   "min": 18,
+   "p05": 22.0,
+   "median": 52.0,
+   "p95": 60.0,
+   "max": 65,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0458,
+   "share_21_50": 0.3738,
+   "share_gt50": 0.5804,
+   "mean_chance_overlap_k5": 0.1164,
+   "mean_chance_overlap_k10": 0.2329,
+   "mean_chance_overlap_k20": 0.4642,
+   "share_pool_lt_k5": 0.0,
+   "share_pool_lt_k10": 0.0,
+   "share_pool_lt_k20": 0.0262
+  }
+ },
+ "G_ctx_coverage_by_query_league_role": {
+  "England|DF": {
+   "queries": 123,
+   "median_pool": 96.0,
+   "min_pool": 83,
+   "share_le10": 0.0
+  },
+  "England|MD": {
+   "queries": 111,
+   "median_pool": 90.0,
+   "min_pool": 80,
+   "share_le10": 0.0
+  },
+  "England|FW": {
+   "queries": 54,
+   "median_pool": 41.5,
+   "min_pool": 39,
+   "share_le10": 0.0
+  },
+  "France|DF": {
+   "queries": 122,
+   "median_pool": 96.5,
+   "min_pool": 83,
+   "share_le10": 0.0
+  },
+  "France|MD": {
+   "queries": 104,
+   "median_pool": 91.0,
+   "min_pool": 80,
+   "share_le10": 0.0
+  },
+  "France|FW": {
+   "queries": 54,
+   "median_pool": 45.0,
+   "min_pool": 40,
+   "share_le10": 0.0
+  },
+  "Germany|DF": {
+   "queries": 98,
+   "median_pool": 97.0,
+   "min_pool": 84,
+   "share_le10": 0.0
+  },
+  "Germany|MD": {
+   "queries": 103,
+   "median_pool": 91.0,
+   "min_pool": 78,
+   "share_le10": 0.0
+  },
+  "Germany|FW": {
+   "queries": 46,
+   "median_pool": 46.0,
+   "min_pool": 40,
+   "share_le10": 0.0
+  },
+  "Italy|DF": {
+   "queries": 113,
+   "median_pool": 97.0,
+   "min_pool": 84,
+   "share_le10": 0.0
+  },
+  "Italy|MD": {
+   "queries": 100,
+   "median_pool": 83.0,
+   "min_pool": 79,
+   "share_le10": 0.0
+  },
+  "Italy|FW": {
+   "queries": 59,
+   "median_pool": 45.0,
+   "min_pool": 39,
+   "share_le10": 0.0
+  },
+  "Spain|DF": {
+   "queries": 120,
+   "median_pool": 96.0,
+   "min_pool": 82,
+   "share_le10": 0.0
+  },
+  "Spain|MD": {
+   "queries": 113,
+   "median_pool": 91.0,
+   "min_pool": 79,
+   "share_le10": 0.0
+  },
+  "Spain|FW": {
+   "queries": 55,
+   "median_pool": 45.0,
+   "min_pool": 40,
+   "share_le10": 0.0
+  }
+ },
+ "G_ctx_by_role": {
+  "DF": {
+   "n": 576,
+   "min": 82,
+   "p05": 84.0,
+   "median": 96.0,
+   "p95": 105.0,
+   "max": 105,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.0,
+   "share_gt50": 1.0
+  },
+  "MD": {
+   "n": 531,
+   "min": 78,
+   "p05": 80.0,
+   "median": 91.0,
+   "p95": 94.0,
+   "max": 94,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.0,
+   "share_gt50": 1.0
+  },
+  "FW": {
+   "n": 268,
+   "min": 39,
+   "p05": 40.0,
+   "median": 45.0,
+   "p95": 47.0,
+   "max": 47,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 1.0,
+   "share_gt50": 0.0
+  }
+ },
+ "G_ctx_cell_sizes_before_exclusions": {
+  "DF|central|0": 86,
+  "DF|central|1": 99,
+  "DF|central|2": 104,
+  "DF|wide|0": 106,
+  "DF|wide|1": 93,
+  "DF|wide|2": 88,
+  "FW|central|0": 47,
+  "FW|central|1": 41,
+  "FW|central|2": 47,
+  "FW|wide|0": 43,
+  "FW|wide|1": 48,
+  "FW|wide|2": 42,
+  "MD|central|0": 82,
+  "MD|central|1": 93,
+  "MD|central|2": 93,
+  "MD|wide|0": 95,
+  "MD|wide|1": 84,
+  "MD|wide|2": 84
+ },
+ "class_changes_between_halves": {
+  "width_changed": 0.0749,
+  "tertile_changed": 0.1876,
+  "either_changed": 0.2465
+ },
+ "half_level_pools_DEV1_style": {
+  "share_queries_with_different_pools_A_vs_B": 1.0,
+  "poolA": {
+   "n": 1375,
+   "min": 40,
+   "p05": 41.0,
+   "median": 87.0,
+   "p95": 104.0,
+   "max": 105,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.1949,
+   "share_gt50": 0.8051
+  },
+  "poolB": {
+   "n": 1375,
+   "min": 37,
+   "p05": 40.0,
+   "median": 86.0,
+   "p95": 106.0,
+   "max": 108,
+   "share_le5": 0.0,
+   "share_6_10": 0.0,
+   "share_11_20": 0.0,
+   "share_21_50": 0.1949,
+   "share_gt50": 0.8051
+  },
+  "intersection": {
+   "n": 1375,
+   "min": 0,
+   "p05": 5.0,
+   "median": 61.0,
+   "p95": 92.0,
+   "max": 93,
+   "share_le5": 0.0531,
+   "share_6_10": 0.1178,
+   "share_11_20": 0.0756,
+   "share_21_50": 0.1302,
+   "share_gt50": 0.6233
+  },
+  "mean_jaccard_pools": 0.4822,
+  "k5": {
+   "valid_queries_pool>=k_both": 1375,
+   "mean_exact_chance_overlap_fraction": 0.0389,
+   "mean_fixed_gallery_formula_k_over_mA": 0.0668,
+   "mean_max_attainable_overlap": 0.9719,
+   "share_valid_with_max_attainable_lt_1": 0.048
+  },
+  "k10": {
+   "valid_queries_pool>=k_both": 1375,
+   "mean_exact_chance_overlap_fraction": 0.0778,
+   "mean_fixed_gallery_formula_k_over_mA": 0.1336,
+   "mean_max_attainable_overlap": 0.9365,
+   "share_valid_with_max_attainable_lt_1": 0.1418
+  },
+  "k20": {
+   "valid_queries_pool>=k_both": 1375,
+   "mean_exact_chance_overlap_fraction": 0.1556,
+   "mean_fixed_gallery_formula_k_over_mA": 0.2672,
+   "mean_max_attainable_overlap": 0.8616,
+   "share_valid_with_max_attainable_lt_1": 0.2465
+  }
+ },
+ "identity_checks": {
+  "self_in_any_pool": false,
+  "same_person_pairs_in_population": 2,
+  "teammate_in_G_ctx": false,
+  "pool_symmetry_season_level": true
+ }
+}

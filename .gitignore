@@ -1,0 +1,38 @@
+# Data: raw downloads and large intermediates are never committed
+data/raw/
+data/interim/
+data/processed/
+*.zip
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Private notes
+notes-private/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Python packaging artefacts
+*.egg-info/
+build/
+dist/
+site_demo/

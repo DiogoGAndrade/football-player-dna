@@ -1,0 +1,1305 @@
+{
+  "provenance": {
+    "retrieved_utc": "2026-11-10T20:08:34+00:00",
+    "files": [
+      {
+        "key": "events",
+        "file": "events.zip",
+        "url": "https://ndownloader.figshare.com/files/14464685",
+        "article_doi": "10.6084/m9.figshare.7770599.v1",
+        "md5": "7c20e8647e7eda58d7838a0c7b1ec6ab",
+        "size": 77323413,
+        "extracted": [
+          "events/events_England.json",
+          "events/events_European_Championship.json",
+          "events/events_France.json",
+          "events/events_Germany.json",
+          "events/events_Italy.json",
+          "events/events_Spain.json",
+          "events/events_World_Cup.json"
+        ]
+      },
+      {
+        "key": "matches",
+        "file": "matches.zip",
+        "url": "https://ndownloader.figshare.com/files/14464622",
+        "article_doi": "10.6084/m9.figshare.7770422.v1",
+        "md5": "51d80beb17480919f69a53a0152c2d71",
+        "size": 645097,
+        "extracted": [
+          "matches/matches_England.json",
+          "matches/matches_European_Championship.json",
+          "matches/matches_France.json",
+          "matches/matches_Germany.json",
+          "matches/matches_Italy.json",
+          "matches/matches_Spain.json",
+          "matches/matches_World_Cup.json"
+        ]
+      },
+      {
+        "key": "players",
+        "file": "players.json",
+        "url": "https://ndownloader.figshare.com/files/15073721",
+        "article_doi": "10.6084/m9.figshare.7765196.v3",
+        "md5": "f28ddf6326281efeda6488b2169f5609",
+        "size": 1737347,
+        "extracted": [
+          "players.json"
+        ]
+      },
+      {
+        "key": "teams",
+        "file": "teams.json",
+        "url": "https://ndownloader.figshare.com/files/15073697",
+        "article_doi": "10.6084/m9.figshare.7765310.v3",
+        "md5": "1381ff9449f21105090729cf0e086b5b",
+        "size": 27404,
+        "extracted": [
+          "teams.json"
+        ]
+      },
+      {
+        "key": "competitions",
+        "file": "competitions.json",
+        "url": "https://ndownloader.figshare.com/files/15073685",
+        "article_doi": "10.6084/m9.figshare.7765316.v4",
+        "md5": "3dc210a4805dda5337b0ff9f7eaa407a",
+        "size": 1209,
+        "extracted": [
+          "competitions.json"
+        ]
+      },
+      {
+        "key": "eventid2name",
+        "file": "eventid2name.csv",
+        "url": "https://ndownloader.figshare.com/files/21385245",
+        "article_doi": "10.6084/m9.figshare.11743836.v1",
+        "md5": "46daf16100ece0c743eedc9adcfea162",
+        "size": 1001,
+        "extracted": [
+          "eventid2name.csv"
+        ]
+      },
+      {
+        "key": "tags2name",
+        "file": "tags2name.csv",
+        "url": "https://ndownloader.figshare.com/files/21385239",
+        "article_doi": "10.6084/m9.figshare.11743818.v1",
+        "md5": "e7acb14918d00e40c80a898b1da8fc39",
+        "size": 1754,
+        "extracted": [
+          "tags2name.csv"
+        ]
+      }
+    ]
+  },
+  "counts_vs_paper": [
+    {
+      "competition": "Spain",
+      "matches": 380,
+      "paper_matches": 380,
+      "events": 628659,
+      "paper_events": 628659,
+      "teams": 20,
+      "players_listed": 619,
+      "paper_players": 619,
+      "players_with_events": 557,
+      "players_with_minutes": 557
+    },
+    {
+      "competition": "England",
+      "matches": 380,
+      "paper_matches": 380,
+      "events": 643150,
+      "paper_events": 643150,
+      "teams": 20,
+      "players_listed": 603,
+      "paper_players": 603,
+      "players_with_events": 514,
+      "players_with_minutes": 515
+    },
+    {
+      "competition": "Italy",
+      "matches": 380,
+      "paper_matches": 380,
+      "events": 647372,
+      "paper_events": 647372,
+      "teams": 20,
+      "players_listed": 686,
+      "paper_players": 686,
+      "players_with_events": 533,
+      "players_with_minutes": 534
+    },
+    {
+      "competition": "Germany",
+      "matches": 306,
+      "paper_matches": 306,
+      "events": 519407,
+      "paper_events": 519407,
+      "teams": 18,
+      "players_listed": 537,
+      "paper_players": 537,
+      "players_with_events": 473,
+      "players_with_minutes": 472
+    },
+    {
+      "competition": "France",
+      "matches": 380,
+      "paper_matches": 380,
+      "events": 632807,
+      "paper_events": 632807,
+      "teams": 20,
+      "players_listed": 629,
+      "paper_players": 629,
+      "players_with_events": 541,
+      "players_with_minutes": 542
+    },
+    {
+      "competition": "World_Cup",
+      "matches": 64,
+      "paper_matches": 64,
+      "events": 101759,
+      "paper_events": 101759,
+      "teams": 32,
+      "players_listed": 736,
+      "paper_players": 736,
+      "players_with_events": 602,
+      "players_with_minutes": 603
+    },
+    {
+      "competition": "European_Championship",
+      "matches": 51,
+      "paper_matches": 51,
+      "events": 78140,
+      "paper_events": 78140,
+      "teams": 24,
+      "players_listed": 552,
+      "paper_players": 552,
+      "players_with_events": 452,
+      "players_with_minutes": 453
+    }
+  ],
+  "totals": {
+    "matches": 1941,
+    "events": 3251294,
+    "teams": 142,
+    "unique_players_listed_in_lineups_or_benches": 3618,
+    "unique_players_with_events": 3035,
+    "unique_players_with_minutes": 3037,
+    "paper": {
+      "matches": 1941,
+      "events": 3251294,
+      "players": 4299
+    }
+  },
+  "event_integrity": {
+    "n_events": 3251294,
+    "duplicate_event_ids": 0,
+    "duplicate_event_content": 14,
+    "events_player_id_0": 226038,
+    "events_player_id_0_by_type": {
+      "Interruption": 130067,
+      "Duel": 83200,
+      "Free Kick": 12102,
+      "Foul": 343,
+      "Others on the ball": 260,
+      "Pass": 31,
+      "Offside": 28,
+      "Save attempt": 4,
+      "Shot": 3
+    },
+    "events_by_period": {
+      "1H": 1628459,
+      "2H": 1617928,
+      "E1": 2421,
+      "E2": 2339,
+      "P": 147
+    },
+    "events_in_penalty_shootout": 147,
+    "events_with_one_position": 741,
+    "events_with_one_position_by_type": {
+      "Foul": 739,
+      "Pass": 2
+    },
+    "events_without_subtype": 8182,
+    "events_without_subtype_by_type": {
+      "Offside": 8182
+    },
+    "coordinate_min": {
+      "x": -1.0,
+      "y": 0.0,
+      "end_x": 0.0,
+      "end_y": 0.0
+    },
+    "coordinate_max": {
+      "x": 100.0,
+      "y": 101.0,
+      "end_x": 100.0,
+      "end_y": 101.0
+    },
+    "coordinates_out_of_0_100": 5,
+    "negative_event_sec": 0,
+    "event_matches_missing_from_matches": 0,
+    "matches_without_events": 0,
+    "event_teams_missing_from_teams_json": 0,
+    "event_team_not_in_match": 0,
+    "event_players_missing_from_players_json": 0,
+    "event_player_matches_not_in_lineup_or_bench": 0,
+    "event_player_team_differs_from_lineup_team": 0
+  },
+  "mapping_coverage": {
+    "event_types_in_data": {
+      "1": [
+        "Duel"
+      ],
+      "2": [
+        "Foul"
+      ],
+      "3": [
+        "Free Kick"
+      ],
+      "4": [
+        "Goalkeeper leaving line"
+      ],
+      "5": [
+        "Interruption"
+      ],
+      "6": [
+        "Offside"
+      ],
+      "7": [
+        "Others on the ball"
+      ],
+      "8": [
+        "Pass"
+      ],
+      "9": [
+        "Save attempt"
+      ],
+      "10": [
+        "Shot"
+      ]
+    },
+    "type_subtype_pairs_in_data": 35,
+    "type_subtype_pairs_missing_from_mapping": [],
+    "distinct_tags_in_data": 57,
+    "tags_missing_from_mapping": []
+  },
+  "duel_attribution": [
+    {
+      "file_key": "England",
+      "duels": 176688,
+      "duels_player_0": 18115,
+      "share_player_0": 0.10252535542877841
+    },
+    {
+      "file_key": "European_Championship",
+      "duels": 21101,
+      "duels_player_0": 0,
+      "share_player_0": 0.0
+    },
+    {
+      "file_key": "France",
+      "duels": 171353,
+      "duels_player_0": 16836,
+      "share_player_0": 0.09825331333562878
+    },
+    {
+      "file_key": "Germany",
+      "duels": 144183,
+      "duels_player_0": 13906,
+      "share_player_0": 0.096446876538843
+    },
+    {
+      "file_key": "Italy",
+      "duels": 167781,
+      "duels_player_0": 16798,
+      "share_player_0": 0.10011860699364052
+    },
+    {
+      "file_key": "Spain",
+      "duels": 172050,
+      "duels_player_0": 17545,
+      "share_player_0": 0.1019761697181052
+    },
+    {
+      "file_key": "World_Cup",
+      "duels": 25927,
+      "duels_player_0": 0,
+      "share_player_0": 0.0
+    }
+  ],
+  "duel_player_0_share_by_subtype": {
+    "Air duel": 0.0732,
+    "Ground attacking duel": 0.0823,
+    "Ground defending duel": 0.1057,
+    "Ground loose ball duel": 0.1208
+  },
+  "duel_pairing": {
+    "share_all_duels_paired_same_timestamp": 0.2493,
+    "share_player_0_duels_paired": 0.9993,
+    "share_attributed_duels_paired": 0.1709,
+    "share_player_0_duel_partners_attributed": 0.9254
+  },
+  "match_metadata": {
+    "status": {
+      "Played": 1941
+    },
+    "duration_by_competition": [
+      {
+        "file_key": "England",
+        "duration": "Regular",
+        "n": 380
+      },
+      {
+        "file_key": "European_Championship",
+        "duration": "ExtraTime",
+        "n": 2
+      },
+      {
+        "file_key": "European_Championship",
+        "duration": "Penalties",
+        "n": 3
+      },
+      {
+        "file_key": "European_Championship",
+        "duration": "Regular",
+        "n": 46
+      },
+      {
+        "file_key": "France",
+        "duration": "Regular",
+        "n": 380
+      },
+      {
+        "file_key": "Germany",
+        "duration": "Regular",
+        "n": 306
+      },
+      {
+        "file_key": "Italy",
+        "duration": "Regular",
+        "n": 380
+      },
+      {
+        "file_key": "Spain",
+        "duration": "Regular",
+        "n": 380
+      },
+      {
+        "file_key": "World_Cup",
+        "duration": "ExtraTime",
+        "n": 1
+      },
+      {
+        "file_key": "World_Cup",
+        "duration": "Penalties",
+        "n": 4
+      },
+      {
+        "file_key": "World_Cup",
+        "duration": "Regular",
+        "n": 59
+      }
+    ],
+    "season_ids": {
+      "England": [
+        181150
+      ],
+      "European_Championship": [
+        9291
+      ],
+      "France": [
+        181189
+      ],
+      "Germany": [
+        181137
+      ],
+      "Italy": [
+        181248
+      ],
+      "Spain": [
+        181144
+      ],
+      "World_Cup": [
+        10078
+      ]
+    },
+    "date_range": {
+      "England": {
+        "min": "2017-08-11 18:45:00",
+        "max": "2018-05-13 14:00:00"
+      },
+      "European_Championship": {
+        "min": "2016-06-10 19:00:00",
+        "max": "2016-07-10 19:00:00"
+      },
+      "France": {
+        "min": "2017-08-04 18:45:00",
+        "max": "2018-05-19 19:00:00"
+      },
+      "Germany": {
+        "min": "2017-08-18 18:30:00",
+        "max": "2018-05-12 13:30:00"
+      },
+      "Italy": {
+        "min": "2017-08-19 16:00:00",
+        "max": "2018-05-20 18:45:00"
+      },
+      "Spain": {
+        "min": "2017-08-18 18:15:00",
+        "max": "2018-05-20 18:45:00"
+      },
+      "World_Cup": {
+        "min": "2018-06-14 15:00:00",
+        "max": "2018-07-15 15:00:00"
+      }
+    },
+    "has_formation": {
+      "1": 3882
+    },
+    "lineup_size": {
+      "11": 3882
+    },
+    "bench_size": {
+      "4": 1,
+      "5": 3,
+      "6": 42,
+      "7": 2846,
+      "8": 16,
+      "9": 47,
+      "10": 119,
+      "11": 236,
+      "12": 570,
+      "13": 2
+    },
+    "substitutions_per_team_match": {
+      "0": 6,
+      "1": 49,
+      "2": 443,
+      "3": 3374,
+      "4": 10
+    },
+    "substitutions_player_in_0": 8,
+    "substitutions_player_out_0": 0,
+    "substitution_minute_range": [
+      3,
+      120
+    ],
+    "substitutions_at_minute_46": 704,
+    "appearances_red_card": 338,
+    "listed_players_missing_from_players_json": 15,
+    "players_json_rows": 3603,
+    "players_json_unique_ids": 3603,
+    "players_json_role_counts": {
+      "Midfielder": 1257,
+      "Defender": 1200,
+      "Forward": 720,
+      "Goalkeeper": 426
+    },
+    "players_json_current_team_id_types": {
+      "int": 3468,
+      "NoneType": 91,
+      "str": 44
+    },
+    "players_json_current_team_id_str_values": [
+      "null"
+    ],
+    "unique_listed_players_all_competitions": 3618,
+    "sum_listed_players_per_competition": 4362
+  },
+  "substitution_timing": {
+    "n_substitutions": 11097,
+    "substitute_without_events": 129,
+    "median_minutes_from_sub_to_first_event_of_substitute": 0.75,
+    "median_minutes_from_last_event_of_replaced_to_sub": 2.12,
+    "share_consistent_within_1_min_excluding_halftime": 0.9888,
+    "minute_46_substitute_first_event_clock_median": 45.73
+  },
+  "card_consistency": {
+    "foul_events_tagged_red_or_second_yellow": 338,
+    "of_which_lineup_red_card_minute_recorded": 336,
+    "lineup_red_cards_total": 338,
+    "note": "Line-up card fields hold the clock minute of the card (0 means none)."
+  },
+  "period_lengths_minutes": {
+    "1H": {
+      "min": 42.94,
+      "median": 46.06,
+      "max": 55.04,
+      "p01": 44.79,
+      "p99": 50.2
+    },
+    "2H": {
+      "min": 44.16,
+      "median": 48.63,
+      "max": 58.96,
+      "p01": 44.98,
+      "p99": 52.92
+    },
+    "matches_1H_under_44_min": 3,
+    "matches_2H_under_44_min": 0,
+    "matches_1H_over_50_min": 24,
+    "matches_2H_over_55_min": 6
+  },
+  "minutes_reconstruction": {
+    "player_match_rows": 74098,
+    "end_reason": {
+      "full_time": 42367,
+      "unused": 20307,
+      "subbed_off": 11097,
+      "sent_off": 327
+    },
+    "player_events_in_play": 3025109,
+    "events_outside_on_pitch_interval_tol_2min": 601,
+    "share_events_outside": 0.000199,
+    "player_matches_with_events_outside": 84,
+    "player_matches_with_events_but_zero_minutes": 55,
+    "team_matches_minute_identity_gap_over_1_min": 3,
+    "team_matches": 3882,
+    "domestic_actual_over_nominal_minutes_median": 1.0563
+  },
+  "coordinate_conventions": {
+    "mean_start_x_by_type": {
+      "Duel": 50.0,
+      "Foul": 52.8,
+      "Free Kick": 55.5,
+      "Goalkeeper leaving line": 54.8,
+      "Interruption": 47.2,
+      "Offside": 79.7,
+      "Others on the ball": 37.1,
+      "Pass": 48.0,
+      "Save attempt": 55.4,
+      "Shot": 84.8
+    },
+    "duel_pairs_same_timestamp": 114487,
+    "duel_pairs_median_x_sum": 100.0,
+    "duel_pairs_share_x_sum_within_100_pm_2": 0.9526,
+    "duel_pairs_share_y_sum_within_100_pm_2": 0.9516,
+    "share_events_on_edge_value": {
+      "x": 0.0339,
+      "y": 0.0745
+    },
+    "shot_end_positions_at_0_or_100": 1.0,
+    "goalkeeper_event_start_at_corner_placeholder": {
+      "Save attempt": 1.0,
+      "Goalkeeper leaving line": 1.0
+    },
+    "out_of_range_rows_by_type": {
+      "Pass": 4,
+      "Others on the ball": 1
+    }
+  },
+  "tag_coverage": {
+    "passes": 1665508,
+    "passes_with_accuracy_tag": 1.0,
+    "duels_with_won_lost_neutral_tag": 0.9988,
+    "events_without_tags": 311485
+  },
+  "league_tagging_profile_per_match": [
+    {
+      "file_key": "England",
+      "total": 1692.5,
+      "Pass": 864.9,
+      "Duel": 465.0,
+      "Others on the ball": 134.4,
+      "Free Kick": 95.8,
+      "Interruption": 72.5,
+      "Shot": 22.2,
+      "Foul": 21.4
+    },
+    {
+      "file_key": "European_Championship",
+      "total": 1530.8,
+      "Pass": 856.8,
+      "Duel": 413.7,
+      "Others on the ball": 100.4,
+      "Free Kick": 94.2,
+      "Interruption": 0.0,
+      "Shot": 23.5,
+      "Foul": 26.0
+    },
+    {
+      "file_key": "France",
+      "total": 1665.3,
+      "Pass": 840.0,
+      "Duel": 450.9,
+      "Others on the ball": 133.7,
+      "Free Kick": 102.4,
+      "Interruption": 73.2,
+      "Shot": 21.9,
+      "Foul": 26.8
+    },
+    {
+      "file_key": "Germany",
+      "total": 1697.4,
+      "Pass": 854.5,
+      "Duel": 471.2,
+      "Others on the ball": 132.2,
+      "Free Kick": 101.6,
+      "Interruption": 71.0,
+      "Shot": 22.5,
+      "Foul": 28.3
+    },
+    {
+      "file_key": "Italy",
+      "total": 1703.6,
+      "Pass": 887.7,
+      "Duel": 441.5,
+      "Others on the ball": 137.3,
+      "Free Kick": 100.0,
+      "Interruption": 71.1,
+      "Shot": 23.2,
+      "Foul": 26.3
+    },
+    {
+      "file_key": "Spain",
+      "total": 1654.4,
+      "Pass": 838.7,
+      "Duel": 452.8,
+      "Others on the ball": 127.2,
+      "Free Kick": 100.2,
+      "Interruption": 68.4,
+      "Shot": 21.0,
+      "Foul": 28.9
+    },
+    {
+      "file_key": "World_Cup",
+      "total": 1588.8,
+      "Pass": 882.1,
+      "Duel": 405.1,
+      "Others on the ball": 145.0,
+      "Free Kick": 92.6,
+      "Interruption": 0.0,
+      "Shot": 22.2,
+      "Foul": 27.6
+    }
+  ],
+  "eligibility_domestic_outfield": [
+    {
+      "league": "England",
+      "role": "DF",
+      "players_with_minutes": 178,
+      ">=600": 137,
+      ">=900": 124,
+      ">=1500": 96
+    },
+    {
+      "league": "England",
+      "role": "FW",
+      "players_with_minutes": 108,
+      ">=600": 66,
+      ">=900": 60,
+      ">=1500": 44
+    },
+    {
+      "league": "England",
+      "role": "GK",
+      "players_with_minutes": 38,
+      ">=600": 27,
+      ">=900": 27,
+      ">=1500": 22
+    },
+    {
+      "league": "England",
+      "role": "MD",
+      "players_with_minutes": 191,
+      ">=600": 136,
+      ">=900": 122,
+      ">=1500": 94
+    },
+    {
+      "league": "France",
+      "role": "DF",
+      "players_with_minutes": 181,
+      ">=600": 133,
+      ">=900": 123,
+      ">=1500": 100
+    },
+    {
+      "league": "France",
+      "role": "FW",
+      "players_with_minutes": 123,
+      ">=600": 82,
+      ">=900": 67,
+      ">=1500": 47
+    },
+    {
+      "league": "France",
+      "role": "GK",
+      "players_with_minutes": 41,
+      ">=600": 26,
+      ">=900": 24,
+      ">=1500": 21
+    },
+    {
+      "league": "France",
+      "role": "MD",
+      "players_with_minutes": 197,
+      ">=600": 140,
+      ">=900": 116,
+      ">=1500": 82
+    },
+    {
+      "league": "Germany",
+      "role": "DF",
+      "players_with_minutes": 156,
+      ">=600": 118,
+      ">=900": 104,
+      ">=1500": 77
+    },
+    {
+      "league": "Germany",
+      "role": "FW",
+      "players_with_minutes": 101,
+      ">=600": 67,
+      ">=900": 55,
+      ">=1500": 37
+    },
+    {
+      "league": "Germany",
+      "role": "GK",
+      "players_with_minutes": 32,
+      ">=600": 20,
+      ">=900": 20,
+      ">=1500": 17
+    },
+    {
+      "league": "Germany",
+      "role": "MD",
+      "players_with_minutes": 183,
+      ">=600": 127,
+      ">=900": 110,
+      ">=1500": 68
+    },
+    {
+      "league": "Italy",
+      "role": "DF",
+      "players_with_minutes": 193,
+      ">=600": 138,
+      ">=900": 122,
+      ">=1500": 86
+    },
+    {
+      "league": "Italy",
+      "role": "FW",
+      "players_with_minutes": 129,
+      ">=600": 86,
+      ">=900": 72,
+      ">=1500": 48
+    },
+    {
+      "league": "Italy",
+      "role": "GK",
+      "players_with_minutes": 40,
+      ">=600": 26,
+      ">=900": 24,
+      ">=1500": 21
+    },
+    {
+      "league": "Italy",
+      "role": "MD",
+      "players_with_minutes": 172,
+      ">=600": 127,
+      ">=900": 112,
+      ">=1500": 84
+    },
+    {
+      "league": "Spain",
+      "role": "DF",
+      "players_with_minutes": 188,
+      ">=600": 146,
+      ">=900": 128,
+      ">=1500": 93
+    },
+    {
+      "league": "Spain",
+      "role": "FW",
+      "players_with_minutes": 113,
+      ">=600": 76,
+      ">=900": 64,
+      ">=1500": 44
+    },
+    {
+      "league": "Spain",
+      "role": "GK",
+      "players_with_minutes": 50,
+      ">=600": 30,
+      ">=900": 26,
+      ">=1500": 20
+    },
+    {
+      "league": "Spain",
+      "role": "MD",
+      "players_with_minutes": 206,
+      ">=600": 137,
+      ">=900": 127,
+      ">=1500": 84
+    }
+  ],
+  "mobility": {
+    "domestic_player_league_rows": 2620,
+    "players_with_2plus_teams_same_league": 74,
+    "players_in_2plus_domestic_leagues": 50,
+    "domestic_players_also_in_world_cup_or_euro": 454
+  },
+  "position_signal": {
+    "players": 1450,
+    "by_role": {
+      "DF": {
+        "players": 596,
+        "between_player_sd_mean_x": 7.25,
+        "median_within_player_sd_x_across_matches": 5.29,
+        "between_player_sd_mean_width": 9.65,
+        "median_within_player_sd_width_across_matches": 4.5,
+        "mean_x_quantiles": [
+          30.7,
+          38.0,
+          51.9
+        ],
+        "mean_width_quantiles": [
+          11.4,
+          24.9,
+          37.5
+        ]
+      },
+      "FW": {
+        "players": 289,
+        "between_player_sd_mean_x": 3.59,
+        "median_within_player_sd_x_across_matches": 4.83,
+        "between_player_sd_mean_width": 7.4,
+        "median_within_player_sd_width_across_matches": 5.48,
+        "mean_x_quantiles": [
+          57.6,
+          64.1,
+          68.6
+        ],
+        "mean_width_quantiles": [
+          4.3,
+          8.3,
+          25.9
+        ]
+      },
+      "MD": {
+        "players": 565,
+        "between_player_sd_mean_x": 6.6,
+        "median_within_player_sd_x_across_matches": 5.02,
+        "between_player_sd_mean_width": 8.23,
+        "median_within_player_sd_width_across_matches": 5.67,
+        "mean_x_quantiles": [
+          43.2,
+          52.5,
+          63.5
+        ],
+        "mean_width_quantiles": [
+          3.8,
+          11.1,
+          30.6
+        ]
+      }
+    },
+    "midfielders_deeper_than_median_defender": 0.005,
+    "midfielders_higher_than_median_forward": 0.037,
+    "defenders_mean_width_over_20": 0.609
+  },
+  "events_per_90_by_role_league": [
+    {
+      "role_code": "DF",
+      "file_key": "England",
+      "count": 124.0,
+      "10%": 55.7,
+      "50%": 66.2,
+      "90%": 92.5,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "France",
+      "count": 123.0,
+      "10%": 57.1,
+      "50%": 70.9,
+      "90%": 86.1,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "Germany",
+      "count": 104.0,
+      "10%": 64.6,
+      "50%": 72.0,
+      "90%": 90.9,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "Italy",
+      "count": 122.0,
+      "10%": 58.9,
+      "50%": 74.2,
+      "90%": 88.2,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "Spain",
+      "count": 128.0,
+      "10%": 53.6,
+      "50%": 70.3,
+      "90%": 86.6,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "England",
+      "count": 60.0,
+      "10%": 45.2,
+      "50%": 59.8,
+      "90%": 70.9,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "France",
+      "count": 67.0,
+      "10%": 44.6,
+      "50%": 58.2,
+      "90%": 72.0,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "Germany",
+      "count": 55.0,
+      "10%": 51.4,
+      "50%": 58.5,
+      "90%": 74.1,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "Italy",
+      "count": 72.0,
+      "10%": 46.2,
+      "50%": 60.3,
+      "90%": 74.0,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "Spain",
+      "count": 64.0,
+      "10%": 46.0,
+      "50%": 57.8,
+      "90%": 73.6,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "England",
+      "count": 27.0,
+      "10%": 31.0,
+      "50%": 35.4,
+      "90%": 39.6,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "France",
+      "count": 24.0,
+      "10%": 30.9,
+      "50%": 34.9,
+      "90%": 39.6,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "Germany",
+      "count": 20.0,
+      "10%": 36.0,
+      "50%": 41.4,
+      "90%": 47.2,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "Italy",
+      "count": 24.0,
+      "10%": 32.1,
+      "50%": 36.1,
+      "90%": 42.1,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "Spain",
+      "count": 26.0,
+      "10%": 29.1,
+      "50%": 33.9,
+      "90%": 45.1,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "England",
+      "count": 122.0,
+      "10%": 56.8,
+      "50%": 70.0,
+      "90%": 98.5,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "France",
+      "count": 116.0,
+      "10%": 60.9,
+      "50%": 73.7,
+      "90%": 92.1,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "Germany",
+      "count": 110.0,
+      "10%": 59.1,
+      "50%": 72.4,
+      "90%": 88.2,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "Italy",
+      "count": 112.0,
+      "10%": 59.2,
+      "50%": 74.9,
+      "90%": 92.5,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "Spain",
+      "count": 127.0,
+      "10%": 57.8,
+      "50%": 71.5,
+      "90%": 92.5,
+      "basis": "regulation"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "England",
+      "count": 124.0,
+      "10%": 55.3,
+      "50%": 66.2,
+      "90%": 91.8,
+      "basis": "actual"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "France",
+      "count": 123.0,
+      "10%": 57.2,
+      "50%": 71.1,
+      "90%": 85.9,
+      "basis": "actual"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "Germany",
+      "count": 104.0,
+      "10%": 64.1,
+      "50%": 71.4,
+      "90%": 90.3,
+      "basis": "actual"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "Italy",
+      "count": 122.0,
+      "10%": 58.8,
+      "50%": 73.6,
+      "90%": 87.9,
+      "basis": "actual"
+    },
+    {
+      "role_code": "DF",
+      "file_key": "Spain",
+      "count": 128.0,
+      "10%": 53.4,
+      "50%": 70.0,
+      "90%": 86.2,
+      "basis": "actual"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "England",
+      "count": 60.0,
+      "10%": 44.6,
+      "50%": 59.8,
+      "90%": 71.6,
+      "basis": "actual"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "France",
+      "count": 67.0,
+      "10%": 44.8,
+      "50%": 57.9,
+      "90%": 72.6,
+      "basis": "actual"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "Germany",
+      "count": 55.0,
+      "10%": 51.2,
+      "50%": 58.7,
+      "90%": 74.1,
+      "basis": "actual"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "Italy",
+      "count": 72.0,
+      "10%": 46.4,
+      "50%": 60.2,
+      "90%": 73.5,
+      "basis": "actual"
+    },
+    {
+      "role_code": "FW",
+      "file_key": "Spain",
+      "count": 64.0,
+      "10%": 46.0,
+      "50%": 57.9,
+      "90%": 73.8,
+      "basis": "actual"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "England",
+      "count": 27.0,
+      "10%": 31.3,
+      "50%": 35.4,
+      "90%": 40.2,
+      "basis": "actual"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "France",
+      "count": 24.0,
+      "10%": 31.0,
+      "50%": 34.9,
+      "90%": 39.5,
+      "basis": "actual"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "Germany",
+      "count": 20.0,
+      "10%": 36.3,
+      "50%": 41.6,
+      "90%": 47.2,
+      "basis": "actual"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "Italy",
+      "count": 24.0,
+      "10%": 32.3,
+      "50%": 36.3,
+      "90%": 42.4,
+      "basis": "actual"
+    },
+    {
+      "role_code": "GK",
+      "file_key": "Spain",
+      "count": 26.0,
+      "10%": 29.5,
+      "50%": 34.3,
+      "90%": 45.0,
+      "basis": "actual"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "England",
+      "count": 122.0,
+      "10%": 57.2,
+      "50%": 69.8,
+      "90%": 97.5,
+      "basis": "actual"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "France",
+      "count": 116.0,
+      "10%": 60.6,
+      "50%": 73.5,
+      "90%": 91.4,
+      "basis": "actual"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "Germany",
+      "count": 110.0,
+      "10%": 59.3,
+      "50%": 72.3,
+      "90%": 87.8,
+      "basis": "actual"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "Italy",
+      "count": 112.0,
+      "10%": 59.2,
+      "50%": 74.9,
+      "90%": 91.4,
+      "basis": "actual"
+    },
+    {
+      "role_code": "MD",
+      "file_key": "Spain",
+      "count": 127.0,
+      "10%": 57.7,
+      "50%": 71.7,
+      "90%": 92.0,
+      "basis": "actual"
+    }
+  ],
+  "stoppage_time_event_share": [
+    {
+      "file_key": "England",
+      "events": 595119,
+      "share_in_stoppage": 0.0601
+    },
+    {
+      "file_key": "European_Championship",
+      "events": 78069,
+      "share_in_stoppage": 0.0426
+    },
+    {
+      "file_key": "France",
+      "events": 585512,
+      "share_in_stoppage": 0.0464
+    },
+    {
+      "file_key": "Germany",
+      "events": 482163,
+      "share_in_stoppage": 0.0436
+    },
+    {
+      "file_key": "Italy",
+      "events": 600585,
+      "share_in_stoppage": 0.0549
+    },
+    {
+      "file_key": "Spain",
+      "events": 581978,
+      "share_in_stoppage": 0.0422
+    },
+    {
+      "file_key": "World_Cup",
+      "events": 101683,
+      "share_in_stoppage": 0.0674
+    }
+  ],
+  "runtime_seconds": 38.6
+}

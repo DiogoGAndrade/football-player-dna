@@ -1,0 +1,784 @@
+{
+ "status": "descriptive Stage 0 pre-check; no distances, retrieval or similarity",
+ "basis": "regulation",
+ "n_conservative": 1492,
+ "eligibility_states_900": {
+  "certainly_eligible": 1492,
+  "certainly_ineligible": 902,
+  "uncertain": 23,
+  "unresolved": 2
+ },
+ "multiple_profiles": {
+  "outfield_players_with_2plus_profiles": 50,
+  "outfield_profiles_belonging_to_them": 100,
+  "conservative_players_with_2plus_conservative_profiles": 2,
+  "conservative_profiles_belonging_to_them": 4,
+  "conservative_profiles_whose_player_has_another_outfield_profile": 25,
+  "league_pairs_among_conservative": {
+   "England + Spain": 1,
+   "England + Germany": 1
+  },
+  "max_profiles_per_player": 2
+ },
+ "multi_team_conservative_profiles": 56,
+ "odd_even": {
+  "qualifying": 1427,
+  "excluded": 65,
+  "uncertain_fail_on_lower_pass_on_upper_bound": 25,
+  "by_league": {
+   "England": {
+    "qualifying": 296,
+    "conservative": 305
+   },
+   "France": {
+    "qualifying": 291,
+    "conservative": 303
+   },
+   "Germany": {
+    "qualifying": 256,
+    "conservative": 267
+   },
+   "Italy": {
+    "qualifying": 284,
+    "conservative": 301
+   },
+   "Spain": {
+    "qualifying": 300,
+    "conservative": 316
+   }
+  },
+  "by_role": {
+   "DF": {
+    "qualifying": 585,
+    "conservative": 598
+   },
+   "FW": {
+    "qualifying": 289,
+    "conservative": 313
+   },
+   "MD": {
+    "qualifying": 553,
+    "conservative": 581
+   }
+  },
+  "by_league_role_qualifying": {
+   "England|DF": 124,
+   "England|FW": 57,
+   "England|MD": 115,
+   "France|DF": 122,
+   "France|FW": 59,
+   "France|MD": 110,
+   "Germany|DF": 100,
+   "Germany|FW": 50,
+   "Germany|MD": 106,
+   "Italy|DF": 116,
+   "Italy|FW": 65,
+   "Italy|MD": 103,
+   "Spain|DF": 123,
+   "Spain|FW": 58,
+   "Spain|MD": 119
+  },
+  "by_league_role_retained_share_min": 0.9077,
+  "smaller_half_minutes_lo_quantiles": {
+   "0": 326.9802,
+   "0.05": 451.249,
+   "0.25": 663.1748,
+   "0.5": 923.576,
+   "0.75": 1189.8828
+  },
+  "smaller_half_matches_quantiles": {
+   "0": 5.0,
+   "0.05": 7.0,
+   "0.25": 11.0,
+   "0.5": 13.0
+  },
+  "excluded_profile": {
+   "binding_minutes_only": 65,
+   "binding_matches_only": 0,
+   "by_role": {
+    "MD": 28,
+    "FW": 24,
+    "DF": 13
+   },
+   "by_league": {
+    "Italy": 17,
+    "Spain": 16,
+    "France": 12,
+    "Germany": 11,
+    "England": 9
+   },
+   "multi_team": 4,
+   "total_minutes_lo_median": 960.1226,
+   "total_minutes_lo_median_retained": 1980.0
+  },
+  "alternative_minimums": {
+   "300min_0matches": 1492,
+   "300min_3matches": 1492,
+   "300min_4matches": 1492,
+   "300min_5matches": 1492,
+   "360min_0matches": 1484,
+   "360min_3matches": 1484,
+   "360min_4matches": 1484,
+   "360min_5matches": 1484,
+   "400min_0matches": 1477,
+   "400min_3matches": 1477,
+   "400min_4matches": 1477,
+   "400min_5matches": 1477,
+   "450min_0matches": 1427,
+   "450min_3matches": 1427,
+   "450min_4matches": 1427,
+   "450min_5matches": 1427,
+   "500min_0matches": 1352,
+   "500min_3matches": 1352,
+   "500min_4matches": 1352,
+   "500min_5matches": 1352,
+   "600min_0matches": 1205,
+   "600min_3matches": 1205,
+   "600min_4matches": 1205,
+   "600min_5matches": 1205
+  },
+  "alternative_minimums_by_role_at": {
+   "300min_4matches": {
+    "DF": 598,
+    "FW": 313,
+    "MD": 581
+   },
+   "400min_4matches": {
+    "DF": 596,
+    "FW": 306,
+    "MD": 575
+   },
+   "450min_4matches": {
+    "DF": 585,
+    "FW": 289,
+    "MD": 553
+   },
+   "600min_4matches": {
+    "DF": 505,
+    "FW": 240,
+    "MD": 460
+   }
+  },
+  "permissive_qualifying": 1427
+ },
+ "temporal": {
+  "qualifying": 1435,
+  "qualifying_300min_4matches": 1492
+ },
+ "random_20": {
+  "qualifying_min": 1409,
+  "qualifying_median": 1416.0,
+  "qualifying_max": 1425,
+  "qualifying_in_every_repeat": 1296,
+  "odd_even_qualifiers_qualifying_in_every_repeat": 1296
+ },
+ "feasible_set_structure": {
+  "players_with_2_profiles": 2,
+  "profiles_belonging_to_them": 4,
+  "multi_team_profiles": 52,
+  "single_team_profiles": 1375,
+  "teams": 98,
+  "teammates_gallery_size_quantiles": {
+   "0": 11.0,
+   "0.1": 12.0,
+   "0.5": 14.0,
+   "0.9": 16.0,
+   "1": 19.0
+  },
+  "team_role_cells_with_3plus": 253,
+  "team_role_cells_total": 293,
+  "single_team_profiles_in_cells_with_3plus": 1301
+ },
+ "missingness_odd_even_feasible": {
+  "missing_cells_by_feature": {
+   "A1": {
+    "half0": 0,
+    "half1": 0
+   },
+   "A2": {
+    "half0": 0,
+    "half1": 0
+   },
+   "A3": {
+    "half0": 0,
+    "half1": 0
+   },
+   "A5": {
+    "half0": 0,
+    "half1": 0
+   },
+   "A6": {
+    "half0": 0,
+    "half1": 0
+   },
+   "B1": {
+    "half0": 0,
+    "half1": 0
+   },
+   "B2": {
+    "half0": 0,
+    "half1": 0
+   },
+   "B3": {
+    "half0": 0,
+    "half1": 0
+   },
+   "B4": {
+    "half0": 0,
+    "half1": 0
+   },
+   "B6": {
+    "half0": 0,
+    "half1": 0
+   },
+   "B7": {
+    "half0": 0,
+    "half1": 0
+   },
+   "B8": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1f_0c": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1f_0w": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1f_1c": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1f_1w": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1f_2c": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1f_2w": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C3": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C4": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C5": {
+    "half0": 0,
+    "half1": 0
+   },
+   "D1": {
+    "half0": 0,
+    "half1": 0
+   },
+   "D2": {
+    "half0": 0,
+    "half1": 0
+   },
+   "A5nd": {
+    "half0": 0,
+    "half1": 0
+   },
+   "D2nd": {
+    "half0": 0,
+    "half1": 0
+   },
+   "D3": {
+    "half0": 0,
+    "half1": 0
+   },
+   "D5": {
+    "half0": 0,
+    "half1": 0
+   },
+   "D6": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_00": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_01": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_02": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_10": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_11": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_12": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_20": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_21": {
+    "half0": 0,
+    "half1": 0
+   },
+   "C1_3x3_22": {
+    "half0": 0,
+    "half1": 0
+   }
+  },
+  "denominators": {
+   "A1": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "A2": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "A3": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "A5": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "A6": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "B1": {
+    "min": 60,
+    "below_30": 0,
+    "zero": 0
+   },
+   "B2": {
+    "min": 60,
+    "below_30": 0,
+    "zero": 0
+   },
+   "B3": {
+    "min": 61,
+    "below_30": 0,
+    "zero": 0
+   },
+   "B4": {
+    "min": 61,
+    "below_30": 0,
+    "zero": 0
+   },
+   "B6": {
+    "min": 60,
+    "below_30": 0,
+    "zero": 0
+   },
+   "B7": {
+    "min": 60,
+    "below_30": 0,
+    "zero": 0
+   },
+   "B8": {
+    "min": 61,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1f_0c": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1f_0w": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1f_1c": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1f_1w": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1f_2c": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1f_2w": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C5": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "A5nd": {
+    "min": 86,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_00": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_01": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_02": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_10": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_11": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_12": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_20": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_21": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   },
+   "C1_3x3_22": {
+    "min": 191,
+    "below_30": 0,
+    "zero": 0
+   }
+  },
+  "share_exact_zero_values": {
+   "A1": 0.0,
+   "A2": 0.0,
+   "A3": 0.1069,
+   "A5": 0.0,
+   "A6": 0.0004,
+   "B1": 0.0,
+   "B2": 0.0007,
+   "B3": 0.006,
+   "B4": 0.076,
+   "B6": 0.0,
+   "B7": 0.0,
+   "B8": 0.0004,
+   "C1f_0c": 0.0007,
+   "C1f_0w": 0.0,
+   "C1f_1c": 0.0007,
+   "C1f_1w": 0.0,
+   "C1f_2c": 0.0042,
+   "C1f_2w": 0.0004,
+   "C3": 0.0007,
+   "C4": 0.0,
+   "C5": 0.0,
+   "D1": 0.0,
+   "D2": 0.0,
+   "A5nd": 0.0,
+   "D2nd": 0.0,
+   "D3": 0.0004,
+   "D5": 0.0,
+   "D6": 0.076,
+   "C1_3x3_00": 0.0133,
+   "C1_3x3_01": 0.0007,
+   "C1_3x3_02": 0.0186,
+   "C1_3x3_10": 0.0228,
+   "C1_3x3_11": 0.0007,
+   "C1_3x3_12": 0.0266,
+   "C1_3x3_20": 0.0445,
+   "C1_3x3_21": 0.0042,
+   "C1_3x3_22": 0.0357
+  },
+  "min_within_role_sd_half0_half1": {
+   "A1": [
+    0.0691,
+    0.0709
+   ],
+   "A2": [
+    0.0335,
+    0.0339
+   ],
+   "A3": [
+    0.0066,
+    0.0071
+   ],
+   "A5": [
+    0.0475,
+    0.0469
+   ],
+   "A6": [
+    0.0257,
+    0.027
+   ],
+   "B1": [
+    0.0585,
+    0.0559
+   ],
+   "B2": [
+    0.0355,
+    0.0348
+   ],
+   "B3": [
+    0.0271,
+    0.0283
+   ],
+   "B4": [
+    0.0393,
+    0.0391
+   ],
+   "B6": [
+    0.0355,
+    0.0372
+   ],
+   "B7": [
+    0.0346,
+    0.0355
+   ],
+   "B8": [
+    0.029,
+    0.0284
+   ],
+   "C1f_0c": [
+    0.0143,
+    0.015
+   ],
+   "C1f_0w": [
+    0.0465,
+    0.0443
+   ],
+   "C1f_1c": [
+    0.0449,
+    0.0458
+   ],
+   "C1f_1w": [
+    0.0445,
+    0.0464
+   ],
+   "C1f_2c": [
+    0.012,
+    0.0123
+   ],
+   "C1f_2w": [
+    0.0733,
+    0.0745
+   ],
+   "C3": [
+    4.1399,
+    3.9594
+   ],
+   "C4": [
+    9.1366,
+    9.12
+   ],
+   "C5": [
+    0.173,
+    0.1708
+   ],
+   "D1": [
+    11.4341,
+    11.6543
+   ],
+   "D2": [
+    2.4785,
+    2.568
+   ]
+  },
+  "t03_qualifying_matches_per_half_quantiles": {
+   "0": 4.0,
+   "0.01": 5.0,
+   "0.05": 6.0,
+   "0.5": 11.0
+  },
+  "halves_without_t03_match": 0,
+  "unreliable_exposure_profiles": 44,
+  "sensitivity_300min_4matches": {
+   "profiles": 1492,
+   "missing_cells_primary": 0,
+   "share_denominator_cells_below_30": {
+    "A1": 0,
+    "A2": 0,
+    "A3": 0,
+    "A5": 0,
+    "A6": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "B4": 0,
+    "B6": 0,
+    "B7": 0,
+    "B8": 0,
+    "C1f_0c": 0,
+    "C1f_0w": 0,
+    "C1f_1c": 0,
+    "C1f_1w": 0,
+    "C1f_2c": 0,
+    "C1f_2w": 0,
+    "C5": 0
+   }
+  },
+  "sensitivity_eligible600_300min_4matches": {
+   "profiles": 1650,
+   "missing_cells_primary": 0,
+   "share_denominator_cells_below_30": {
+    "A1": 0,
+    "A2": 0,
+    "A3": 0,
+    "A5": 0,
+    "A6": 0,
+    "B1": 1,
+    "B2": 1,
+    "B3": 1,
+    "B4": 1,
+    "B6": 1,
+    "B7": 1,
+    "B8": 1,
+    "C1f_0c": 0,
+    "C1f_0w": 0,
+    "C1f_1c": 0,
+    "C1f_1w": 0,
+    "C1f_2c": 0,
+    "C1f_2w": 0,
+    "C5": 0
+   }
+  }
+ },
+ "block_weight_check_reference_half0": {
+  "column_variance_min_max": [
+   0.9297,
+   0.9779
+  ],
+  "trace_share_equal_block_weights": {
+   "A_action_mix": 0.2485,
+   "B_passing": 0.2496,
+   "C_location": 0.2509,
+   "D_volume": 0.251
+  },
+  "trace_share_equal_column_weights": {
+   "A_action_mix": 0.2161,
+   "B_passing": 0.3038,
+   "C_location": 0.3928,
+   "D_volume": 0.0873
+  }
+ },
+ "t08_set_piece_window_primary_features_min_spearman": {
+  "5s": 0.9789,
+  "10s": 0.9699
+ },
+ "t08_set_piece_window_by_feature": {
+  "A1": {
+   "5s": 0.9942,
+   "10s": 0.991
+  },
+  "A2": {
+   "5s": 0.9955,
+   "10s": 0.9926
+  },
+  "A3": {
+   "5s": 0.9971,
+   "10s": 0.993
+  },
+  "A5": {
+   "5s": 0.9941,
+   "10s": 0.9903
+  },
+  "A6": {
+   "5s": 0.9801,
+   "10s": 0.9743
+  },
+  "B1": {
+   "5s": 0.9919,
+   "10s": 0.985
+  },
+  "B2": {
+   "5s": 0.9923,
+   "10s": 0.9845
+  },
+  "B3": {
+   "5s": 0.9925,
+   "10s": 0.9856
+  },
+  "B4": {
+   "5s": 0.9936,
+   "10s": 0.9836
+  },
+  "B6": {
+   "5s": 0.989,
+   "10s": 0.9771
+  },
+  "B7": {
+   "5s": 0.9883,
+   "10s": 0.9746
+  },
+  "B8": {
+   "5s": 0.9854,
+   "10s": 0.9777
+  },
+  "C5": {
+   "5s": 0.9984,
+   "10s": 0.9969
+  },
+  "D1": {
+   "5s": 0.9789,
+   "10s": 0.9699
+  },
+  "D2": {
+   "5s": 0.9895,
+   "10s": 0.9789
+  }
+ },
+ "t03_location_qualification_variants": {
+  "30min_15act": {
+   "profiles_with_location": 1492,
+   "spearman_D_vs_default": 1.0,
+   "spearman_C_vs_default": 1.0
+  },
+  "20min_10act": {
+   "profiles_with_location": 1492,
+   "spearman_D_vs_default": 0.998,
+   "spearman_C_vs_default": 0.9984
+  },
+  "45min_20act": {
+   "profiles_with_location": 1492,
+   "spearman_D_vs_default": 0.9979,
+   "spearman_C_vs_default": 0.9987
+  }
+ },
+ "runtime_seconds": 15.175
+}

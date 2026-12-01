@@ -1,0 +1,53 @@
+{
+ "note": "SHA-256 of the input tables read by scripts/run_wp9.py (analyze_phase1_3.load, run_wp7.Ctx, and the raw match files for home/away side), computed before the authorised run 1; data files are not tracked",
+ "files": {
+  "data/interim/phase1_2b/player_match.parquet": {
+   "sha256": "23790ded8a5af0ddeaa0a3ad6da281a2876f72c1d34cb1bc8efb3e7a328e70f1",
+   "bytes": 1132211
+  },
+  "data/interim/phase1_2b/counts_w0.parquet": {
+   "sha256": "282ad237d270af19ddebd05dc2ef9d31e74f7c77f9aaf8d2d10dab89f8e28d0c",
+   "bytes": 4867512
+  },
+  "data/interim/phase1_2b/possession.parquet": {
+   "sha256": "3b0bcb2e181eae40d76d7ece3ffde90c1596bd23045644a7587d343d8304018c",
+   "bytes": 157743
+  },
+  "data/interim/phase1_2b/location_30min_15act.parquet": {
+   "sha256": "5b0be3b85560d58ad241989b8762c611b690739e5f7827ead412ae9648bb9014",
+   "bytes": 225911
+  },
+  "data/processed/profile_features.parquet": {
+   "sha256": "4014eaa60cbcda332e604229ebfed559cb7d1b67b046efc046c072c431a3fd5d",
+   "bytes": 4111327
+  },
+  "data/raw/wyscout/matches\\matches_England.json": {
+   "sha256": "620725c2e6a58b4db3e574ed6c559136477451d81af543f8a06bd85c3da3fe29",
+   "bytes": 1694720
+  },
+  "data/raw/wyscout/matches\\matches_European_Championship.json": {
+   "sha256": "79076e301b79e9621684d3399f50b0b4699b009cdb4d215d641be9476ce8000d",
+   "bytes": 312151
+  },
+  "data/raw/wyscout/matches\\matches_France.json": {
+   "sha256": "851fad20616a99383ec8a6ef2136c141700cd44af235a3da6c10008dbac37cea",
+   "bytes": 1707222
+  },
+  "data/raw/wyscout/matches\\matches_Germany.json": {
+   "sha256": "6f962a20f50b174939c7b24d51169aaee10ae896b05dca89fc33aa81b585c0a9",
+   "bytes": 1377328
+  },
+  "data/raw/wyscout/matches\\matches_Italy.json": {
+   "sha256": "afb21c3fa8bd4b1d30af158fa3edfae1e61127825b481e49b32bd7d1d3b99725",
+   "bytes": 2019196
+  },
+  "data/raw/wyscout/matches\\matches_Spain.json": {
+   "sha256": "9787475e64c496d44dc394f98def2610cc31809637fc10c13ec151b37b6118ce",
+   "bytes": 1705380
+  },
+  "data/raw/wyscout/matches\\matches_World_Cup.json": {
+   "sha256": "1ddab20c8605c063a62341eb846466c8d040885a5f0f9a3e26d023123786abb6",
+   "bytes": 395677
+  }
+ }
+}

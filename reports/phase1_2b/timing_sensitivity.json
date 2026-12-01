@@ -1,0 +1,132 @@
+{
+  "note": "Half-widths are provisional modelling assumptions, not measured errors.",
+  "baseline": [
+    2,
+    2
+  ],
+  "grid": [
+    {
+      "sub_halfwidth": 1,
+      "red_halfwidth": 2,
+      "record_event_conflicts": 210,
+      "conflicts_involving_red_cards": 4,
+      "team_matches_sum_lo_above_11T": 0,
+      "off_pitch_players_max_upper_minutes": 0.0,
+      "outfield_profiles_with_minutes": 2419,
+      "status_900_certainly_eligible": 1496,
+      "status_900_certainly_ineligible": 904,
+      "status_900_uncertain": 12,
+      "status_900_unresolved": 7,
+      "eligible_open_play_p90_midpoint_rel_change_median": 0.00042,
+      "eligible_open_play_p90_midpoint_rel_change_max": 0.07145
+    },
+    {
+      "sub_halfwidth": 2,
+      "red_halfwidth": 2,
+      "record_event_conflicts": 60,
+      "conflicts_involving_red_cards": 4,
+      "team_matches_sum_lo_above_11T": 0,
+      "off_pitch_players_max_upper_minutes": 0.0,
+      "outfield_profiles_with_minutes": 2419,
+      "status_900_certainly_eligible": 1492,
+      "status_900_certainly_ineligible": 902,
+      "status_900_uncertain": 23,
+      "status_900_unresolved": 2,
+      "eligible_open_play_p90_midpoint_rel_change_median": 0.0,
+      "eligible_open_play_p90_midpoint_rel_change_max": 0.0
+    },
+    {
+      "sub_halfwidth": 3,
+      "red_halfwidth": 2,
+      "record_event_conflicts": 48,
+      "conflicts_involving_red_cards": 4,
+      "team_matches_sum_lo_above_11T": 0,
+      "off_pitch_players_max_upper_minutes": 0.0,
+      "outfield_profiles_with_minutes": 2419,
+      "status_900_certainly_eligible": 1491,
+      "status_900_certainly_ineligible": 898,
+      "status_900_uncertain": 29,
+      "status_900_unresolved": 1,
+      "eligible_open_play_p90_midpoint_rel_change_median": 0.00029,
+      "eligible_open_play_p90_midpoint_rel_change_max": 0.01779
+    },
+    {
+      "sub_halfwidth": 5,
+      "red_halfwidth": 2,
+      "record_event_conflicts": 40,
+      "conflicts_involving_red_cards": 4,
+      "team_matches_sum_lo_above_11T": 0,
+      "off_pitch_players_max_upper_minutes": 0.0,
+      "outfield_profiles_with_minutes": 2419,
+      "status_900_certainly_eligible": 1490,
+      "status_900_certainly_ineligible": 897,
+      "status_900_uncertain": 31,
+      "status_900_unresolved": 1,
+      "eligible_open_play_p90_midpoint_rel_change_median": 0.00061,
+      "eligible_open_play_p90_midpoint_rel_change_max": 0.01863
+    },
+    {
+      "sub_halfwidth": 2,
+      "red_halfwidth": 1,
+      "record_event_conflicts": 68,
+      "conflicts_involving_red_cards": 12,
+      "team_matches_sum_lo_above_11T": 0,
+      "off_pitch_players_max_upper_minutes": 0.0,
+      "outfield_profiles_with_minutes": 2419,
+      "status_900_certainly_eligible": 1492,
+      "status_900_certainly_ineligible": 902,
+      "status_900_uncertain": 23,
+      "status_900_unresolved": 2,
+      "eligible_open_play_p90_midpoint_rel_change_median": 0.0,
+      "eligible_open_play_p90_midpoint_rel_change_max": 0.0155
+    },
+    {
+      "sub_halfwidth": 2,
+      "red_halfwidth": 3,
+      "record_event_conflicts": 58,
+      "conflicts_involving_red_cards": 2,
+      "team_matches_sum_lo_above_11T": 0,
+      "off_pitch_players_max_upper_minutes": 0.0,
+      "outfield_profiles_with_minutes": 2419,
+      "status_900_certainly_eligible": 1492,
+      "status_900_certainly_ineligible": 902,
+      "status_900_uncertain": 23,
+      "status_900_unresolved": 2,
+      "eligible_open_play_p90_midpoint_rel_change_median": 0.0,
+      "eligible_open_play_p90_midpoint_rel_change_max": 0.00151
+    }
+  ],
+  "timing_evidence": {
+    "substitution": {
+      "n": 9755,
+      "incoming_first_event_minus_minute_quantiles": [
+        -0.716,
+        -0.463,
+        0.748,
+        4.716,
+        7.691
+      ],
+      "minute_minus_replaced_last_event_quantiles": [
+        -0.585,
+        0.599,
+        2.12,
+        6.461,
+        9.593
+      ]
+    },
+    "red_card": {
+      "n": 331,
+      "with_card_tagged_foul": 330,
+      "card_foul_minus_recorded_minute_quantiles": [
+        -3.272,
+        -1.63,
+        -0.532,
+        0.275,
+        1.266
+      ],
+      "share_within_1_min": 0.8731,
+      "share_within_2_min": 0.9456,
+      "share_within_3_min": 0.9789
+    }
+  }
+}

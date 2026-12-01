@@ -1,0 +1,16 @@
+# Exact versions the test suite was last verified with (Python 3.11).
+# Used as pip constraints in CI and for local reproduction:
+#   pip install -c constraints.txt -e ".[dev]"
+# Regenerate after an intentional upgrade with: pip freeze --exclude-editable
+colorama==0.4.6
+iniconfig==2.3.1
+numpy==2.4.6
+packaging==26.3
+pandas==3.1.1
+pluggy==1.7.0
+pyarrow==26.0.1
+Pygments==2.21.0
+pytest==9.2.0
+python-dateutil==4.0.0
+ruff==0.17.4
+tzdata==2026.6

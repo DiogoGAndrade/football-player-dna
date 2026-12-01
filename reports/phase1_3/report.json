@@ -1,0 +1,2542 @@
+{
+  "seed": 20261113,
+  "basis": "regulation",
+  "eligibility_scenario": "conservative at 900",
+  "n_conservative": 1492,
+  "n_single_team": 1436,
+  "proposed_constants_not_approved": {
+    "min_teammates_for_loo_mean": 5,
+    "redundancy_flag_abs_rho": 0.8,
+    "possession_acceptance": "team ICC must not rise; SB drop <= 0.02"
+  },
+  "reproduction_of_phase1_2b": {
+    "A1__regulation": {
+      "phase1_2b": 0.3231,
+      "recomputed": 0.3231
+    },
+    "A5__regulation": {
+      "phase1_2b": 0.441,
+      "recomputed": 0.441
+    },
+    "B8__regulation": {
+      "phase1_2b": 0.3375,
+      "recomputed": 0.3375
+    },
+    "D1__regulation": {
+      "phase1_2b": 0.431,
+      "recomputed": 0.431,
+      "scaled_pass_share": {
+        "phase1_2b": 0.0337,
+        "recomputed": 0.0337
+      },
+      "scaled_on_ball_share": {
+        "phase1_2b": 0.0619,
+        "recomputed": 0.0619
+      }
+    },
+    "B1__regulation": {
+      "phase1_2b": 0.105,
+      "recomputed": 0.105
+    },
+    "B3__regulation": {
+      "phase1_2b": 0.2041,
+      "recomputed": 0.2041
+    },
+    "D2__regulation": {
+      "phase1_2b": 0.0745,
+      "recomputed": 0.0745,
+      "scaled_pass_share": {
+        "phase1_2b": 0.2204,
+        "recomputed": 0.2204
+      },
+      "scaled_on_ball_share": {
+        "phase1_2b": 0.0307,
+        "recomputed": 0.0307
+      }
+    },
+    "D3__regulation": {
+      "phase1_2b": 0.0681,
+      "recomputed": 0.0681,
+      "scaled_pass_share": {
+        "phase1_2b": 0.0254,
+        "recomputed": 0.0254
+      },
+      "scaled_on_ball_share": {
+        "phase1_2b": 0.0293,
+        "recomputed": 0.0293
+      }
+    }
+  },
+  "wp1_team_context": {
+    "A1__regulation": {
+      "V0": {
+        "n": 1436,
+        "icc_within_role": 0.3231,
+        "sb_odd_even_within_role": 0.9392,
+        "disjoint_900_within_role": 0.8746,
+        "spearman_with_raw_within_role": 1.0,
+        "league_shift_range_sd": 0.2812
+      },
+      "V2": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.9103,
+        "disjoint_900_within_role": 0.8183,
+        "spearman_with_raw_within_role": 0.7577,
+        "league_shift_range_sd": 0.0027,
+        "share_of_within_role_variance_removed": 0.2709,
+        "removed_r2_role_and_location": 0.0176,
+        "removed_r2_team_possession": 0.7591,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V3": {
+        "n": 1436,
+        "icc_within_role": -0.0717,
+        "sb_odd_even_within_role": 0.889,
+        "disjoint_900_within_role": 0.789,
+        "spearman_with_raw_within_role": 0.5857,
+        "league_shift_range_sd": 0.0232,
+        "share_of_within_role_variance_removed": 0.4752,
+        "removed_r2_role_and_location": 0.6106,
+        "removed_r2_team_possession": 0.3844,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      }
+    },
+    "A5__regulation": {
+      "V0": {
+        "n": 1436,
+        "icc_within_role": 0.441,
+        "sb_odd_even_within_role": 0.8992,
+        "disjoint_900_within_role": 0.8037,
+        "spearman_with_raw_within_role": 1.0,
+        "league_shift_range_sd": 0.1941
+      },
+      "V2": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.8178,
+        "disjoint_900_within_role": 0.673,
+        "spearman_with_raw_within_role": 0.7156,
+        "league_shift_range_sd": 0.0011,
+        "share_of_within_role_variance_removed": 0.3973,
+        "removed_r2_role_and_location": 0.0282,
+        "removed_r2_team_possession": 0.8184,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V3": {
+        "n": 1436,
+        "icc_within_role": -0.0731,
+        "sb_odd_even_within_role": 0.7984,
+        "disjoint_900_within_role": 0.6403,
+        "spearman_with_raw_within_role": 0.6745,
+        "league_shift_range_sd": 0.0079,
+        "share_of_within_role_variance_removed": 0.4784,
+        "removed_r2_role_and_location": 0.0417,
+        "removed_r2_team_possession": 0.7539,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      }
+    },
+    "B8__regulation": {
+      "V0": {
+        "n": 1436,
+        "icc_within_role": 0.3375,
+        "sb_odd_even_within_role": 0.8912,
+        "disjoint_900_within_role": 0.7912,
+        "spearman_with_raw_within_role": 1.0,
+        "league_shift_range_sd": 0.5265
+      },
+      "V2": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.8208,
+        "disjoint_900_within_role": 0.695,
+        "spearman_with_raw_within_role": 0.6284,
+        "league_shift_range_sd": 0.0019,
+        "share_of_within_role_variance_removed": 0.2871,
+        "removed_r2_role_and_location": 0.022,
+        "removed_r2_team_possession": 0.5348,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V3": {
+        "n": 1436,
+        "icc_within_role": -0.0721,
+        "sb_odd_even_within_role": 0.8258,
+        "disjoint_900_within_role": 0.6886,
+        "spearman_with_raw_within_role": 0.5283,
+        "league_shift_range_sd": 0.0204,
+        "share_of_within_role_variance_removed": 0.3402,
+        "removed_r2_role_and_location": 0.328,
+        "removed_r2_team_possession": 0.3949,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      }
+    },
+    "D1__regulation": {
+      "V0": {
+        "n": 1436,
+        "icc_within_role": 0.431,
+        "sb_odd_even_within_role": 0.924,
+        "disjoint_900_within_role": 0.8471,
+        "spearman_with_raw_within_role": 1.0,
+        "league_shift_range_sd": 0.2297
+      },
+      "V2": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.8649,
+        "disjoint_900_within_role": 0.7626,
+        "spearman_with_raw_within_role": 0.7442,
+        "league_shift_range_sd": 0.0031,
+        "share_of_within_role_variance_removed": 0.3867,
+        "removed_r2_role_and_location": 0.0202,
+        "removed_r2_team_possession": 0.8615,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V3": {
+        "n": 1436,
+        "icc_within_role": -0.0725,
+        "sb_odd_even_within_role": 0.8645,
+        "disjoint_900_within_role": 0.7527,
+        "spearman_with_raw_within_role": 0.6815,
+        "league_shift_range_sd": 0.0162,
+        "share_of_within_role_variance_removed": 0.4023,
+        "removed_r2_role_and_location": 0.2692,
+        "removed_r2_team_possession": 0.7097,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V1_pass_share_k0.5": {
+        "n": 1436,
+        "icc_within_role": 0.1252,
+        "sb_odd_even_within_role": 0.9172,
+        "disjoint_900_within_role": 0.8409,
+        "spearman_with_raw_within_role": 0.9286,
+        "league_shift_range_sd": 0.2917,
+        "removed_r2_role_and_location": 0.007,
+        "removed_r2_team_possession": 0.698
+      },
+      "V1_pass_share_k1.0": {
+        "n": 1436,
+        "icc_within_role": 0.0385,
+        "sb_odd_even_within_role": 0.8739,
+        "disjoint_900_within_role": 0.7889,
+        "spearman_with_raw_within_role": 0.6204,
+        "league_shift_range_sd": 0.3048,
+        "removed_r2_role_and_location": 0.0044,
+        "removed_r2_team_possession": 0.8838
+      },
+      "V1_on_ball_share_k0.5": {
+        "n": 1436,
+        "icc_within_role": 0.2473,
+        "sb_odd_even_within_role": 0.9227,
+        "disjoint_900_within_role": 0.8461,
+        "spearman_with_raw_within_role": 0.9786,
+        "league_shift_range_sd": 0.2691,
+        "removed_r2_role_and_location": 0.0103,
+        "removed_r2_team_possession": 0.6171
+      },
+      "V1_on_ball_share_k1.0": {
+        "n": 1436,
+        "icc_within_role": 0.0669,
+        "sb_odd_even_within_role": 0.9127,
+        "disjoint_900_within_role": 0.8344,
+        "spearman_with_raw_within_role": 0.895,
+        "league_shift_range_sd": 0.3027,
+        "removed_r2_role_and_location": 0.0054,
+        "removed_r2_team_possession": 0.7414
+      }
+    },
+    "B1__regulation": {
+      "V0": {
+        "n": 1436,
+        "icc_within_role": 0.105,
+        "sb_odd_even_within_role": 0.8808,
+        "disjoint_900_within_role": 0.7894,
+        "spearman_with_raw_within_role": 1.0,
+        "league_shift_range_sd": 0.1243
+      },
+      "V2": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.8838,
+        "disjoint_900_within_role": 0.7918,
+        "spearman_with_raw_within_role": 0.8905,
+        "league_shift_range_sd": 0.0012,
+        "share_of_within_role_variance_removed": 0.0379,
+        "removed_r2_role_and_location": 0.0298,
+        "removed_r2_team_possession": 0.5703,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V3": {
+        "n": 1436,
+        "icc_within_role": -0.073,
+        "sb_odd_even_within_role": 0.8113,
+        "disjoint_900_within_role": 0.6784,
+        "spearman_with_raw_within_role": 0.6507,
+        "league_shift_range_sd": 0.0089,
+        "share_of_within_role_variance_removed": 0.445,
+        "removed_r2_role_and_location": 0.6319,
+        "removed_r2_team_possession": 0.1781,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      }
+    },
+    "B3__regulation": {
+      "V0": {
+        "n": 1436,
+        "icc_within_role": 0.2041,
+        "sb_odd_even_within_role": 0.9004,
+        "disjoint_900_within_role": 0.8084,
+        "spearman_with_raw_within_role": 1.0,
+        "league_shift_range_sd": 0.168
+      },
+      "V2": {
+        "n": 1436,
+        "icc_within_role": -0.0733,
+        "sb_odd_even_within_role": 0.9092,
+        "disjoint_900_within_role": 0.8046,
+        "spearman_with_raw_within_role": 0.818,
+        "league_shift_range_sd": 0.0006,
+        "share_of_within_role_variance_removed": 0.1441,
+        "removed_r2_role_and_location": 0.0217,
+        "removed_r2_team_possession": 0.6615,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V3": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.8806,
+        "disjoint_900_within_role": 0.766,
+        "spearman_with_raw_within_role": 0.7092,
+        "league_shift_range_sd": 0.0013,
+        "share_of_within_role_variance_removed": 0.3328,
+        "removed_r2_role_and_location": 0.3003,
+        "removed_r2_team_possession": 0.4294,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      }
+    },
+    "D2__regulation": {
+      "V0": {
+        "n": 1436,
+        "icc_within_role": 0.0745,
+        "sb_odd_even_within_role": 0.8736,
+        "disjoint_900_within_role": 0.7594,
+        "spearman_with_raw_within_role": 1.0,
+        "league_shift_range_sd": 0.2183
+      },
+      "V2": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.8628,
+        "disjoint_900_within_role": 0.7453,
+        "spearman_with_raw_within_role": 0.9143,
+        "league_shift_range_sd": 0.0022,
+        "share_of_within_role_variance_removed": 0.0057,
+        "removed_r2_role_and_location": 0.0272,
+        "removed_r2_team_possession": 0.4611,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V3": {
+        "n": 1436,
+        "icc_within_role": -0.0732,
+        "sb_odd_even_within_role": 0.8387,
+        "disjoint_900_within_role": 0.702,
+        "spearman_with_raw_within_role": 0.8153,
+        "league_shift_range_sd": 0.0047,
+        "share_of_within_role_variance_removed": 0.2756,
+        "removed_r2_role_and_location": 0.4697,
+        "removed_r2_team_possession": 0.2072,
+        "teammates_in_loo_mean": {
+          "median": 14,
+          "min": 11,
+          "profiles_below_minimum": 0
+        }
+      },
+      "V1_pass_share_k0.5": {
+        "n": 1436,
+        "icc_within_role": 0.0179,
+        "sb_odd_even_within_role": 0.8619,
+        "disjoint_900_within_role": 0.7448,
+        "spearman_with_raw_within_role": 0.9036,
+        "league_shift_range_sd": 0.2363,
+        "removed_r2_role_and_location": 0.0225,
+        "removed_r2_team_possession": 0.927
+      },
+      "V1_pass_share_k1.0": {
+        "n": 1436,
+        "icc_within_role": 0.2213,
+        "sb_odd_even_within_role": 0.8691,
+        "disjoint_900_within_role": 0.7621,
+        "spearman_with_raw_within_role": 0.6984,
+        "league_shift_range_sd": 0.2146,
+        "removed_r2_role_and_location": 0.005,
+        "removed_r2_team_possession": 0.9164
+      },
+      "V1_on_ball_share_k0.5": {
+        "n": 1436,
+        "icc_within_role": 0.0074,
+        "sb_odd_even_within_role": 0.8633,
+        "disjoint_900_within_role": 0.7449,
+        "spearman_with_raw_within_role": 0.969,
+        "league_shift_range_sd": 0.2344,
+        "removed_r2_role_and_location": 0.0364,
+        "removed_r2_team_possession": 0.9112
+      },
+      "V1_on_ball_share_k1.0": {
+        "n": 1436,
+        "icc_within_role": 0.0316,
+        "sb_odd_even_within_role": 0.8609,
+        "disjoint_900_within_role": 0.7455,
+        "spearman_with_raw_within_role": 0.8749,
+        "league_shift_range_sd": 0.2379,
+        "removed_r2_role_and_location": 0.019,
+        "removed_r2_team_possession": 0.9368
+      }
+    }
+  },
+  "wp1_notes": {
+    "loo_icc": "After leave-one-out team centring (V2, V3) the team ICC is about -1/(teammates) by construction; it is not evidence and is reported only for completeness. Compare V2/V3 on reliability, rank retention and what is removed.",
+    "possession": "Exposure-weighted over each profile's own matches (not the team's season mean used in Phase 1.2b); the Phase 1.2b version is reproduced separately above.",
+    "loo_population": "Teammates are conservative single-team profiles of any role, on role-centred values (team x role groups are too small for a minimum of 5). Deviation from the scope draft, recorded."
+  },
+  "wp1_scenario_and_basis_checks": {
+    "A1__regulation": {
+      "permissive": {
+        "icc_raw": 0.3204,
+        "icc_loo_centred": -0.0719
+      },
+      "actual_basis": {
+        "icc_raw": 0.326,
+        "icc_loo_centred": -0.0732
+      }
+    },
+    "A5__regulation": {
+      "permissive": {
+        "icc_raw": 0.4373,
+        "icc_loo_centred": -0.0719
+      },
+      "actual_basis": {
+        "icc_raw": 0.4405,
+        "icc_loo_centred": -0.0732
+      }
+    },
+    "B8__regulation": {
+      "permissive": {
+        "icc_raw": 0.3301,
+        "icc_loo_centred": -0.0719
+      },
+      "actual_basis": {
+        "icc_raw": 0.3345,
+        "icc_loo_centred": -0.0732
+      }
+    },
+    "D1__regulation": {
+      "permissive": {
+        "icc_raw": 0.4307,
+        "icc_loo_centred": -0.0719
+      },
+      "actual_basis": {
+        "icc_raw": 0.4277,
+        "icc_loo_centred": -0.0732
+      }
+    },
+    "B1__regulation": {
+      "permissive": {
+        "icc_raw": 0.1033,
+        "icc_loo_centred": -0.0719
+      },
+      "actual_basis": {
+        "icc_raw": 0.1075,
+        "icc_loo_centred": -0.0733
+      }
+    },
+    "B3__regulation": {
+      "permissive": {
+        "icc_raw": 0.206,
+        "icc_loo_centred": -0.0719
+      },
+      "actual_basis": {
+        "icc_raw": 0.208,
+        "icc_loo_centred": -0.0733
+      }
+    },
+    "D2__regulation": {
+      "permissive": {
+        "icc_raw": 0.0738,
+        "icc_loo_centred": -0.0719
+      },
+      "actual_basis": {
+        "icc_raw": 0.0759,
+        "icc_loo_centred": -0.0732
+      }
+    }
+  },
+  "wp1_team_movers_exploratory": {
+    "multi_team_conservative_profiles": 56,
+    "min_300_minutes_at_each_team": {
+      "profiles": 30,
+      "A1__regulation": {
+        "n": 30,
+        "spearman_change_player_vs_team": 0.2988,
+        "slope_through_origin": 0.4159
+      },
+      "A5__regulation": {
+        "n": 30,
+        "spearman_change_player_vs_team": 0.5771,
+        "slope_through_origin": 0.7571
+      },
+      "B8__regulation": {
+        "n": 30,
+        "spearman_change_player_vs_team": 0.3429,
+        "slope_through_origin": 0.7476
+      },
+      "D1__regulation": {
+        "n": 30,
+        "spearman_change_player_vs_team": 0.4617,
+        "slope_through_origin": 0.4374
+      },
+      "B1__regulation": {
+        "n": 30,
+        "spearman_change_player_vs_team": -0.2345,
+        "slope_through_origin": -0.2972
+      },
+      "B3__regulation": {
+        "n": 30,
+        "spearman_change_player_vs_team": 0.4359,
+        "slope_through_origin": 0.4162
+      },
+      "D2__regulation": {
+        "n": 30,
+        "spearman_change_player_vs_team": 0.4717,
+        "slope_through_origin": 1.0704
+      }
+    },
+    "min_450_minutes_at_each_team": {
+      "profiles": 21,
+      "A1__regulation": {
+        "n": 21,
+        "spearman_change_player_vs_team": 0.4831,
+        "slope_through_origin": 0.4814
+      },
+      "A5__regulation": {
+        "n": 21,
+        "spearman_change_player_vs_team": 0.7286,
+        "slope_through_origin": 0.8202
+      },
+      "B8__regulation": {
+        "n": 21,
+        "spearman_change_player_vs_team": 0.4208,
+        "slope_through_origin": 0.9343
+      },
+      "D1__regulation": {
+        "n": 21,
+        "spearman_change_player_vs_team": 0.4195,
+        "slope_through_origin": 0.3687
+      },
+      "B1__regulation": {
+        "n": 21,
+        "spearman_change_player_vs_team": -0.3532,
+        "slope_through_origin": -0.4399
+      },
+      "B3__regulation": {
+        "n": 21,
+        "spearman_change_player_vs_team": 0.3403,
+        "slope_through_origin": 0.1481
+      },
+      "D2__regulation": {
+        "n": 21,
+        "spearman_change_player_vs_team": 0.5182,
+        "slope_through_origin": 0.8659
+      }
+    },
+    "min_600_minutes_at_each_team": {
+      "profiles": 14,
+      "A1__regulation": {
+        "n": 14,
+        "spearman_change_player_vs_team": 0.6132,
+        "slope_through_origin": 0.7141
+      },
+      "A5__regulation": {
+        "n": 14,
+        "spearman_change_player_vs_team": 0.7275,
+        "slope_through_origin": 0.8615
+      },
+      "B8__regulation": {
+        "n": 14,
+        "spearman_change_player_vs_team": 0.244,
+        "slope_through_origin": 0.2772
+      },
+      "D1__regulation": {
+        "n": 14,
+        "spearman_change_player_vs_team": 0.2308,
+        "slope_through_origin": 0.2788
+      },
+      "B1__regulation": {
+        "n": 14,
+        "spearman_change_player_vs_team": -0.1209,
+        "slope_through_origin": 0.0795
+      },
+      "B3__regulation": {
+        "n": 14,
+        "spearman_change_player_vs_team": 0.4989,
+        "slope_through_origin": 0.6758
+      },
+      "D2__regulation": {
+        "n": 14,
+        "spearman_change_player_vs_team": 0.5385,
+        "slope_through_origin": 0.8162
+      }
+    }
+  },
+  "wp2_possession": {
+    "distribution": {
+      "pass_share": {
+        "team_match_sd": 0.1255,
+        "team_match_range": [
+          0.1495,
+          0.8505
+        ],
+        "team_season_sd": 0.0725,
+        "team_season_range": [
+          0.3864,
+          0.7339
+        ],
+        "own_factor_range_team_season": [
+          0.6813,
+          1.2941
+        ],
+        "opp_factor_range_team_season": [
+          0.8148,
+          1.8787
+        ],
+        "profile_exposure_weighted_sd": 0.0739
+      },
+      "on_ball_share": {
+        "team_match_sd": 0.0733,
+        "team_match_range": [
+          0.2475,
+          0.7525
+        ],
+        "team_season_sd": 0.0433,
+        "team_season_range": [
+          0.4356,
+          0.6494
+        ],
+        "own_factor_range_team_season": [
+          0.77,
+          1.1479
+        ],
+        "opp_factor_range_team_season": [
+          0.8858,
+          1.4261
+        ],
+        "profile_exposure_weighted_sd": 0.044
+      },
+      "team_level_spearman_between_estimates": 0.9978
+    },
+    "features": {
+      "D1__regulation": {
+        "raw": {
+          "icc_within_role": 0.431,
+          "sb_odd_even_within_role": 0.924
+        },
+        "pass_share_k0.5": {
+          "icc_within_role": 0.1252,
+          "sb_odd_even_within_role": 0.9172,
+          "spearman_with_raw_within_role": 0.9286,
+          "icc_change": -0.3058,
+          "sb_change": -0.0068,
+          "meets_proposed_criteria": true
+        },
+        "pass_share_k1.0": {
+          "icc_within_role": 0.0385,
+          "sb_odd_even_within_role": 0.8739,
+          "spearman_with_raw_within_role": 0.6204,
+          "icc_change": -0.3925,
+          "sb_change": -0.0501,
+          "meets_proposed_criteria": false
+        },
+        "on_ball_share_k0.5": {
+          "icc_within_role": 0.2473,
+          "sb_odd_even_within_role": 0.9227,
+          "spearman_with_raw_within_role": 0.9786,
+          "icc_change": -0.1837,
+          "sb_change": -0.0013,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k1.0": {
+          "icc_within_role": 0.0669,
+          "sb_odd_even_within_role": 0.9127,
+          "spearman_with_raw_within_role": 0.895,
+          "icc_change": -0.3641,
+          "sb_change": -0.0113,
+          "meets_proposed_criteria": true
+        }
+      },
+      "D2__regulation": {
+        "raw": {
+          "icc_within_role": 0.0745,
+          "sb_odd_even_within_role": 0.8736
+        },
+        "pass_share_k0.5": {
+          "icc_within_role": 0.0179,
+          "sb_odd_even_within_role": 0.8619,
+          "spearman_with_raw_within_role": 0.9036,
+          "icc_change": -0.0566,
+          "sb_change": -0.0117,
+          "meets_proposed_criteria": true
+        },
+        "pass_share_k1.0": {
+          "icc_within_role": 0.2213,
+          "sb_odd_even_within_role": 0.8691,
+          "spearman_with_raw_within_role": 0.6984,
+          "icc_change": 0.1468,
+          "sb_change": -0.0045,
+          "meets_proposed_criteria": false
+        },
+        "on_ball_share_k0.5": {
+          "icc_within_role": 0.0074,
+          "sb_odd_even_within_role": 0.8633,
+          "spearman_with_raw_within_role": 0.969,
+          "icc_change": -0.0671,
+          "sb_change": -0.0103,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k1.0": {
+          "icc_within_role": 0.0316,
+          "sb_odd_even_within_role": 0.8609,
+          "spearman_with_raw_within_role": 0.8749,
+          "icc_change": -0.0429,
+          "sb_change": -0.0127,
+          "meets_proposed_criteria": true
+        }
+      },
+      "D3__regulation": {
+        "raw": {
+          "icc_within_role": 0.0681,
+          "sb_odd_even_within_role": 0.9085
+        },
+        "pass_share_k0.5": {
+          "icc_within_role": 0.0334,
+          "sb_odd_even_within_role": 0.8983,
+          "spearman_with_raw_within_role": 0.9866,
+          "icc_change": -0.0347,
+          "sb_change": -0.0102,
+          "meets_proposed_criteria": true
+        },
+        "pass_share_k1.0": {
+          "icc_within_role": 0.0244,
+          "sb_odd_even_within_role": 0.8878,
+          "spearman_with_raw_within_role": 0.9491,
+          "icc_change": -0.0437,
+          "sb_change": -0.0207,
+          "meets_proposed_criteria": false
+        },
+        "on_ball_share_k0.5": {
+          "icc_within_role": 0.0454,
+          "sb_odd_even_within_role": 0.9027,
+          "spearman_with_raw_within_role": 0.9955,
+          "icc_change": -0.0227,
+          "sb_change": -0.0058,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k1.0": {
+          "icc_within_role": 0.0289,
+          "sb_odd_even_within_role": 0.8965,
+          "spearman_with_raw_within_role": 0.9823,
+          "icc_change": -0.0392,
+          "sb_change": -0.012,
+          "meets_proposed_criteria": true
+        }
+      },
+      "D4__regulation": {
+        "raw": {
+          "icc_within_role": 0.0847,
+          "sb_odd_even_within_role": 0.7574
+        },
+        "pass_share_k0.5": {
+          "icc_within_role": 0.0305,
+          "sb_odd_even_within_role": 0.7475,
+          "spearman_with_raw_within_role": 0.987,
+          "icc_change": -0.0542,
+          "sb_change": -0.0099,
+          "meets_proposed_criteria": true
+        },
+        "pass_share_k1.0": {
+          "icc_within_role": 0.0158,
+          "sb_odd_even_within_role": 0.7426,
+          "spearman_with_raw_within_role": 0.9471,
+          "icc_change": -0.0689,
+          "sb_change": -0.0148,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k0.5": {
+          "icc_within_role": 0.0478,
+          "sb_odd_even_within_role": 0.7502,
+          "spearman_with_raw_within_role": 0.9954,
+          "icc_change": -0.0369,
+          "sb_change": -0.0072,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k1.0": {
+          "icc_within_role": 0.0233,
+          "sb_odd_even_within_role": 0.7462,
+          "spearman_with_raw_within_role": 0.9811,
+          "icc_change": -0.0614,
+          "sb_change": -0.0112,
+          "meets_proposed_criteria": true
+        }
+      },
+      "D5__regulation": {
+        "raw": {
+          "icc_within_role": -0.0148,
+          "sb_odd_even_within_role": 0.9527
+        },
+        "pass_share_k0.5": {
+          "icc_within_role": -0.02,
+          "sb_odd_even_within_role": 0.9514,
+          "spearman_with_raw_within_role": 0.9895,
+          "icc_change": -0.0052,
+          "sb_change": -0.0013,
+          "meets_proposed_criteria": true
+        },
+        "pass_share_k1.0": {
+          "icc_within_role": 0.0075,
+          "sb_odd_even_within_role": 0.9482,
+          "spearman_with_raw_within_role": 0.9598,
+          "icc_change": 0.0223,
+          "sb_change": -0.0045,
+          "meets_proposed_criteria": false
+        },
+        "on_ball_share_k0.5": {
+          "icc_within_role": -0.0217,
+          "sb_odd_even_within_role": 0.9522,
+          "spearman_with_raw_within_role": 0.9961,
+          "icc_change": -0.0069,
+          "sb_change": -0.0005,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k1.0": {
+          "icc_within_role": -0.0166,
+          "sb_odd_even_within_role": 0.9513,
+          "spearman_with_raw_within_role": 0.9851,
+          "icc_change": -0.0018,
+          "sb_change": -0.0014,
+          "meets_proposed_criteria": true
+        }
+      },
+      "D6__regulation": {
+        "raw": {
+          "icc_within_role": -0.0222,
+          "sb_odd_even_within_role": 0.9336
+        },
+        "pass_share_k0.5": {
+          "icc_within_role": -0.0303,
+          "sb_odd_even_within_role": 0.9348,
+          "spearman_with_raw_within_role": 0.9971,
+          "icc_change": -0.0081,
+          "sb_change": 0.0012,
+          "meets_proposed_criteria": true
+        },
+        "pass_share_k1.0": {
+          "icc_within_role": -0.0267,
+          "sb_odd_even_within_role": 0.9359,
+          "spearman_with_raw_within_role": 0.989,
+          "icc_change": -0.0045,
+          "sb_change": 0.0023,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k0.5": {
+          "icc_within_role": -0.0283,
+          "sb_odd_even_within_role": 0.9343,
+          "spearman_with_raw_within_role": 0.9989,
+          "icc_change": -0.0061,
+          "sb_change": 0.0007,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k1.0": {
+          "icc_within_role": -0.0301,
+          "sb_odd_even_within_role": 0.935,
+          "spearman_with_raw_within_role": 0.9959,
+          "icc_change": -0.0079,
+          "sb_change": 0.0014,
+          "meets_proposed_criteria": true
+        }
+      },
+      "D2nd__regulation": {
+        "raw": {
+          "icc_within_role": 0.0543,
+          "sb_odd_even_within_role": 0.8363
+        },
+        "pass_share_k0.5": {
+          "icc_within_role": -0.0107,
+          "sb_odd_even_within_role": 0.8201,
+          "spearman_with_raw_within_role": 0.956,
+          "icc_change": -0.065,
+          "sb_change": -0.0162,
+          "meets_proposed_criteria": true
+        },
+        "pass_share_k1.0": {
+          "icc_within_role": 0.0742,
+          "sb_odd_even_within_role": 0.8232,
+          "spearman_with_raw_within_role": 0.8243,
+          "icc_change": 0.0199,
+          "sb_change": -0.0131,
+          "meets_proposed_criteria": false
+        },
+        "on_ball_share_k0.5": {
+          "icc_within_role": 0.0012,
+          "sb_odd_even_within_role": 0.8253,
+          "spearman_with_raw_within_role": 0.9862,
+          "icc_change": -0.0531,
+          "sb_change": -0.011,
+          "meets_proposed_criteria": true
+        },
+        "on_ball_share_k1.0": {
+          "icc_within_role": -0.009,
+          "sb_odd_even_within_role": 0.8193,
+          "spearman_with_raw_within_role": 0.9403,
+          "icc_change": -0.0633,
+          "sb_change": -0.017,
+          "meets_proposed_criteria": true
+        }
+      }
+    }
+  },
+  "wp3_redundancy": {
+    "regulation": {
+      "flagged_pairs": [
+        [
+          "B4__regulation",
+          "D6__regulation",
+          0.9515
+        ],
+        [
+          "A6__regulation",
+          "D3__regulation",
+          0.942
+        ],
+        [
+          "A2__regulation",
+          "D5__regulation",
+          0.9312
+        ],
+        [
+          "A4__regulation",
+          "D4__regulation",
+          0.9256
+        ],
+        [
+          "B2__regulation",
+          "B3__regulation",
+          0.8268
+        ]
+      ],
+      "matrix": {
+        "A1__regulation": {
+          "A1__regulation": 1.0,
+          "A2__regulation": -0.556,
+          "A3__regulation": -0.233,
+          "A4__regulation": -0.32,
+          "A5__regulation": -0.572,
+          "A6__regulation": -0.445,
+          "B1__regulation": 0.132,
+          "B2__regulation": 0.159,
+          "B3__regulation": 0.027,
+          "B4__regulation": -0.341,
+          "B5__regulation": -0.201,
+          "B6__regulation": -0.164,
+          "B7__regulation": 0.007,
+          "B8__regulation": -0.453,
+          "C2__regulation": -0.391,
+          "C5__regulation": 0.05,
+          "D1__regulation": 0.532,
+          "D2__regulation": -0.279,
+          "D3__regulation": -0.293,
+          "D4__regulation": -0.146,
+          "D5__regulation": -0.378,
+          "D6__regulation": -0.134,
+          "C3__regulation": -0.478,
+          "C4__regulation": -0.161
+        },
+        "A2__regulation": {
+          "A1__regulation": -0.556,
+          "A2__regulation": 1.0,
+          "A3__regulation": 0.652,
+          "A4__regulation": 0.295,
+          "A5__regulation": -0.099,
+          "A6__regulation": -0.241,
+          "B1__regulation": -0.411,
+          "B2__regulation": -0.377,
+          "B3__regulation": -0.29,
+          "B4__regulation": 0.634,
+          "B5__regulation": 0.592,
+          "B6__regulation": 0.404,
+          "B7__regulation": -0.083,
+          "B8__regulation": -0.223,
+          "C2__regulation": 0.235,
+          "C5__regulation": 0.021,
+          "D1__regulation": -0.099,
+          "D2__regulation": -0.142,
+          "D3__regulation": -0.293,
+          "D4__regulation": 0.279,
+          "D5__regulation": 0.931,
+          "D6__regulation": 0.564,
+          "C3__regulation": 0.704,
+          "C4__regulation": 0.528
+        },
+        "A3__regulation": {
+          "A1__regulation": -0.233,
+          "A2__regulation": 0.652,
+          "A3__regulation": 1.0,
+          "A4__regulation": 0.267,
+          "A5__regulation": -0.233,
+          "A6__regulation": -0.447,
+          "B1__regulation": -0.336,
+          "B2__regulation": -0.301,
+          "B3__regulation": -0.241,
+          "B4__regulation": 0.657,
+          "B5__regulation": 0.511,
+          "B6__regulation": 0.398,
+          "B7__regulation": -0.058,
+          "B8__regulation": -0.38,
+          "C2__regulation": 0.077,
+          "C5__regulation": 0.028,
+          "D1__regulation": 0.035,
+          "D2__regulation": -0.207,
+          "D3__regulation": -0.47,
+          "D4__regulation": 0.3,
+          "D5__regulation": 0.67,
+          "D6__regulation": 0.672,
+          "C3__regulation": 0.536,
+          "C4__regulation": 0.642
+        },
+        "A4__regulation": {
+          "A1__regulation": -0.32,
+          "A2__regulation": 0.295,
+          "A3__regulation": 0.267,
+          "A4__regulation": 1.0,
+          "A5__regulation": -0.134,
+          "A6__regulation": 0.066,
+          "B1__regulation": -0.202,
+          "B2__regulation": -0.126,
+          "B3__regulation": -0.125,
+          "B4__regulation": 0.27,
+          "B5__regulation": 0.331,
+          "B6__regulation": 0.185,
+          "B7__regulation": -0.107,
+          "B8__regulation": -0.012,
+          "C2__regulation": 0.66,
+          "C5__regulation": 0.028,
+          "D1__regulation": -0.234,
+          "D2__regulation": -0.309,
+          "D3__regulation": 0.006,
+          "D4__regulation": 0.926,
+          "D5__regulation": 0.212,
+          "D6__regulation": 0.203,
+          "C3__regulation": 0.412,
+          "C4__regulation": 0.093
+        },
+        "A5__regulation": {
+          "A1__regulation": -0.572,
+          "A2__regulation": -0.099,
+          "A3__regulation": -0.233,
+          "A4__regulation": -0.134,
+          "A5__regulation": 1.0,
+          "A6__regulation": 0.485,
+          "B1__regulation": 0.266,
+          "B2__regulation": 0.202,
+          "B3__regulation": 0.331,
+          "B4__regulation": -0.061,
+          "B5__regulation": -0.246,
+          "B6__regulation": -0.068,
+          "B7__regulation": 0.199,
+          "B8__regulation": 0.657,
+          "C2__regulation": -0.075,
+          "C5__regulation": -0.082,
+          "D1__regulation": -0.516,
+          "D2__regulation": 0.709,
+          "D3__regulation": 0.336,
+          "D4__regulation": -0.317,
+          "D5__regulation": -0.252,
+          "D6__regulation": -0.222,
+          "C3__regulation": -0.122,
+          "C4__regulation": -0.119
+        },
+        "A6__regulation": {
+          "A1__regulation": -0.445,
+          "A2__regulation": -0.241,
+          "A3__regulation": -0.447,
+          "A4__regulation": 0.066,
+          "A5__regulation": 0.485,
+          "A6__regulation": 1.0,
+          "B1__regulation": 0.19,
+          "B2__regulation": 0.132,
+          "B3__regulation": 0.141,
+          "B4__regulation": -0.293,
+          "B5__regulation": -0.339,
+          "B6__regulation": -0.281,
+          "B7__regulation": -0.004,
+          "B8__regulation": 0.756,
+          "C2__regulation": 0.311,
+          "C5__regulation": -0.081,
+          "D1__regulation": -0.358,
+          "D2__regulation": 0.285,
+          "D3__regulation": 0.942,
+          "D4__regulation": -0.071,
+          "D5__regulation": -0.358,
+          "D6__regulation": -0.436,
+          "C3__regulation": -0.142,
+          "C4__regulation": -0.376
+        },
+        "B1__regulation": {
+          "A1__regulation": 0.132,
+          "A2__regulation": -0.411,
+          "A3__regulation": -0.336,
+          "A4__regulation": -0.202,
+          "A5__regulation": 0.266,
+          "A6__regulation": 0.19,
+          "B1__regulation": 1.0,
+          "B2__regulation": 0.724,
+          "B3__regulation": 0.727,
+          "B4__regulation": -0.267,
+          "B5__regulation": -0.168,
+          "B6__regulation": 0.208,
+          "B7__regulation": 0.648,
+          "B8__regulation": 0.282,
+          "C2__regulation": -0.278,
+          "C5__regulation": 0.002,
+          "D1__regulation": -0.043,
+          "D2__regulation": 0.26,
+          "D3__regulation": 0.176,
+          "D4__regulation": -0.204,
+          "D5__regulation": -0.403,
+          "D6__regulation": -0.255,
+          "C3__regulation": -0.479,
+          "C4__regulation": -0.298
+        },
+        "B2__regulation": {
+          "A1__regulation": 0.159,
+          "A2__regulation": -0.377,
+          "A3__regulation": -0.301,
+          "A4__regulation": -0.126,
+          "A5__regulation": 0.202,
+          "A6__regulation": 0.132,
+          "B1__regulation": 0.724,
+          "B2__regulation": 1.0,
+          "B3__regulation": 0.827,
+          "B4__regulation": -0.232,
+          "B5__regulation": -0.209,
+          "B6__regulation": 0.067,
+          "B7__regulation": 0.514,
+          "B8__regulation": 0.223,
+          "C2__regulation": -0.259,
+          "C5__regulation": 0.008,
+          "D1__regulation": -0.068,
+          "D2__regulation": 0.164,
+          "D3__regulation": 0.106,
+          "D4__regulation": -0.133,
+          "D5__regulation": -0.377,
+          "D6__regulation": -0.215,
+          "C3__regulation": -0.457,
+          "C4__regulation": -0.282
+        },
+        "B3__regulation": {
+          "A1__regulation": 0.027,
+          "A2__regulation": -0.29,
+          "A3__regulation": -0.241,
+          "A4__regulation": -0.125,
+          "A5__regulation": 0.331,
+          "A6__regulation": 0.141,
+          "B1__regulation": 0.727,
+          "B2__regulation": 0.827,
+          "B3__regulation": 1.0,
+          "B4__regulation": -0.088,
+          "B5__regulation": -0.142,
+          "B6__regulation": 0.218,
+          "B7__regulation": 0.612,
+          "B8__regulation": 0.3,
+          "C2__regulation": -0.262,
+          "C5__regulation": -0.019,
+          "D1__regulation": -0.182,
+          "D2__regulation": 0.234,
+          "D3__regulation": 0.071,
+          "D4__regulation": -0.164,
+          "D5__regulation": -0.316,
+          "D6__regulation": -0.089,
+          "C3__regulation": -0.33,
+          "C4__regulation": -0.144
+        },
+        "B4__regulation": {
+          "A1__regulation": -0.341,
+          "A2__regulation": 0.634,
+          "A3__regulation": 0.657,
+          "A4__regulation": 0.27,
+          "A5__regulation": -0.061,
+          "A6__regulation": -0.293,
+          "B1__regulation": -0.267,
+          "B2__regulation": -0.232,
+          "B3__regulation": -0.088,
+          "B4__regulation": 1.0,
+          "B5__regulation": 0.506,
+          "B6__regulation": 0.541,
+          "B7__regulation": 0.036,
+          "B8__regulation": -0.181,
+          "C2__regulation": 0.155,
+          "C5__regulation": -0.036,
+          "D1__regulation": -0.141,
+          "D2__regulation": -0.147,
+          "D3__regulation": -0.357,
+          "D4__regulation": 0.235,
+          "D5__regulation": 0.588,
+          "D6__regulation": 0.952,
+          "C3__regulation": 0.671,
+          "C4__regulation": 0.746
+        },
+        "B5__regulation": {
+          "A1__regulation": -0.201,
+          "A2__regulation": 0.592,
+          "A3__regulation": 0.511,
+          "A4__regulation": 0.331,
+          "A5__regulation": -0.246,
+          "A6__regulation": -0.339,
+          "B1__regulation": -0.168,
+          "B2__regulation": -0.209,
+          "B3__regulation": -0.142,
+          "B4__regulation": 0.506,
+          "B5__regulation": 1.0,
+          "B6__regulation": 0.668,
+          "B7__regulation": 0.169,
+          "B8__regulation": -0.317,
+          "C2__regulation": 0.194,
+          "C5__regulation": 0.031,
+          "D1__regulation": 0.064,
+          "D2__regulation": -0.189,
+          "D3__regulation": -0.347,
+          "D4__regulation": 0.37,
+          "D5__regulation": 0.608,
+          "D6__regulation": 0.527,
+          "C3__regulation": 0.587,
+          "C4__regulation": 0.414
+        },
+        "B6__regulation": {
+          "A1__regulation": -0.164,
+          "A2__regulation": 0.404,
+          "A3__regulation": 0.398,
+          "A4__regulation": 0.185,
+          "A5__regulation": -0.068,
+          "A6__regulation": -0.281,
+          "B1__regulation": 0.208,
+          "B2__regulation": 0.067,
+          "B3__regulation": 0.218,
+          "B4__regulation": 0.541,
+          "B5__regulation": 0.668,
+          "B6__regulation": 1.0,
+          "B7__regulation": 0.549,
+          "B8__regulation": -0.143,
+          "C2__regulation": 0.02,
+          "C5__regulation": -0.009,
+          "D1__regulation": 0.011,
+          "D2__regulation": -0.035,
+          "D3__regulation": -0.306,
+          "D4__regulation": 0.216,
+          "D5__regulation": 0.421,
+          "D6__regulation": 0.566,
+          "C3__regulation": 0.434,
+          "C4__regulation": 0.456
+        },
+        "B7__regulation": {
+          "A1__regulation": 0.007,
+          "A2__regulation": -0.083,
+          "A3__regulation": -0.058,
+          "A4__regulation": -0.107,
+          "A5__regulation": 0.199,
+          "A6__regulation": -0.004,
+          "B1__regulation": 0.648,
+          "B2__regulation": 0.514,
+          "B3__regulation": 0.612,
+          "B4__regulation": 0.036,
+          "B5__regulation": 0.169,
+          "B6__regulation": 0.549,
+          "B7__regulation": 1.0,
+          "B8__regulation": 0.144,
+          "C2__regulation": -0.31,
+          "C5__regulation": 0.014,
+          "D1__regulation": 0.021,
+          "D2__regulation": 0.258,
+          "D3__regulation": -0.009,
+          "D4__regulation": -0.088,
+          "D5__regulation": -0.06,
+          "D6__regulation": 0.06,
+          "C3__regulation": -0.109,
+          "C4__regulation": -0.012
+        },
+        "B8__regulation": {
+          "A1__regulation": -0.453,
+          "A2__regulation": -0.223,
+          "A3__regulation": -0.38,
+          "A4__regulation": -0.012,
+          "A5__regulation": 0.657,
+          "A6__regulation": 0.756,
+          "B1__regulation": 0.282,
+          "B2__regulation": 0.223,
+          "B3__regulation": 0.3,
+          "B4__regulation": -0.181,
+          "B5__regulation": -0.317,
+          "B6__regulation": -0.143,
+          "B7__regulation": 0.144,
+          "B8__regulation": 1.0,
+          "C2__regulation": 0.153,
+          "C5__regulation": -0.081,
+          "D1__regulation": -0.483,
+          "D2__regulation": 0.386,
+          "D3__regulation": 0.637,
+          "D4__regulation": -0.18,
+          "D5__regulation": -0.369,
+          "D6__regulation": -0.332,
+          "C3__regulation": -0.125,
+          "C4__regulation": -0.297
+        },
+        "C2__regulation": {
+          "A1__regulation": -0.391,
+          "A2__regulation": 0.235,
+          "A3__regulation": 0.077,
+          "A4__regulation": 0.66,
+          "A5__regulation": -0.075,
+          "A6__regulation": 0.311,
+          "B1__regulation": -0.278,
+          "B2__regulation": -0.259,
+          "B3__regulation": -0.262,
+          "B4__regulation": 0.155,
+          "B5__regulation": 0.194,
+          "B6__regulation": 0.02,
+          "B7__regulation": -0.31,
+          "B8__regulation": 0.153,
+          "C2__regulation": 1.0,
+          "C5__regulation": -0.06,
+          "D1__regulation": -0.261,
+          "D2__regulation": -0.276,
+          "D3__regulation": 0.249,
+          "D4__regulation": 0.569,
+          "D5__regulation": 0.139,
+          "D6__regulation": 0.07,
+          "C3__regulation": 0.367,
+          "C4__regulation": -0.011
+        },
+        "C5__regulation": {
+          "A1__regulation": 0.05,
+          "A2__regulation": 0.021,
+          "A3__regulation": 0.028,
+          "A4__regulation": 0.028,
+          "A5__regulation": -0.082,
+          "A6__regulation": -0.081,
+          "B1__regulation": 0.002,
+          "B2__regulation": 0.008,
+          "B3__regulation": -0.019,
+          "B4__regulation": -0.036,
+          "B5__regulation": 0.031,
+          "B6__regulation": -0.009,
+          "B7__regulation": 0.014,
+          "B8__regulation": -0.081,
+          "C2__regulation": -0.06,
+          "C5__regulation": 1.0,
+          "D1__regulation": 0.052,
+          "D2__regulation": -0.066,
+          "D3__regulation": -0.067,
+          "D4__regulation": 0.052,
+          "D5__regulation": 0.039,
+          "D6__regulation": -0.018,
+          "C3__regulation": -0.01,
+          "C4__regulation": 0.015
+        },
+        "D1__regulation": {
+          "A1__regulation": 0.532,
+          "A2__regulation": -0.099,
+          "A3__regulation": 0.035,
+          "A4__regulation": -0.234,
+          "A5__regulation": -0.516,
+          "A6__regulation": -0.358,
+          "B1__regulation": -0.043,
+          "B2__regulation": -0.068,
+          "B3__regulation": -0.182,
+          "B4__regulation": -0.141,
+          "B5__regulation": 0.064,
+          "B6__regulation": 0.011,
+          "B7__regulation": 0.021,
+          "B8__regulation": -0.483,
+          "C2__regulation": -0.261,
+          "C5__regulation": 0.052,
+          "D1__regulation": 1.0,
+          "D2__regulation": 0.155,
+          "D3__regulation": -0.067,
+          "D4__regulation": 0.091,
+          "D5__regulation": 0.211,
+          "D6__regulation": 0.077,
+          "C3__regulation": -0.201,
+          "C4__regulation": 0.021
+        },
+        "D2__regulation": {
+          "A1__regulation": -0.279,
+          "A2__regulation": -0.142,
+          "A3__regulation": -0.207,
+          "A4__regulation": -0.309,
+          "A5__regulation": 0.709,
+          "A6__regulation": 0.285,
+          "B1__regulation": 0.26,
+          "B2__regulation": 0.164,
+          "B3__regulation": 0.234,
+          "B4__regulation": -0.147,
+          "B5__regulation": -0.189,
+          "B6__regulation": -0.035,
+          "B7__regulation": 0.258,
+          "B8__regulation": 0.386,
+          "C2__regulation": -0.276,
+          "C5__regulation": -0.066,
+          "D1__regulation": 0.155,
+          "D2__regulation": 1.0,
+          "D3__regulation": 0.345,
+          "D4__regulation": -0.269,
+          "D5__regulation": -0.086,
+          "D6__regulation": -0.17,
+          "C3__regulation": -0.256,
+          "C4__regulation": -0.105
+        },
+        "D3__regulation": {
+          "A1__regulation": -0.293,
+          "A2__regulation": -0.293,
+          "A3__regulation": -0.47,
+          "A4__regulation": 0.006,
+          "A5__regulation": 0.336,
+          "A6__regulation": 0.942,
+          "B1__regulation": 0.176,
+          "B2__regulation": 0.106,
+          "B3__regulation": 0.071,
+          "B4__regulation": -0.357,
+          "B5__regulation": -0.347,
+          "B6__regulation": -0.306,
+          "B7__regulation": -0.009,
+          "B8__regulation": 0.637,
+          "C2__regulation": 0.249,
+          "C5__regulation": -0.067,
+          "D1__regulation": -0.067,
+          "D2__regulation": 0.345,
+          "D3__regulation": 1.0,
+          "D4__regulation": -0.04,
+          "D5__regulation": -0.328,
+          "D6__regulation": -0.446,
+          "C3__regulation": -0.215,
+          "C4__regulation": -0.398
+        },
+        "D4__regulation": {
+          "A1__regulation": -0.146,
+          "A2__regulation": 0.279,
+          "A3__regulation": 0.3,
+          "A4__regulation": 0.926,
+          "A5__regulation": -0.317,
+          "A6__regulation": -0.071,
+          "B1__regulation": -0.204,
+          "B2__regulation": -0.133,
+          "B3__regulation": -0.164,
+          "B4__regulation": 0.235,
+          "B5__regulation": 0.37,
+          "B6__regulation": 0.216,
+          "B7__regulation": -0.088,
+          "B8__regulation": -0.18,
+          "C2__regulation": 0.569,
+          "C5__regulation": 0.052,
+          "D1__regulation": 0.091,
+          "D2__regulation": -0.269,
+          "D3__regulation": -0.04,
+          "D4__regulation": 1.0,
+          "D5__regulation": 0.315,
+          "D6__regulation": 0.254,
+          "C3__regulation": 0.343,
+          "C4__regulation": 0.117
+        },
+        "D5__regulation": {
+          "A1__regulation": -0.378,
+          "A2__regulation": 0.931,
+          "A3__regulation": 0.67,
+          "A4__regulation": 0.212,
+          "A5__regulation": -0.252,
+          "A6__regulation": -0.358,
+          "B1__regulation": -0.403,
+          "B2__regulation": -0.377,
+          "B3__regulation": -0.316,
+          "B4__regulation": 0.588,
+          "B5__regulation": 0.608,
+          "B6__regulation": 0.421,
+          "B7__regulation": -0.06,
+          "B8__regulation": -0.369,
+          "C2__regulation": 0.139,
+          "C5__regulation": 0.039,
+          "D1__regulation": 0.211,
+          "D2__regulation": -0.086,
+          "D3__regulation": -0.328,
+          "D4__regulation": 0.315,
+          "D5__regulation": 1.0,
+          "D6__regulation": 0.605,
+          "C3__regulation": 0.615,
+          "C4__regulation": 0.553
+        },
+        "D6__regulation": {
+          "A1__regulation": -0.134,
+          "A2__regulation": 0.564,
+          "A3__regulation": 0.672,
+          "A4__regulation": 0.203,
+          "A5__regulation": -0.222,
+          "A6__regulation": -0.436,
+          "B1__regulation": -0.255,
+          "B2__regulation": -0.215,
+          "B3__regulation": -0.089,
+          "B4__regulation": 0.952,
+          "B5__regulation": 0.527,
+          "B6__regulation": 0.566,
+          "B7__regulation": 0.06,
+          "B8__regulation": -0.332,
+          "C2__regulation": 0.07,
+          "C5__regulation": -0.018,
+          "D1__regulation": 0.077,
+          "D2__regulation": -0.17,
+          "D3__regulation": -0.446,
+          "D4__regulation": 0.254,
+          "D5__regulation": 0.605,
+          "D6__regulation": 1.0,
+          "C3__regulation": 0.585,
+          "C4__regulation": 0.779
+        },
+        "C3__regulation": {
+          "A1__regulation": -0.478,
+          "A2__regulation": 0.704,
+          "A3__regulation": 0.536,
+          "A4__regulation": 0.412,
+          "A5__regulation": -0.122,
+          "A6__regulation": -0.142,
+          "B1__regulation": -0.479,
+          "B2__regulation": -0.457,
+          "B3__regulation": -0.33,
+          "B4__regulation": 0.671,
+          "B5__regulation": 0.587,
+          "B6__regulation": 0.434,
+          "B7__regulation": -0.109,
+          "B8__regulation": -0.125,
+          "C2__regulation": 0.367,
+          "C5__regulation": -0.01,
+          "D1__regulation": -0.201,
+          "D2__regulation": -0.256,
+          "D3__regulation": -0.215,
+          "D4__regulation": 0.343,
+          "D5__regulation": 0.615,
+          "D6__regulation": 0.585,
+          "C3__regulation": 1.0,
+          "C4__regulation": 0.508
+        },
+        "C4__regulation": {
+          "A1__regulation": -0.161,
+          "A2__regulation": 0.528,
+          "A3__regulation": 0.642,
+          "A4__regulation": 0.093,
+          "A5__regulation": -0.119,
+          "A6__regulation": -0.376,
+          "B1__regulation": -0.298,
+          "B2__regulation": -0.282,
+          "B3__regulation": -0.144,
+          "B4__regulation": 0.746,
+          "B5__regulation": 0.414,
+          "B6__regulation": 0.456,
+          "B7__regulation": -0.012,
+          "B8__regulation": -0.297,
+          "C2__regulation": -0.011,
+          "C5__regulation": 0.015,
+          "D1__regulation": 0.021,
+          "D2__regulation": -0.105,
+          "D3__regulation": -0.398,
+          "D4__regulation": 0.117,
+          "D5__regulation": 0.553,
+          "D6__regulation": 0.779,
+          "C3__regulation": 0.508,
+          "C4__regulation": 1.0
+        }
+      }
+    },
+    "mechanical_pairs": {
+      "A2~D5": 0.9312,
+      "B4~D6": 0.9515,
+      "A6~D3": 0.942,
+      "A4~D4": 0.9256,
+      "A5~D2": 0.7095,
+      "A1~D1": 0.5322
+    },
+    "max_abs_rho_per_feature": {
+      "A1__regulation": 0.5715,
+      "A2__regulation": 0.9312,
+      "A3__regulation": 0.6724,
+      "A4__regulation": 0.9256,
+      "A5__regulation": 0.7095,
+      "A6__regulation": 0.942,
+      "B1__regulation": 0.7272,
+      "B2__regulation": 0.8268,
+      "B3__regulation": 0.8268,
+      "B4__regulation": 0.9515,
+      "B5__regulation": 0.6677,
+      "B6__regulation": 0.6677,
+      "B7__regulation": 0.6476,
+      "B8__regulation": 0.7556,
+      "C2__regulation": 0.6598,
+      "C5__regulation": 0.0819,
+      "D1__regulation": 0.5322,
+      "D2__regulation": 0.7095,
+      "D3__regulation": 0.942,
+      "D4__regulation": 0.9256,
+      "D5__regulation": 0.9312,
+      "D6__regulation": 0.9515,
+      "C3__regulation": 0.7037,
+      "C4__regulation": 0.7789
+    },
+    "actual": {
+      "flagged_pairs": [
+        [
+          "B4__actual",
+          "D6__actual",
+          0.9512
+        ],
+        [
+          "A6__actual",
+          "D3__actual",
+          0.9436
+        ],
+        [
+          "A2__actual",
+          "D5__actual",
+          0.9321
+        ],
+        [
+          "A4__actual",
+          "D4__actual",
+          0.9234
+        ],
+        [
+          "B2__actual",
+          "B3__actual",
+          0.8319
+        ]
+      ],
+      "matrix": {
+        "A1__actual": {
+          "A1__actual": 1.0,
+          "A2__actual": -0.546,
+          "A3__actual": -0.226,
+          "A4__actual": -0.319,
+          "A5__actual": -0.572,
+          "A6__actual": -0.445,
+          "B1__actual": 0.124,
+          "B2__actual": 0.15,
+          "B3__actual": 0.02,
+          "B4__actual": -0.334,
+          "B5__actual": -0.192,
+          "B6__actual": -0.159,
+          "B7__actual": 0.008,
+          "B8__actual": -0.456,
+          "C2__actual": -0.399,
+          "C5__actual": 0.053,
+          "D1__actual": 0.529,
+          "D2__actual": -0.281,
+          "D3__actual": -0.295,
+          "D4__actual": -0.143,
+          "D5__actual": -0.369,
+          "D6__actual": -0.126
+        },
+        "A2__actual": {
+          "A1__actual": -0.546,
+          "A2__actual": 1.0,
+          "A3__actual": 0.655,
+          "A4__actual": 0.289,
+          "A5__actual": -0.103,
+          "A6__actual": -0.257,
+          "B1__actual": -0.409,
+          "B2__actual": -0.373,
+          "B3__actual": -0.288,
+          "B4__actual": 0.634,
+          "B5__actual": 0.593,
+          "B6__actual": 0.404,
+          "B7__actual": -0.085,
+          "B8__actual": -0.232,
+          "C2__actual": 0.231,
+          "C5__actual": 0.025,
+          "D1__actual": -0.088,
+          "D2__actual": -0.137,
+          "D3__actual": -0.307,
+          "D4__actual": 0.279,
+          "D5__actual": 0.932,
+          "D6__actual": 0.566
+        },
+        "A3__actual": {
+          "A1__actual": -0.226,
+          "A2__actual": 0.655,
+          "A3__actual": 1.0,
+          "A4__actual": 0.266,
+          "A5__actual": -0.239,
+          "A6__actual": -0.454,
+          "B1__actual": -0.336,
+          "B2__actual": -0.3,
+          "B3__actual": -0.248,
+          "B4__actual": 0.655,
+          "B5__actual": 0.508,
+          "B6__actual": 0.391,
+          "B7__actual": -0.07,
+          "B8__actual": -0.388,
+          "C2__actual": 0.074,
+          "C5__actual": 0.022,
+          "D1__actual": 0.037,
+          "D2__actual": -0.209,
+          "D3__actual": -0.477,
+          "D4__actual": 0.298,
+          "D5__actual": 0.672,
+          "D6__actual": 0.67
+        },
+        "A4__actual": {
+          "A1__actual": -0.319,
+          "A2__actual": 0.289,
+          "A3__actual": 0.266,
+          "A4__actual": 1.0,
+          "A5__actual": -0.134,
+          "A6__actual": 0.064,
+          "B1__actual": -0.197,
+          "B2__actual": -0.119,
+          "B3__actual": -0.125,
+          "B4__actual": 0.268,
+          "B5__actual": 0.339,
+          "B6__actual": 0.184,
+          "B7__actual": -0.107,
+          "B8__actual": -0.013,
+          "C2__actual": 0.663,
+          "C5__actual": 0.028,
+          "D1__actual": -0.233,
+          "D2__actual": -0.308,
+          "D3__actual": 0.004,
+          "D4__actual": 0.923,
+          "D5__actual": 0.207,
+          "D6__actual": 0.201
+        },
+        "A5__actual": {
+          "A1__actual": -0.572,
+          "A2__actual": -0.103,
+          "A3__actual": -0.239,
+          "A4__actual": -0.134,
+          "A5__actual": 1.0,
+          "A6__actual": 0.487,
+          "B1__actual": 0.27,
+          "B2__actual": 0.206,
+          "B3__actual": 0.337,
+          "B4__actual": -0.063,
+          "B5__actual": -0.253,
+          "B6__actual": -0.07,
+          "B7__actual": 0.207,
+          "B8__actual": 0.659,
+          "C2__actual": -0.071,
+          "C5__actual": -0.087,
+          "D1__actual": -0.515,
+          "D2__actual": 0.709,
+          "D3__actual": 0.34,
+          "D4__actual": -0.321,
+          "D5__actual": -0.255,
+          "D6__actual": -0.225
+        },
+        "A6__actual": {
+          "A1__actual": -0.445,
+          "A2__actual": -0.257,
+          "A3__actual": -0.454,
+          "A4__actual": 0.064,
+          "A5__actual": 0.487,
+          "A6__actual": 1.0,
+          "B1__actual": 0.197,
+          "B2__actual": 0.141,
+          "B3__actual": 0.15,
+          "B4__actual": -0.305,
+          "B5__actual": -0.35,
+          "B6__actual": -0.291,
+          "B7__actual": -0.004,
+          "B8__actual": 0.76,
+          "C2__actual": 0.317,
+          "C5__actual": -0.083,
+          "D1__actual": -0.357,
+          "D2__actual": 0.285,
+          "D3__actual": 0.944,
+          "D4__actual": -0.076,
+          "D5__actual": -0.372,
+          "D6__actual": -0.448
+        },
+        "B1__actual": {
+          "A1__actual": 0.124,
+          "A2__actual": -0.409,
+          "A3__actual": -0.336,
+          "A4__actual": -0.197,
+          "A5__actual": 0.27,
+          "A6__actual": 0.197,
+          "B1__actual": 1.0,
+          "B2__actual": 0.73,
+          "B3__actual": 0.729,
+          "B4__actual": -0.262,
+          "B5__actual": -0.172,
+          "B6__actual": 0.211,
+          "B7__actual": 0.654,
+          "B8__actual": 0.283,
+          "C2__actual": -0.274,
+          "C5__actual": 0.004,
+          "D1__actual": -0.045,
+          "D2__actual": 0.264,
+          "D3__actual": 0.184,
+          "D4__actual": -0.201,
+          "D5__actual": -0.4,
+          "D6__actual": -0.251
+        },
+        "B2__actual": {
+          "A1__actual": 0.15,
+          "A2__actual": -0.373,
+          "A3__actual": -0.3,
+          "A4__actual": -0.119,
+          "A5__actual": 0.206,
+          "A6__actual": 0.141,
+          "B1__actual": 0.73,
+          "B2__actual": 1.0,
+          "B3__actual": 0.832,
+          "B4__actual": -0.225,
+          "B5__actual": -0.207,
+          "B6__actual": 0.078,
+          "B7__actual": 0.523,
+          "B8__actual": 0.228,
+          "C2__actual": -0.256,
+          "C5__actual": 0.013,
+          "D1__actual": -0.072,
+          "D2__actual": 0.167,
+          "D3__actual": 0.115,
+          "D4__actual": -0.129,
+          "D5__actual": -0.373,
+          "D6__actual": -0.208
+        },
+        "B3__actual": {
+          "A1__actual": 0.02,
+          "A2__actual": -0.288,
+          "A3__actual": -0.248,
+          "A4__actual": -0.125,
+          "A5__actual": 0.337,
+          "A6__actual": 0.15,
+          "B1__actual": 0.729,
+          "B2__actual": 0.832,
+          "B3__actual": 1.0,
+          "B4__actual": -0.086,
+          "B5__actual": -0.147,
+          "B6__actual": 0.22,
+          "B7__actual": 0.616,
+          "B8__actual": 0.306,
+          "C2__actual": -0.26,
+          "C5__actual": -0.019,
+          "D1__actual": -0.184,
+          "D2__actual": 0.239,
+          "D3__actual": 0.08,
+          "D4__actual": -0.167,
+          "D5__actual": -0.315,
+          "D6__actual": -0.087
+        },
+        "B4__actual": {
+          "A1__actual": -0.334,
+          "A2__actual": 0.634,
+          "A3__actual": 0.655,
+          "A4__actual": 0.268,
+          "A5__actual": -0.063,
+          "A6__actual": -0.305,
+          "B1__actual": -0.262,
+          "B2__actual": -0.225,
+          "B3__actual": -0.086,
+          "B4__actual": 1.0,
+          "B5__actual": 0.504,
+          "B6__actual": 0.544,
+          "B7__actual": 0.035,
+          "B8__actual": -0.191,
+          "C2__actual": 0.149,
+          "C5__actual": -0.037,
+          "D1__actual": -0.133,
+          "D2__actual": -0.142,
+          "D3__actual": -0.368,
+          "D4__actual": 0.236,
+          "D5__actual": 0.589,
+          "D6__actual": 0.951
+        },
+        "B5__actual": {
+          "A1__actual": -0.192,
+          "A2__actual": 0.593,
+          "A3__actual": 0.508,
+          "A4__actual": 0.339,
+          "A5__actual": -0.253,
+          "A6__actual": -0.35,
+          "B1__actual": -0.172,
+          "B2__actual": -0.207,
+          "B3__actual": -0.147,
+          "B4__actual": 0.504,
+          "B5__actual": 1.0,
+          "B6__actual": 0.665,
+          "B7__actual": 0.159,
+          "B8__actual": -0.327,
+          "C2__actual": 0.198,
+          "C5__actual": 0.033,
+          "D1__actual": 0.066,
+          "D2__actual": -0.192,
+          "D3__actual": -0.357,
+          "D4__actual": 0.38,
+          "D5__actual": 0.608,
+          "D6__actual": 0.526
+        },
+        "B6__actual": {
+          "A1__actual": -0.159,
+          "A2__actual": 0.404,
+          "A3__actual": 0.391,
+          "A4__actual": 0.184,
+          "A5__actual": -0.07,
+          "A6__actual": -0.291,
+          "B1__actual": 0.211,
+          "B2__actual": 0.078,
+          "B3__actual": 0.22,
+          "B4__actual": 0.544,
+          "B5__actual": 0.665,
+          "B6__actual": 1.0,
+          "B7__actual": 0.551,
+          "B8__actual": -0.147,
+          "C2__actual": 0.016,
+          "C5__actual": -0.006,
+          "D1__actual": 0.018,
+          "D2__actual": -0.029,
+          "D3__actual": -0.315,
+          "D4__actual": 0.216,
+          "D5__actual": 0.423,
+          "D6__actual": 0.57
+        },
+        "B7__actual": {
+          "A1__actual": 0.008,
+          "A2__actual": -0.085,
+          "A3__actual": -0.07,
+          "A4__actual": -0.107,
+          "A5__actual": 0.207,
+          "A6__actual": -0.004,
+          "B1__actual": 0.654,
+          "B2__actual": 0.523,
+          "B3__actual": 0.616,
+          "B4__actual": 0.035,
+          "B5__actual": 0.159,
+          "B6__actual": 0.551,
+          "B7__actual": 1.0,
+          "B8__actual": 0.144,
+          "C2__actual": -0.313,
+          "C5__actual": 0.017,
+          "D1__actual": 0.02,
+          "D2__actual": 0.265,
+          "D3__actual": -0.01,
+          "D4__actual": -0.092,
+          "D5__actual": -0.063,
+          "D6__actual": 0.057
+        },
+        "B8__actual": {
+          "A1__actual": -0.456,
+          "A2__actual": -0.232,
+          "A3__actual": -0.388,
+          "A4__actual": -0.013,
+          "A5__actual": 0.659,
+          "A6__actual": 0.76,
+          "B1__actual": 0.283,
+          "B2__actual": 0.228,
+          "B3__actual": 0.306,
+          "B4__actual": -0.191,
+          "B5__actual": -0.327,
+          "B6__actual": -0.147,
+          "B7__actual": 0.144,
+          "B8__actual": 1.0,
+          "C2__actual": 0.159,
+          "C5__actual": -0.083,
+          "D1__actual": -0.476,
+          "D2__actual": 0.393,
+          "D3__actual": 0.647,
+          "D4__actual": -0.183,
+          "D5__actual": -0.374,
+          "D6__actual": -0.341
+        },
+        "C2__actual": {
+          "A1__actual": -0.399,
+          "A2__actual": 0.231,
+          "A3__actual": 0.074,
+          "A4__actual": 0.663,
+          "A5__actual": -0.071,
+          "A6__actual": 0.317,
+          "B1__actual": -0.274,
+          "B2__actual": -0.256,
+          "B3__actual": -0.26,
+          "B4__actual": 0.149,
+          "B5__actual": 0.198,
+          "B6__actual": 0.016,
+          "B7__actual": -0.313,
+          "B8__actual": 0.159,
+          "C2__actual": 1.0,
+          "C5__actual": -0.055,
+          "D1__actual": -0.261,
+          "D2__actual": -0.272,
+          "D3__actual": 0.256,
+          "D4__actual": 0.573,
+          "D5__actual": 0.135,
+          "D6__actual": 0.064
+        },
+        "C5__actual": {
+          "A1__actual": 0.053,
+          "A2__actual": 0.025,
+          "A3__actual": 0.022,
+          "A4__actual": 0.028,
+          "A5__actual": -0.087,
+          "A6__actual": -0.083,
+          "B1__actual": 0.004,
+          "B2__actual": 0.013,
+          "B3__actual": -0.019,
+          "B4__actual": -0.037,
+          "B5__actual": 0.033,
+          "B6__actual": -0.006,
+          "B7__actual": 0.017,
+          "B8__actual": -0.083,
+          "C2__actual": -0.055,
+          "C5__actual": 1.0,
+          "D1__actual": 0.056,
+          "D2__actual": -0.067,
+          "D3__actual": -0.068,
+          "D4__actual": 0.053,
+          "D5__actual": 0.042,
+          "D6__actual": -0.017
+        },
+        "D1__actual": {
+          "A1__actual": 0.529,
+          "A2__actual": -0.088,
+          "A3__actual": 0.037,
+          "A4__actual": -0.233,
+          "A5__actual": -0.515,
+          "A6__actual": -0.357,
+          "B1__actual": -0.045,
+          "B2__actual": -0.072,
+          "B3__actual": -0.184,
+          "B4__actual": -0.133,
+          "B5__actual": 0.066,
+          "B6__actual": 0.018,
+          "B7__actual": 0.02,
+          "B8__actual": -0.476,
+          "C2__actual": -0.261,
+          "C5__actual": 0.056,
+          "D1__actual": 1.0,
+          "D2__actual": 0.155,
+          "D3__actual": -0.071,
+          "D4__actual": 0.096,
+          "D5__actual": 0.219,
+          "D6__actual": 0.084
+        },
+        "D2__actual": {
+          "A1__actual": -0.281,
+          "A2__actual": -0.137,
+          "A3__actual": -0.209,
+          "A4__actual": -0.308,
+          "A5__actual": 0.709,
+          "A6__actual": 0.285,
+          "B1__actual": 0.264,
+          "B2__actual": 0.167,
+          "B3__actual": 0.239,
+          "B4__actual": -0.142,
+          "B5__actual": -0.192,
+          "B6__actual": -0.029,
+          "B7__actual": 0.265,
+          "B8__actual": 0.393,
+          "C2__actual": -0.272,
+          "C5__actual": -0.067,
+          "D1__actual": 0.155,
+          "D2__actual": 1.0,
+          "D3__actual": 0.345,
+          "D4__actual": -0.269,
+          "D5__actual": -0.082,
+          "D6__actual": -0.165
+        },
+        "D3__actual": {
+          "A1__actual": -0.295,
+          "A2__actual": -0.307,
+          "A3__actual": -0.477,
+          "A4__actual": 0.004,
+          "A5__actual": 0.34,
+          "A6__actual": 0.944,
+          "B1__actual": 0.184,
+          "B2__actual": 0.115,
+          "B3__actual": 0.08,
+          "B4__actual": -0.368,
+          "B5__actual": -0.357,
+          "B6__actual": -0.315,
+          "B7__actual": -0.01,
+          "B8__actual": 0.647,
+          "C2__actual": 0.256,
+          "C5__actual": -0.068,
+          "D1__actual": -0.071,
+          "D2__actual": 0.345,
+          "D3__actual": 1.0,
+          "D4__actual": -0.044,
+          "D5__actual": -0.34,
+          "D6__actual": -0.457
+        },
+        "D4__actual": {
+          "A1__actual": -0.143,
+          "A2__actual": 0.279,
+          "A3__actual": 0.298,
+          "A4__actual": 0.923,
+          "A5__actual": -0.321,
+          "A6__actual": -0.076,
+          "B1__actual": -0.201,
+          "B2__actual": -0.129,
+          "B3__actual": -0.167,
+          "B4__actual": 0.236,
+          "B5__actual": 0.38,
+          "B6__actual": 0.216,
+          "B7__actual": -0.092,
+          "B8__actual": -0.183,
+          "C2__actual": 0.573,
+          "C5__actual": 0.053,
+          "D1__actual": 0.096,
+          "D2__actual": -0.269,
+          "D3__actual": -0.044,
+          "D4__actual": 1.0,
+          "D5__actual": 0.315,
+          "D6__actual": 0.255
+        },
+        "D5__actual": {
+          "A1__actual": -0.369,
+          "A2__actual": 0.932,
+          "A3__actual": 0.672,
+          "A4__actual": 0.207,
+          "A5__actual": -0.255,
+          "A6__actual": -0.372,
+          "B1__actual": -0.4,
+          "B2__actual": -0.373,
+          "B3__actual": -0.315,
+          "B4__actual": 0.589,
+          "B5__actual": 0.608,
+          "B6__actual": 0.423,
+          "B7__actual": -0.063,
+          "B8__actual": -0.374,
+          "C2__actual": 0.135,
+          "C5__actual": 0.042,
+          "D1__actual": 0.219,
+          "D2__actual": -0.082,
+          "D3__actual": -0.34,
+          "D4__actual": 0.315,
+          "D5__actual": 1.0,
+          "D6__actual": 0.607
+        },
+        "D6__actual": {
+          "A1__actual": -0.126,
+          "A2__actual": 0.566,
+          "A3__actual": 0.67,
+          "A4__actual": 0.201,
+          "A5__actual": -0.225,
+          "A6__actual": -0.448,
+          "B1__actual": -0.251,
+          "B2__actual": -0.208,
+          "B3__actual": -0.087,
+          "B4__actual": 0.951,
+          "B5__actual": 0.526,
+          "B6__actual": 0.57,
+          "B7__actual": 0.057,
+          "B8__actual": -0.341,
+          "C2__actual": 0.064,
+          "C5__actual": -0.017,
+          "D1__actual": 0.084,
+          "D2__actual": -0.165,
+          "D3__actual": -0.457,
+          "D4__actual": 0.255,
+          "D5__actual": 0.607,
+          "D6__actual": 1.0
+        }
+      }
+    },
+    "A1~A1nd": 0.8216,
+    "A5~A5nd": 0.8596,
+    "D2~D2nd": 0.6522
+  },
+  "wp4_fixed_set_reliability_curve": {
+    "fixed_set_rule": "outfield profiles with >= 2500 midpoint regulation minutes",
+    "fixed_set_profiles": 359,
+    "fixed_set_roles": {
+      "DF": 161,
+      "MD": 132,
+      "FW": 66
+    },
+    "targets": {
+      "300": {
+        "profiles_min_over_repeats": 359,
+        "median": 0.6102,
+        "median_95_interval_rep0": [
+          0.5659,
+          0.6405
+        ],
+        "features_ge_0.7": 6,
+        "features_ge_0.8": 1,
+        "per_feature": {
+          "A1__regulation": 0.7234,
+          "A2__regulation": 0.7653,
+          "A3__regulation": 0.539,
+          "A4__regulation": 0.3488,
+          "A5__regulation": 0.6152,
+          "A6__regulation": 0.6602,
+          "B1__regulation": 0.5894,
+          "B2__regulation": 0.5862,
+          "B3__regulation": 0.6052,
+          "B4__regulation": 0.769,
+          "B5__regulation": 0.4041,
+          "B6__regulation": 0.4789,
+          "B7__regulation": 0.4394,
+          "B8__regulation": 0.6226,
+          "C2__regulation": 0.5774,
+          "C5__regulation": 0.8587,
+          "D1__regulation": 0.6909,
+          "D2__regulation": 0.5617,
+          "D3__regulation": 0.6277,
+          "D4__regulation": 0.2952,
+          "D5__regulation": 0.7582,
+          "D6__regulation": 0.7676
+        },
+        "phase1_2b_unfixed_median": 0.6001
+      },
+      "450": {
+        "profiles_min_over_repeats": 359,
+        "median": 0.6583,
+        "median_95_interval_rep0": [
+          0.6315,
+          0.6964
+        ],
+        "features_ge_0.7": 9,
+        "features_ge_0.8": 5,
+        "per_feature": {
+          "A1__regulation": 0.7833,
+          "A2__regulation": 0.8043,
+          "A3__regulation": 0.626,
+          "A4__regulation": 0.3986,
+          "A5__regulation": 0.6592,
+          "A6__regulation": 0.7388,
+          "B1__regulation": 0.6574,
+          "B2__regulation": 0.6412,
+          "B3__regulation": 0.6395,
+          "B4__regulation": 0.805,
+          "B5__regulation": 0.4636,
+          "B6__regulation": 0.571,
+          "B7__regulation": 0.536,
+          "B8__regulation": 0.6812,
+          "C2__regulation": 0.6523,
+          "C5__regulation": 0.8862,
+          "D1__regulation": 0.7299,
+          "D2__regulation": 0.6044,
+          "D3__regulation": 0.7094,
+          "D4__regulation": 0.3597,
+          "D5__regulation": 0.802,
+          "D6__regulation": 0.8027
+        },
+        "phase1_2b_unfixed_median": 0.6801
+      },
+      "600": {
+        "profiles_min_over_repeats": 359,
+        "median": 0.7212,
+        "median_95_interval_rep0": [
+          0.7091,
+          0.7629
+        ],
+        "features_ge_0.7": 14,
+        "features_ge_0.8": 6,
+        "per_feature": {
+          "A1__regulation": 0.8145,
+          "A2__regulation": 0.847,
+          "A3__regulation": 0.6861,
+          "A4__regulation": 0.4873,
+          "A5__regulation": 0.7193,
+          "A6__regulation": 0.787,
+          "B1__regulation": 0.7231,
+          "B2__regulation": 0.6986,
+          "B3__regulation": 0.7028,
+          "B4__regulation": 0.8364,
+          "B5__regulation": 0.5305,
+          "B6__regulation": 0.6515,
+          "B7__regulation": 0.6246,
+          "B8__regulation": 0.7383,
+          "C2__regulation": 0.7019,
+          "C5__regulation": 0.9157,
+          "D1__regulation": 0.7829,
+          "D2__regulation": 0.6607,
+          "D3__regulation": 0.762,
+          "D4__regulation": 0.4578,
+          "D5__regulation": 0.8389,
+          "D6__regulation": 0.8384
+        },
+        "phase1_2b_unfixed_median": 0.735
+      },
+      "900": {
+        "profiles_min_over_repeats": 359,
+        "median": 0.7922,
+        "median_95_interval_rep0": [
+          0.7749,
+          0.8197
+        ],
+        "features_ge_0.7": 19,
+        "features_ge_0.8": 11,
+        "per_feature": {
+          "A1__regulation": 0.8632,
+          "A2__regulation": 0.8865,
+          "A3__regulation": 0.7476,
+          "A4__regulation": 0.5869,
+          "A5__regulation": 0.8027,
+          "A6__regulation": 0.8388,
+          "B1__regulation": 0.7817,
+          "B2__regulation": 0.7667,
+          "B3__regulation": 0.7803,
+          "B4__regulation": 0.8772,
+          "B5__regulation": 0.6219,
+          "B6__regulation": 0.7195,
+          "B7__regulation": 0.7009,
+          "B8__regulation": 0.8132,
+          "C2__regulation": 0.771,
+          "C5__regulation": 0.9308,
+          "D1__regulation": 0.8343,
+          "D2__regulation": 0.7634,
+          "D3__regulation": 0.8159,
+          "D4__regulation": 0.5466,
+          "D5__regulation": 0.8859,
+          "D6__regulation": 0.8743
+        },
+        "phase1_2b_unfixed_median": 0.7976
+      },
+      "1200": {
+        "profiles_min_over_repeats": 359,
+        "median": 0.8242,
+        "median_95_interval_rep0": [
+          0.8143,
+          0.8539
+        ],
+        "features_ge_0.7": 19,
+        "features_ge_0.8": 16,
+        "per_feature": {
+          "A1__regulation": 0.8844,
+          "A2__regulation": 0.9077,
+          "A3__regulation": 0.8052,
+          "A4__regulation": 0.6259,
+          "A5__regulation": 0.8248,
+          "A6__regulation": 0.8728,
+          "B1__regulation": 0.8235,
+          "B2__regulation": 0.8113,
+          "B3__regulation": 0.8182,
+          "B4__regulation": 0.8944,
+          "B5__regulation": 0.6966,
+          "B6__regulation": 0.7796,
+          "B7__regulation": 0.7604,
+          "B8__regulation": 0.8422,
+          "C2__regulation": 0.8102,
+          "C5__regulation": 0.9477,
+          "D1__regulation": 0.8734,
+          "D2__regulation": 0.7916,
+          "D3__regulation": 0.8539,
+          "D4__regulation": 0.5927,
+          "D5__regulation": 0.9048,
+          "D6__regulation": 0.8965
+        },
+        "phase1_2b_unfixed_median": 0.8291
+      }
+    }
+  },
+  "wp4_positional_uncertainty": {
+    "rule": "team-relative depth (C3) nearer another coarse role's median depth than the profile's own role median (conservative profiles); descriptive, not a label",
+    "role_median_depth": {
+      "DF": -14.0403,
+      "FW": 16.9044,
+      "MD": 2.6447
+    },
+    "profiles_nearer_other_role": 393,
+    "share_nearer_other_role": 0.2634,
+    "share_by_role": {
+      "DF": 0.2759,
+      "FW": 0.0447,
+      "MD": 0.3683
+    },
+    "share_by_league": {
+      "England": 0.2984,
+      "France": 0.2739,
+      "Germany": 0.2734,
+      "Italy": 0.1827,
+      "Spain": 0.288
+    },
+    "role_by_nearest_role_counts": {
+      "DF": {
+        "DF": 433,
+        "FW": 1,
+        "MD": 164
+      },
+      "FW": {
+        "DF": 0,
+        "FW": 299,
+        "MD": 14
+      },
+      "MD": {
+        "DF": 53,
+        "FW": 161,
+        "MD": 367
+      }
+    },
+    "location_missing": 0
+  },
+  "memory": [
+    {
+      "step": "start phase 1.3 analyze",
+      "ws": 79,
+      "peak_ws": 79,
+      "commit": 539,
+      "peak_commit": 539
+    },
+    {
+      "step": "inputs loaded",
+      "ws": 258,
+      "peak_ws": 333,
+      "commit": 823,
+      "peak_commit": 898
+    },
+    {
+      "step": "phase 1.2b figures reproduced",
+      "ws": 260,
+      "peak_ws": 333,
+      "commit": 826,
+      "peak_commit": 898
+    },
+    {
+      "step": "odd/even halves computed",
+      "ws": 210,
+      "peak_ws": 333,
+      "commit": 774,
+      "peak_commit": 919
+    },
+    {
+      "step": "disjoint 900-minute samples computed",
+      "ws": 237,
+      "peak_ws": 333,
+      "commit": 810,
+      "peak_commit": 919
+    },
+    {
+      "step": "WP1 variants evaluated",
+      "ws": 237,
+      "peak_ws": 333,
+      "commit": 797,
+      "peak_commit": 919
+    },
+    {
+      "step": "team movers done",
+      "ws": 237,
+      "peak_ws": 333,
+      "commit": 800,
+      "peak_commit": 919
+    },
+    {
+      "step": "WP2 possession done",
+      "ws": 237,
+      "peak_ws": 333,
+      "commit": 800,
+      "peak_commit": 919
+    },
+    {
+      "step": "WP3 redundancy done",
+      "ws": 238,
+      "peak_ws": 333,
+      "commit": 800,
+      "peak_commit": 919
+    },
+    {
+      "step": "fixed-set curve 300 done",
+      "ws": 243,
+      "peak_ws": 333,
+      "commit": 816,
+      "peak_commit": 919
+    },
+    {
+      "step": "fixed-set curve 450 done",
+      "ws": 246,
+      "peak_ws": 333,
+      "commit": 818,
+      "peak_commit": 919
+    },
+    {
+      "step": "fixed-set curve 600 done",
+      "ws": 248,
+      "peak_ws": 333,
+      "commit": 824,
+      "peak_commit": 919
+    },
+    {
+      "step": "fixed-set curve 900 done",
+      "ws": 251,
+      "peak_ws": 333,
+      "commit": 831,
+      "peak_commit": 919
+    },
+    {
+      "step": "fixed-set curve 1200 done",
+      "ws": 255,
+      "peak_ws": 333,
+      "commit": 830,
+      "peak_commit": 919
+    },
+    {
+      "step": "WP4 done",
+      "ws": 255,
+      "peak_ws": 333,
+      "commit": 831,
+      "peak_commit": 919
+    }
+  ],
+  "runtime_seconds": 206.5
+}

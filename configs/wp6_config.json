@@ -1,0 +1,30 @@
+{
+  "note": "Transcription of docs/phase2_identity_retrieval_protocol.md (revision 2, Gate 2 approved 2026-11-15), written before any retrieval result. The run script refuses to start if the protocol blob hash differs.",
+  "protocol_path": "docs/phase2_identity_retrieval_protocol.md",
+  "protocol_git_blob": "f7c5880cbf172f7ff9cd9d777b37c684cdbac4be",
+  "protocol_commit": "6984434",
+  "basis": "regulation",
+  "eligibility": {"state": ["certainly_eligible"], "threshold_minutes": 900},
+  "per_half_min_minutes_lo": 450,
+  "blocks": {
+    "A_action_mix": ["A1", "A2", "A3", "A5", "A6"],
+    "B_passing": ["B1", "B2", "B3", "B4", "B6", "B7", "B8"],
+    "C_location": ["C1f_0c", "C1f_0w", "C1f_1c", "C1f_1w", "C1f_2c", "C1f_2w", "C3", "C4", "C5"],
+    "D_volume": ["D1", "D2"]
+  },
+  "block_weights": {"A_action_mix": 0.25, "B_passing": 0.25, "C_location": 0.25, "D_volume": 0.25},
+  "standardisation": "rank_normal_within_coarse_role",
+  "distance": "block_weighted_euclidean",
+  "alternative_distance": "block_weighted_manhattan",
+  "x1_drop": ["A1", "A5", "B8", "D1"],
+  "g1r_min_cell": 3,
+  "bootstrap": {"n": 2000, "seed": 20261121, "cluster": "team"},
+  "random_split_seed_base": 20261120,
+  "n_random_splits": 20,
+  "alpha": 0.05,
+  "delta_min": 0.10,
+  "sensitivity": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "S9", "S10", "S11", "S12",
+                  "S13_lo", "S13_hi", "S14", "S15", "S16"],
+  "s14": {"eligibility_threshold_minutes": 600, "per_half_min_minutes_lo": 300},
+  "s12_states": ["certainly_eligible", "uncertain", "unresolved"]
+}

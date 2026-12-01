@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'">
+<title>Football Player DNA — Questionário</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5d6b7c;--line:#d8dee6;--acc:#1f5fbf;--acc2:#e8f0fc;--ok:#1b7f4b;--warn:#a65a00}
+@media (prefers-color-scheme:dark){:root{--bg:#12171d;--card:#1a212a;--ink:#e8edf3;--mute:#9aa8b8;--line:#2d3743;--acc:#6aa5ff;--acc2:#1d2b42;--ok:#55c78a;--warn:#e0a050}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:1.3rem;margin:.2rem 0}h2{font-size:1.15rem;margin:.6rem 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:6px 0 2px}.bar>i{display:block;height:100%;background:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+.pl{border:2px solid var(--line);border-radius:10px;padding:12px;background:var(--card)}
+.pl.ref{border-color:var(--acc);background:var(--acc2)}
+.pl .nm{font-size:1.15rem;font-weight:650}.pl .mt{color:var(--mute);font-size:.92rem}.tag{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:9px 14px;cursor:pointer}
+button:hover{border-color:var(--acc)}button.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+button.sel{background:var(--acc);color:#fff;border-color:var(--acc)}button.cj.sel{background:var(--warn);border-color:var(--warn)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.choices{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.choices button{flex:1;min-width:130px;padding:12px}
+.nav{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-top:12px}
+.fam{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}@media(max-width:560px){.fam{grid-template-columns:1fr}}
+select,textarea{font:inherit;width:100%;padding:7px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+label{display:block;font-size:.92rem;color:var(--mute);margin-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px}.grid button{padding:6px 0}
+.grid .a{background:var(--acc2);border-color:var(--acc)}.grid .c{background:#f3e3c8;color:#222;border-color:var(--warn)}
+.small{font-size:.88rem;color:var(--mute)}.warn{color:var(--warn)}.ok{color:var(--ok)}
+ul{margin:.3rem 0 .3rem 1.1rem;padding:0}li{margin:.2rem 0}
+.lang{font-size:.85rem}
+textarea.exp{height:110px;font-family:monospace;font-size:.75rem}
+</style>
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<noscript><main><p>Este questionário precisa de JavaScript ativo no navegador (funciona sem Internet). / This questionnaire needs JavaScript.</p></main></noscript>
+<script id="pkg" type="application/json">__PACKAGE_JSON__</script>
+<script>
+"use strict";
+const PKG = JSON.parse(document.getElementById("pkg").textContent);
+const LEAGUES = ["England","France","Germany","Italy","Spain"];
+const T = {
+ pt:{title:"Football Player DNA — avaliação de estilo de jogo",lang:"English",
+  intro_h:"Estudo exploratório de estilos de jogo",
+  intro:["Este é um pequeno estudo exploratório e independente. Verá jogadores de futebol da época 2017/18 das cinco grandes ligas europeias (Inglaterra, França, Alemanha, Itália e Espanha) e irá comparar o seu ESTILO DE JOGO.",
+   "Em cada ecrã verá um jogador de referência (A) e dois outros jogadores. Alguns dos jogadores apresentados foram sugeridos por um método computacional como semelhantes ao jogador A e outros não; não é indicado quais. A sua tarefa é dizer qual dos dois tem um estilo de jogo mais semelhante ao de A.",
+   "O estudo não é uma validação científica definitiva: é um piloto exploratório com poucos avaliadores. As suas respostas ajudam a perceber se esta tarefa é viável e se os avaliadores concordam entre si."],
+  rules_h:"Como responder",
+  rules:["Estilo de jogo não é qualidade: compare COMO jogam (posicionamento, tipo de ações, passes, envolvimento), não quem é melhor, mais famoso ou mais valioso.",
+   "Use apenas o seu próprio conhecimento da época 2017/18 ou imagens a que tenha acesso legítimo. Não pesquise estatísticas nem modelos, não copie nem partilhe imagens, e não consulte outros avaliadores.",
+   "Se não conhece bem algum dos jogadores, ou não consegue decidir, escolha «Não consigo avaliar». Isso é uma resposta válida e esperada; não adivinhe.",
+   "Pode fazer o questionário em várias sessões: as respostas ficam guardadas neste navegador e pode também guardar um ficheiro de progresso. Pode alterar respostas antes de exportar.",
+   "Cada comparação é independente. Não há respostas certas ou erradas conhecidas."],
+  priv_h:"Privacidade e consentimento",
+  priv:["Este ficheiro funciona totalmente offline: não envia nada para a Internet nem usa contas ou cookies. As respostas só saem do seu computador quando UMA PESSOA exporta o ficheiro e o envia ao coordenador.",
+   "Recolhemos apenas: o seu código (ex.: P01), as respostas, a sua familiaridade com os jogadores, o tempo gasto por comparação e (opcional) o nível de conhecimento por liga e comentários. Não recolhemos nome, e-mail, localização nem imagens. Não escreva dados pessoais nos comentários.",
+   "A participação é voluntária, pode parar a qualquer momento e pedir para apagar as suas respostas ao coordenador. Os resultados serão publicados apenas de forma agregada."],
+  consent:"Li e compreendo o que precede e aceito participar.",start:"Começar",
+  prof_h:"Conhecimento das ligas (opcional)",prof_p:"Quanto acompanhou a época 2017/18 em cada liga? (0 = nada, 4 = acompanhei de perto)",
+  continue:"Continuar",
+  item_of:(i,n)=>"Comparação "+i+" de "+n,
+  A:"Jogador de referência (A)",L:"Esquerda",R:"Direita",
+  q:"Qual destes dois jogadores tem um estilo de jogo mais semelhante ao do jogador A?",
+  left:"◀ O da esquerda",right:"O da direita ▶",cj:"Não consigo avaliar",
+  conf:"Confiança na resposta (opcional)",conf_l:["Baixa","Média","Alta"],
+  famh:"Quanto conhece cada jogador (época 2017/18)?",fam_l:["—","Não conheço","Conheço pouco","Conheço bem"],
+  prev:"◀ Anterior",next:"Seguinte ▶",review:"Rever respostas",
+  hint:"Estilo de jogo, não qualidade. Em dúvida: «Não consigo avaliar».",
+  rev_h:"Rever e alterar respostas",rev_p:"Clique numa comparação para a abrir. Azul = respondida; laranja = não consigo avaliar; branco = por responder.",
+  answered:"respondidas",cjn:"«não consigo avaliar»",pending:"por responder",
+  finish:"Terminar e exportar",save_prog:"Guardar ficheiro de progresso",load_prog:"Carregar ficheiro de progresso",
+  fin_h:"Últimas perguntas e exportação",
+  d1:"Durante o questionário tentou adivinhar qual dos jogadores tinha sido sugerido pelo método?",d1o:["—","Nunca","Às vezes","Frequentemente"],
+  d2:"Comentários (opcional; não escreva dados pessoais)",
+  warn_pending:(n)=>"Ainda há "+n+" comparações por responder. Pode exportar mesmo assim (resposta parcial) ou voltar atrás.",
+  export:"Descarregar ficheiro de respostas",copy:"Mostrar texto para copiar",
+  ret_h:"Como devolver",ret:["1. Clique em «Descarregar ficheiro de respostas». O ficheiro chama-se FPDNA_"+PKG.pid+"_respostas.json e fica na pasta Transferências.","2. Envie esse ficheiro, em privado, a quem lhe enviou este questionário (por exemplo, como anexo). Não o publique nem o envie a outras pessoas.","3. Depois de confirmar a receção pode apagar as respostas guardadas neste navegador (botão abaixo)."],
+  clear:"Apagar respostas guardadas neste navegador",cleared:"Respostas apagadas deste navegador.",
+  exported:"Ficheiro gerado. Verifique a pasta Transferências.",
+  loaded:"Progresso carregado.",badfile:"Ficheiro inválido ou de outro questionário.",
+  stor_off:"Aviso: o navegador não permite guardar automaticamente. Use «Guardar ficheiro de progresso» regularmente.",
+  code:"Código do avaliador",
+  conf_clear:"Tem a certeza de que quer apagar as respostas guardadas neste navegador?"},
+ en:{title:"Football Player DNA — playing-style rating",lang:"Português",
+  intro_h:"Exploratory playing-style study",
+  intro:["This is a small, independent, exploratory study. You will see footballers from the 2017/18 season of the five major European leagues (England, France, Germany, Italy, Spain) and compare their PLAYING STYLE.",
+   "On each screen you see a reference player (A) and two other players. Some of the players shown were suggested by a computer method as similar to player A and others were not; you are not told which. Your task is to say which of the two has a playing style more similar to A.",
+   "This is not a definitive scientific validation: it is an exploratory pilot with few raters. Your answers help show whether the task is feasible and whether raters agree with each other."],
+  rules_h:"How to answer",
+  rules:["Style is not quality: compare HOW they play (positioning, types of actions, passing, involvement), not who is better, more famous or more valuable.",
+   "Use only your own knowledge of 2017/18 or footage you legitimately have access to. Do not look up statistics or models, do not copy or share footage, and do not consult other raters.",
+   "If you do not know one of the players well, or cannot decide, choose “Cannot judge”. This is a valid and expected answer; do not guess.",
+   "You may complete the questionnaire over several sessions: answers are kept in this browser and you can also save a progress file. You can change answers before exporting.",
+   "Each comparison is independent. There are no known right or wrong answers."],
+  priv_h:"Privacy and consent",
+  priv:["This file works fully offline: it sends nothing over the Internet and uses no accounts or cookies. Your answers leave your computer only when YOU export the file and send it to the coordinator.",
+   "We collect only: your code (e.g. P01), your answers, your familiarity with the players, time spent per comparison and, optionally, your knowledge level per league and comments. We do not collect name, e-mail, location or images. Do not write personal data in the comments.",
+   "Participation is voluntary; you can stop at any time and ask the coordinator to delete your answers. Results will be published only in aggregated form."],
+  consent:"I have read and understood the above and agree to take part.",start:"Start",
+  prof_h:"Knowledge of the leagues (optional)",prof_p:"How closely did you follow 2017/18 in each league? (0 = not at all, 4 = followed closely)",
+  continue:"Continue",
+  item_of:(i,n)=>"Comparison "+i+" of "+n,
+  A:"Reference player (A)",L:"Left",R:"Right",
+  q:"Which of these two players has a playing style more similar to player A?",
+  left:"◀ The left one",right:"The right one ▶",cj:"Cannot judge",
+  conf:"Confidence in your answer (optional)",conf_l:["Low","Medium","High"],
+  famh:"How well do you know each player (2017/18)?",fam_l:["—","Do not know","Know a little","Know well"],
+  prev:"◀ Previous",next:"Next ▶",review:"Review answers",
+  hint:"Style, not quality. If unsure: “Cannot judge”.",
+  rev_h:"Review and change answers",rev_p:"Click a comparison to open it. Blue = answered; orange = cannot judge; white = unanswered.",
+  answered:"answered",cjn:"“cannot judge”",pending:"unanswered",
+  finish:"Finish and export",save_prog:"Save progress file",load_prog:"Load progress file",
+  fin_h:"Last questions and export",
+  d1:"During the questionnaire, did you try to guess which player had been suggested by the method?",d1o:["—","Never","Sometimes","Often"],
+  d2:"Comments (optional; do not write personal data)",
+  warn_pending:(n)=>n+" comparisons are still unanswered. You may export anyway (partial response) or go back.",
+  export:"Download responses file",copy:"Show text to copy",
+  ret_h:"How to return it",ret:["1. Click “Download responses file”. The file is named FPDNA_"+PKG.pid+"_respostas.json and goes to your Downloads folder.","2. Send that file privately to whoever gave you this questionnaire (for example as an attachment). Do not publish it or send it to others.","3. After receipt is confirmed you can delete the answers stored in this browser (button below)."],
+  clear:"Delete answers stored in this browser",cleared:"Answers deleted from this browser.",
+  exported:"File generated. Check your Downloads folder.",
+  loaded:"Progress loaded.",badfile:"Invalid file or from a different questionnaire.",
+  stor_off:"Warning: the browser does not allow automatic saving. Use “Save progress file” regularly.",
+  code:"Rater code",
+  conf_clear:"Are you sure you want to delete the answers stored in this browser?"}
+};
+const KEY = "fpdna_wp10_" + PKG.pid + "_" + PKG.nonce;
+const N = PKG.items.length;
+let S = {lang:"pt",screen:"intro",idx:0,consent:false,league:{},debrief:{guess:"",comments:""},answers:{},sessions:1,msg:""};
+let storageOK = true, t0 = null;
+const $ = (id)=>document.getElementById(id);
+const tx = ()=>T[S.lang];
+
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){ storageOK=false; } }
+function loadStored(){
+  try{ const r=localStorage.getItem(KEY); if(r){ const o=JSON.parse(r); if(o&&o.answers){ S=Object.assign(S,o); S.sessions=(o.sessions||1)+1; return true; } } }catch(e){ storageOK=false; }
+  return false;
+}
+function ans(id){ return S.answers[id] || (S.answers[id]={choice:"",conf:"",fam:{a:"",l:"",r:""},time_ms:0,visits:0}); }
+
+// active time per item (pauses when the page is hidden; each span is capped at 10 minutes)
+function startTimer(){ t0 = performance.now(); }
+function stopTimer(){
+  if(t0===null || S.screen!=="item") { t0=null; return; }
+  const id = PKG.items[S.idx].id, d = Math.min(performance.now()-t0, 600000);
+  ans(id).time_ms += Math.round(d); t0=null; save();
+}
+document.addEventListener("visibilitychange",()=>{ if(document.hidden) stopTimer(); else if(S.screen==="item") startTimer(); });
+window.addEventListener("beforeunload", stopTimer);
+
+function el(tag, attrs, ...kids){
+  const e=document.createElement(tag);
+  for(const k in (attrs||{})){ const v=attrs[k]; if(k==="class") e.className=v; else if(k.startsWith("on")) e.addEventListener(k.slice(2),v); else if(v!==false && v!==null) e.setAttribute(k, v===true?"":v); }
+  for(const kid of kids.flat()){ if(kid===null||kid===undefined) continue; e.append(kid.nodeType?kid:document.createTextNode(String(kid))); }
+  return e;
+}
+function go(screen, idx){ stopTimer(); S.screen=screen; if(idx!==undefined) S.idx=idx; S.msg=""; if(screen==="item") ans(PKG.items[S.idx].id).visits+=1; save(); render(); window.scrollTo(0,0); }
+function counts(){
+  let a=0,c=0; for(const it of PKG.items){ const r=S.answers[it.id]; if(r&&r.choice){ if(r.choice==="cannot_judge") c++; else a++; } }
+  return {a:a,c:c,p:N-a-c};
+}
+function topbar(){
+  const k=counts(), done=k.a+k.c;
+  return el("div",{},
+    el("div",{class:"top"}, el("h1",{},tx().title),
+      el("div",{class:"lang"}, tx().code+": ", el("b",{},PKG.pid)," ", el("button",{onclick:()=>{S.lang=S.lang==="pt"?"en":"pt"; document.documentElement.lang=S.lang; save(); render();}},tx().lang))),
+    el("div",{class:"bar",role:"progressbar","aria-valuemin":0,"aria-valuemax":N,"aria-valuenow":done}, el("i",{style:"width:"+(100*done/N)+"%"})),
+    el("div",{class:"small"}, done+" / "+N+" ("+Math.round(100*done/N)+"%)"+(storageOK?"":"  ·  "+tx().stor_off)));
+}
+function render(){
+  const app=$("app"); app.replaceChildren(topbar());
+  ({intro:rIntro,profile:rProfile,item:rItem,review:rReview,finish:rFinish})[S.screen](app);
+}
+function para(list){ return list.map(p=>el("p",{},p)); }
+function rIntro(app){
+  const t=tx();
+  app.append(el("div",{class:"card"}, el("h2",{},t.intro_h), para(t.intro), el("h2",{},t.rules_h), el("ul",{},t.rules.map(r=>el("li",{},r))),
+     el("h2",{},t.priv_h), el("ul",{},t.priv.map(r=>el("li",{},r))),
+     el("label",{style:"display:flex;gap:8px;align-items:center;color:var(--ink);margin-top:10px"},
+       el("input",{type:"checkbox",id:"cons",checked:S.consent,onchange:(e)=>{S.consent=e.target.checked; save(); $("go").disabled=!S.consent;}}), t.consent),
+     el("div",{class:"nav"}, el("button",{onclick:()=>loadProgress()},t.load_prog), el("button",{class:"pri",id:"go",disabled:!S.consent,onclick:()=>go(S.profileDone?"item":"profile",S.idx)},t.start))),
+     el("p",{class:"small",id:"msg"},S.msg));
+}
+function rProfile(app){
+  const t=tx();
+  const rows=LEAGUES.map(l=>{ const s=el("select",{onchange:(e)=>{S.league[l]=e.target.value; save();}}, ["","0","1","2","3","4"].map(v=>el("option",{value:v,selected:(S.league[l]||"")===v},v===""?"—":v))); return el("div",{}, el("label",{},l), s); });
+  app.append(el("div",{class:"card"}, el("h2",{},t.prof_h), el("p",{},t.prof_p), el("div",{class:"fam"},rows),
+    el("div",{class:"nav"}, el("button",{onclick:()=>go("intro")},t.prev), el("button",{class:"pri",onclick:()=>{S.profileDone=true; go("item",S.idx);}},t.continue))));
+}
+function card(p, label, cls){
+  return el("div",{class:"pl "+(cls||"")}, el("div",{class:"tag"},label), el("div",{class:"nm"},p.name), el("div",{class:"mt"}, p.team+" · "+p.league), el("div",{class:"mt"}, p.role+(p.y?" · "+p.y:"")));
+}
+function rItem(app){
+  const t=tx(), it=PKG.items[S.idx], r=ans(it.id);
+  startTimer();
+  const mk=(val,label,cls)=>el("button",{class:(cls||"")+(r.choice===val?" sel":""),"aria-pressed":r.choice===val,onclick:()=>{r.choice=val; save(); stopTimer(); startTimer(); render();}},label);
+  const fam=(who,label)=>el("div",{}, el("label",{},label), el("select",{onchange:(e)=>{r.fam[who]=e.target.value; save();}}, ["","1","2","3"].map((v,i)=>el("option",{value:v,selected:String(r.fam[who])===v},t.fam_l[i]))));
+  app.append(el("div",{class:"card"}, el("div",{class:"small"}, t.item_of(S.idx+1,N)),
+    card(it.a,t.A,"ref"), el("div",{style:"height:8px"}),
+    el("p",{style:"font-weight:600;margin:.6rem 0 .2rem"},t.q),
+    el("div",{class:"row"}, card(it.l,t.L), card(it.r,t.R)),
+    el("div",{class:"choices"}, mk("left",t.left), mk("right",t.right), mk("cannot_judge",t.cj,"cj")),
+    el("p",{class:"small"},t.hint),
+    el("div",{class:"row"},
+      el("div",{}, el("label",{},t.conf), el("div",{class:"choices"}, t.conf_l.map((l,i)=>el("button",{class:r.conf===String(i+1)?"sel":"",onclick:()=>{r.conf=(r.conf===String(i+1)?"":String(i+1)); save(); stopTimer(); startTimer(); render();}},l)))),
+      el("div",{}, el("label",{},t.famh), el("div",{class:"fam"}, fam("a","A"), fam("l",t.L), fam("r",t.R)))),
+    el("div",{class:"nav"}, el("button",{disabled:S.idx===0,onclick:()=>go("item",S.idx-1)},t.prev), el("button",{onclick:()=>go("review")},t.review),
+      el("button",{class:"pri",onclick:()=>go(S.idx===N-1?"review":"item",S.idx+1<N?S.idx+1:S.idx)},t.next))));
+}
+function rReview(app){
+  const t=tx(), k=counts();
+  const g=el("div",{class:"grid"}, PKG.items.map((it,i)=>{ const r=S.answers[it.id]; const st=r&&r.choice?(r.choice==="cannot_judge"?"c":"a"):""; return el("button",{class:st,title:it.id,onclick:()=>go("item",i)},String(i+1)); }));
+  app.append(el("div",{class:"card"}, el("h2",{},t.rev_h), el("p",{class:"small"},t.rev_p), g,
+    el("p",{}, el("b",{},k.a), " "+t.answered+" · ", el("b",{},k.c), " "+t.cjn+" · ", el("b",{},k.p), " "+t.pending),
+    el("div",{class:"nav"}, el("button",{onclick:()=>go("item",S.idx)},t.prev), el("button",{onclick:()=>saveProgress()},t.save_prog), el("button",{class:"pri",onclick:()=>go("finish")},t.finish)),
+    el("p",{class:"small",id:"msg"},S.msg)));
+}
+// ---- export -------------------------------------------------------------------------------
+function fnv(str){ let h=0x811c9dc5; const b=new TextEncoder().encode(str); for(const x of b){ h^=x; h=Math.imul(h,0x01000193)>>>0; } return h.toString(16).padStart(8,"0"); }
+function canon(answers){
+  return PKG.items.map(it=>{ const r=answers[it.id]||{}; const f=r.fam||{}; return [it.id,r.choice||"",r.conf||"",f.a||"",f.l||"",f.r||""].join(":"); }).sort().join(";");
+}
+function payload(complete){
+  stopTimer();
+  const answers={}; for(const it of PKG.items){ const r=S.answers[it.id]; if(r) answers[it.id]={choice:r.choice||null,confidence:r.conf?Number(r.conf):null,familiarity:{a:r.fam.a?Number(r.fam.a):null,left:r.fam.l?Number(r.fam.l):null,right:r.fam.r?Number(r.fam.r):null},time_ms:r.time_ms,visits:r.visits,left:it.l.name+" | "+it.l.team,right:it.r.name+" | "+it.r.team}; }
+  return {schema:"fpdna-wp10-responses-1",design_version:PKG.design_version,participant:PKG.pid,package_nonce:PKG.nonce,language:S.lang,
+    consent:S.consent,complete:!!complete,sessions:S.sessions,n_items:N,item_order:PKG.items.map(i=>i.id),league_knowledge:S.league,
+    debrief:{guessed_method_suggestion:S.debrief.guess||null,comments:S.debrief.comments||""},answers:answers,checksum:fnv(canon(S.answers))};
+}
+function download(obj,name){
+  const blob=new Blob([JSON.stringify(obj,null,1)],{type:"application/json"}); const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob); a.download=name; document.body.append(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+function saveProgress(){ download(payload(false),"FPDNA_"+PKG.pid+"_progresso.json"); S.msg=tx().exported; render(); }
+function loadProgress(){
+  const inp=el("input",{type:"file",accept:".json,application/json"});
+  inp.addEventListener("change",()=>{ const f=inp.files[0]; if(!f) return; const rd=new FileReader(); rd.onload=()=>{
+    try{ const o=JSON.parse(rd.result); if(o.participant!==PKG.pid||o.package_nonce!==PKG.nonce) throw new Error("mismatch");
+      for(const id in o.answers){ const a=o.answers[id], r=ans(id); r.choice=a.choice||""; r.conf=a.confidence?String(a.confidence):""; r.fam={a:a.familiarity.a?String(a.familiarity.a):"",l:a.familiarity.left?String(a.familiarity.left):"",r:a.familiarity.right?String(a.familiarity.right):""}; r.time_ms=a.time_ms||0; r.visits=a.visits||0; }
+      S.consent=!!o.consent; S.league=o.league_knowledge||{}; S.debrief={guess:(o.debrief&&o.debrief.guessed_method_suggestion)||"",comments:(o.debrief&&o.debrief.comments)||""}; S.sessions=(o.sessions||1)+1; S.msg=tx().loaded; save(); render();
+    }catch(e){ S.msg=tx().badfile; render(); } }; rd.readAsText(f); });
+  inp.click();
+}
+function rFinish(app){
+  const t=tx(), k=counts();
+  const guess=el("select",{onchange:(e)=>{S.debrief.guess=e.target.value; save();}}, ["","never","sometimes","often"].map((v,i)=>el("option",{value:v,selected:S.debrief.guess===v},t.d1o[i])));
+  const com=el("textarea",{rows:3,maxlength:2000,oninput:(e)=>{S.debrief.comments=e.target.value; save();}}); com.value=S.debrief.comments||"";
+  app.append(el("div",{class:"card"}, el("h2",{},t.fin_h),
+    k.p?el("p",{class:"warn"},t.warn_pending(k.p)):null,
+    el("label",{},t.d1), guess, el("div",{style:"height:8px"}), el("label",{},t.d2), com,
+    el("h2",{},t.ret_h), el("ul",{},t.ret.map(x=>el("li",{},x))),
+    el("div",{class:"nav"}, el("button",{onclick:()=>go("review")},t.prev),
+      el("button",{onclick:()=>{ const box=$("copybox"); box.value=JSON.stringify(payload(k.p===0),null,1); box.style.display="block"; box.select(); }},t.copy),
+      el("button",{class:"pri",onclick:()=>{ download(payload(k.p===0),"FPDNA_"+PKG.pid+"_respostas.json"); S.msg=tx().exported; render(); }},t.export)),
+    el("textarea",{class:"exp",id:"copybox",style:"display:none",readonly:true}),
+    el("p",{class:"small",id:"msg"},S.msg),
+    el("div",{class:"nav"}, el("button",{onclick:()=>{ if(confirm(t.conf_clear)){ try{ localStorage.removeItem(KEY);}catch(e){} S.answers={}; S.msg=t.cleared; go("intro",0); } }},t.clear))));
+}
+loadStored(); document.documentElement.lang=S.lang;
+if(S.screen==="item"||S.screen==="finish"||S.screen==="review"){ if(!S.consent) S.screen="intro"; }
+render();
+</script>
+</body>
+</html>
