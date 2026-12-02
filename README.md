@@ -1,5 +1,7 @@
 # Football Player DNA
 
+**[Live demo](https://football-player-dna.pages.dev)** (synthetic demonstration: 60 invented players, not real footballers; the research itself used real 2017/18 data)
+
 **Which players play alike?** An exploratory data-science study of playing-style similarity in men's
 football, built on public 2017/18 event data from five European leagues, with a small interactive
 application that lets you search a player, see the players with the closest style, and inspect *why*.
