@@ -1,6 +1,18 @@
 # Football Player DNA
 
-**[Live demo](https://football-player-dna.pages.dev)** (synthetic demonstration: 60 invented players, not real footballers; the research itself used real 2017/18 data)
+[![CI](https://github.com/DiogoGAndrade/football-player-dna/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DiogoGAndrade/football-player-dna/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-5c5a54)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11+-5c5a54)
+
+**[Synthetic demo](https://football-player-dna.pages.dev)** · [Case study](https://diogo-andrade-portfolio.dcsgandrade.workers.dev/projects/football-player-dna/) · [Method](docs/phase3_similarity_protocol.md)
+
+| | |
+|---|---|
+| **Problem** | Similar-player lists are easy to produce and rarely tested. |
+| **Solution** | A style representation frozen before any neighbour list was inspected, then tested for consistency and stability. |
+| **Result** | Players were recognisable from the other half of the season (ν = 0.86, preregistered). The preregistered test of neighbour-list stability was **inconclusive**. |
+| **Research data** | Real: public Wyscout event data for 2017/18, five leagues, 1,117 player profiles. |
+| **Demo data** | **Synthetic: 60 invented players.** Nothing in the demo is a research result. |
 
 **Which players play alike?** An exploratory data-science study of playing-style similarity in men's
 football, built on public 2017/18 event data from five European leagues, with a small interactive
